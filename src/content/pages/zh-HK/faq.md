@@ -33,6 +33,10 @@ DoneAt 係放工倒數計時。填好返工同放工時間，就會顯示仲有�
 
 返工放工時間同薪金預設留喺本機。喺 iPhone 同 iPad 上，你可以揀喺多部裝置之間同步。可選 iCloud 同步會入你自己嘅私人 iCloud，DoneAt 讀唔到。Mac、Windows 同網頁計時仲係只保存喺本地。DoneAt 唔會將呢啲資料發送到自己嘅伺服器，薪金亦唔會出現喺小工具、通知、即時動態、分享連結或統計入面。金額旁邊可以一鍵隱藏，旁邊有人嘅時候用得着。同步資料嘅刪除方式等細節見[私隱](/zh-HK/privacy)。
 
+## DoneAt 會唔會讀取我嘅健康資料？
+
+只有你揀咗連接先會，而且只讀 Apple 健康入面嘅睡眠。喺 iPhone 同 iPad 嘅「人生檔案 › 每日瞓」連接之後，DoneAt 會喺「日子」度顯示每晚瞓幾耐，再用最近 30 晚嘅平均計「人生」頁入面醒住嘅時間。呢啲數字只會喺你部裝置度計，唔會上傳，亦唔會同步去 iCloud 或者寫入備份；DoneAt 唔讀其他健康資料，亦唔會寫入 Apple 健康。唔連接都得，自己填每日瞓幾多個鐘就得。詳情睇[私隱](/zh-HK/privacy)。
+
 ## 手機或電腦上有應用程式？
 
 有。iPhone、iPad 同 Mac 喺 [App Store](https://apps.apple.com/hk/app/id6802803318)，Android 喺 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)，Windows 喺 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)。瀏覽器計時喺 [off.rainif.com](https://off.rainif.com/zh-HK)。揀一個你會真正開住嘅就得。

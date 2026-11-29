@@ -4,7 +4,7 @@ description: "How DoneAt stores data locally by default, offers optional private
 heading: "Privacy Policy"
 intro: "This page explains how DoneAt stores and processes information: the official site, the web timer, and the apps on iPhone, iPad, Android, Mac and Windows."
 updatedLabel: "Last updated"
-updated: "12 November 2026"
+updated: "29 November 2026"
 ---
 
 ## Data stored by DoneAt
@@ -29,6 +29,18 @@ This typically includes:
 Sync is off by default. When you enable it on iPhone or iPad, Apple’s CloudKit service stores the data described above in the private database associated with your Apple Account. DoneAt does not receive a copy on its own servers. Devices using the same Apple Account can recover and sync that data; this requires an available iCloud account and a network connection.
 
 Enabling sync requires DoneAt Plus. Sync that is already enabled continues after a subscription expires. Turning sync off stops synchronization on that device and keeps both its current local copy and the existing iCloud copy. Turning it off does not delete either copy.
+
+## Sleep from Apple Health
+
+From version 4.0, on iPhone and iPad you can choose to connect Apple Health under Life profile › Sleep each night. This is optional and off by default; when you connect, the system’s Health permission screen asks for your consent.
+
+- DoneAt reads sleep and no other Health data, and it never writes to Apple Health.
+- The sleep it reads is worked out on that device only, while a page is showing it: Days shows how long you slept each night, and the average of your last 30 nights sets your waking time in Life. It is discarded when the app goes to the background and read again the next time it is shown.
+- These figures are not uploaded, not saved in your records, not part of iCloud sync, and do not appear in backups, exported records files, weekly or monthly reports, share images, widgets or Apple Watch. No DoneAt server receives them, and they are not given to any third party.
+- Only two things sync and back up with your settings: the sleep source you chose (Apple Health or your own figure), and the hours per night you entered yourself. If you choose to use the 30-night average as your own figure, it is rounded to the half hour and becomes the figure you entered; it is then handled like any other setting and does not update on its own.
+- Each device asks for permission and reads on its own. A device that cannot read sleep from Apple Health uses the figure you entered and labels it as an estimate.
+
+You can turn off DoneAt’s access at any time in the Health app or in system settings, or switch the sleep source back to your own figure in DoneAt.
 
 ## Android backups and device transfers
 
