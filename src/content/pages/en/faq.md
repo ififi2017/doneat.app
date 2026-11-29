@@ -33,6 +33,10 @@ The countdown is calculated on your device and does not need the network. After 
 
 Your hours and salary stay on the device by default. On iPhone and iPad, you can choose to sync them across your devices. Optional iCloud sync uses your private iCloud. DoneAt cannot read it. Mac, Windows and the web timer remain local. DoneAt does not send this data to its own servers or place salary in widgets, notifications, Live Activities, share links or analytics. Next to the earnings figure there is a control that hides the amount when someone is looking over your shoulder. Details, including how to delete synced data, are on the [privacy](/en/privacy) page.
 
+## Does DoneAt read my health data?
+
+Only if you choose to connect it, and then only sleep from Apple Health. Once you connect under Life profile › Sleep each night on iPhone or iPad, DoneAt shows how long you slept each night in Days and uses the average of your last 30 nights to work out your waking time in Life. These figures are calculated on your device only: they are not uploaded, synced to iCloud or written to a backup. DoneAt reads no other Health data and never writes to Apple Health. You can also skip connecting and enter your nightly hours yourself. See [Privacy](/en/privacy) for details.
+
 ## Is there an app for my phone or computer?
 
 Yes. iPhone, iPad and Mac are on the [App Store](https://apps.apple.com/us/app/id6802803318). Android is on [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows is on the [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). The browser timer is at [off.rainif.com](https://off.rainif.com/en). Choose whichever you will actually leave open.

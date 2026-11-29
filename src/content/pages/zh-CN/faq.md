@@ -33,6 +33,10 @@ DoneAt 是下班倒计时。填好上班和下班时间，就会显示还剩多�
 
 上下班时间和薪资默认留在本机。在 iPhone 和 iPad 上，你可以选择在多台设备间同步。可选 iCloud 同步进你自己的私人 iCloud，DoneAt 读不到。Mac、Windows 和网页计时仍只保存在本地。DoneAt 不会把这些数据发送到自己的服务器，薪资也不会出现在小组件、通知、实时活动、分享链接或统计中。金额旁边可以一键隐藏，旁边有人时用得上。同步数据的删除方式等细节见[隐私](/zh-CN/privacy)。
 
+## DoneAt 会读取我的健康数据吗？
+
+只有在你选择连接时才会，而且只读 Apple 健康里的睡眠。在 iPhone 和 iPad 的「人生档案 › 每天睡」连接后，DoneAt 会在「日子」里显示每晚睡多久，并用最近 30 晚的平均计算「人生」页里醒着的时间。这些数字只在你的设备上计算，不会上传，也不会同步到 iCloud 或写进备份；DoneAt 不读其他健康数据，也不会写入 Apple 健康。不连接也可以，自己填每天睡几小时就好。细节见[隐私](/zh-CN/privacy)。
+
 ## 手机或电脑上有应用吗？
 
 有。iPhone、iPad 和 Mac 在 [App Store](https://apps.apple.com/cn/app/id6802803318)，Android 在 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)，Windows 在 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)。浏览器计时在 [off.rainif.com](https://off.rainif.com/zh-CN)。选一个你会真正开着的就行。
