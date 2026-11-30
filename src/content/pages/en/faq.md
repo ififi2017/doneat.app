@@ -35,7 +35,7 @@ Your hours and salary stay on the device by default. On iPhone and iPad, you can
 
 ## Does DoneAt read my health data?
 
-Only if you choose to connect it, and then only sleep from Apple Health. Once you connect under Life profile › Sleep each night on iPhone or iPad, DoneAt shows how long you slept each night in Days and uses the average of your last 30 nights to work out your waking time in Life. These figures are calculated on your device only: they are not uploaded, synced to iCloud or written to a backup. DoneAt reads no other Health data and never writes to Apple Health. You can also skip connecting and enter your nightly hours yourself. See [Privacy](/en/privacy) for details.
+Only if you choose to connect it, and then only sleep from Apple Health. From version 4.0, on iPhone and iPad, once you connect under Life profile › Sleep each night, DoneAt shows how long you slept each night in Days and uses the average of your last 30 nights to work out your waking time in Life. These figures are calculated on your device only: they are not uploaded, synced to iCloud or written to a backup. DoneAt reads no other Health data and never writes to Apple Health. You can also skip connecting and enter your nightly hours yourself. See [Privacy](/en/privacy) for details.
 
 ## Is there an app for my phone or computer?
 
