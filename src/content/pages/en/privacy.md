@@ -1,10 +1,10 @@
 ---
 title: "Privacy Policy — DoneAt"
-description: "How DoneAt stores data locally by default, offers optional private iCloud sync on iPhone and iPad, and handles analytics and third-party services."
+description: "How DoneAt stores data locally by default, offers optional private iCloud sync on iPhone and iPad, keeps Workplace Automation locations on the iPhone, reads sleep from Apple Health, and handles analytics and third-party services."
 heading: "Privacy Policy"
 intro: "This page explains how DoneAt stores and processes information: the official site, the web timer, and the apps on iPhone, iPad, Android, Mac and Windows."
 updatedLabel: "Last updated"
-updated: "29 November 2026"
+updated: "3 December 2026"
 ---
 
 ## Data stored by DoneAt
@@ -23,12 +23,28 @@ This typically includes:
 - Focus task titles, plans, sessions and rest settings
 - Notification and reminder preferences
 - Language and appearance
+- Workplace Automation (iPhone, from version 4.0, optional): saved workplaces, arrival and departure events, and the source details of work times you adopt — see below
+- Sleep from Apple Health (iPhone and iPad, from version 4.0, optional): read only to show your sleep in the app — see below
 
 ## Optional iCloud sync
 
 Sync is off by default. When you enable it on iPhone or iPad, Apple’s CloudKit service stores the data described above in the private database associated with your Apple Account. DoneAt does not receive a copy on its own servers. Devices using the same Apple Account can recover and sync that data; this requires an available iCloud account and a network connection.
 
 Enabling sync requires DoneAt Plus. Sync that is already enabled continues after a subscription expires. Turning sync off stops synchronization on that device and keeps both its current local copy and the existing iCloud copy. Turning it off does not delete either copy.
+
+## Workplace Automation on iPhone
+
+From version 4.0, on iPhone you can turn on Workplace Automation. It is optional, off by default and part of DoneAt Plus. When you turn it on and allow location access, iOS watches the areas around up to five workplaces you save and tells DoneAt when you arrive at or leave one, including when DoneAt isn’t open. DoneAt does not record your route or your position over time; it receives only these arrivals and departures. Your position is determined by Apple’s Location Services under Apple’s policies. DoneAt does not send location information to DoneAt servers or to any other service.
+
+The following stay only on that iPhone and are excluded from iCloud sync, backup exports and device backups: each workplace’s name, coordinates and range; arrival and departure events; whether you are currently inside a workplace; days you marked as working elsewhere; and detected times waiting for your review. Detected times you don’t adopt, and the events behind them, are deleted after 90 days.
+
+To decide whether to suggest Workplace Automation, DoneAt also remembers on the device which of the last 14 days you changed a start or end time by hand. It keeps only the dates, never the times or any location. This list stays on the device: it is not synced, put in backup exports or included in device backups. Uninstalling DoneAt removes it.
+
+A detected time changes your hours only when you adopt it, or when you turn on automatic apply. An adopted time becomes part of your work records like any other edit. DoneAt also saves a short summary of where it came from: whether it was a start or end, whether it came from location, a Shortcuts automation or your own confirmation, when it was observed, received and adopted, how it was adopted, and the rule version and reasons used. This summary never contains coordinates, workplace names, addresses or Wi-Fi names. It syncs with your records when iCloud sync is on and is included in backup exports. You can remove a day’s source details from that day in Days; the work times stay.
+
+“Location verified” means your device’s location supports the start or end time you adopted. It is not approval by an employer, an exact entry time or proof that you worked the whole day.
+
+Shortcuts actions for arriving at and leaving work don’t use DoneAt’s location access; the Shortcuts automation you set up decides when to run them. Notifications about arrivals, departures and questions never include a workplace name, an address or pay.
 
 ## Sleep from Apple Health
 
@@ -38,7 +54,8 @@ From version 4.0, on iPhone and iPad you can choose to connect Apple Health unde
 - The sleep it reads is worked out on that device only, while a page is showing it: Days shows how long you slept each night, and the average of your last 30 nights sets your waking time in Life. It is discarded when the app goes to the background and read again the next time it is shown.
 - These figures are not uploaded, not saved in your records, not part of iCloud sync, and do not appear in backups, exported records files, weekly or monthly reports, share images, widgets or Apple Watch. No DoneAt server receives them, and they are not given to any third party.
 - Only two things sync and back up with your settings: the sleep source you chose (Apple Health or your own figure), and the hours per night you entered yourself. If you choose to use the 30-night average as your own figure, it is rounded to the half hour and becomes the figure you entered; it is then handled like any other setting and does not update on its own.
-- Each device asks for permission and reads on its own. A device that cannot read sleep from Apple Health uses the figure you entered and labels it as an estimate.
+- Each device asks for permission and reads on its own. A device that cannot read sleep from Apple Health uses the figure you entered and labels it as an estimate. On a Mac, DoneAt does not read Apple Health.
+- DoneAt does not use your sleep for advertising and gives no health advice.
 
 You can turn off DoneAt’s access at any time in the Health app or in system settings, or switch the sleep source back to your own figure in DoneAt.
 
@@ -124,7 +141,7 @@ On Android, DoneAt may ask Google Play to show a review prompt after a completed
 
 ## Widgets, Live Activities and device protection
 
-Widgets and Live Activities use the information needed to show your timer and progress, including Focus information where applicable. They do not include salary. Local notifications also omit salary. These surfaces may be visible on your Home Screen or Lock Screen; you can manage their visibility and notification permissions in the app and system settings.
+Widgets and Live Activities use the information needed to show your timer and progress, including Focus information where applicable. They do not include salary. Local notifications also omit salary, and Workplace Automation notifications also omit workplace names and addresses. Sleep from Apple Health never appears in widgets, Live Activities or on Apple Watch. These surfaces may be visible on your Home Screen or Lock Screen; you can manage their visibility and notification permissions in the app and system settings.
 
 When DoneAt asks you to authenticate to protect earnings or records, authentication is handled by the device through supported biometrics (such as Face ID, Touch ID or Android fingerprint or face authentication) or a device PIN, pattern or password. DoneAt receives the authentication result, not your biometric data or passcode. This protection is configured separately on each device.
 
@@ -139,7 +156,7 @@ DoneAt uses the following services to host pages, measure the official site and 
 - Vercel — hosting of the official site and the web timer; page-view and performance measurement on both
 - Upstash — storage of daily aggregate event counts for the official site and the web timer
 - GitHub — source code, release information, and update checks for GitHub-distributed desktop builds
-- Apple — app distribution, Plus payments and purchase verification through the App Store and StoreKit, and private iCloud sync when you choose to enable it on iPhone or iPad
+- Apple — app distribution, Plus payments and purchase verification through the App Store and StoreKit, private iCloud sync when you choose to enable it on iPhone or iPad, Location Services for Workplace Automation when you turn it on, and Apple Health when you allow DoneAt to read your sleep
 - Google — Android distribution and updates, Plus purchases and purchase verification through Google Play, purchase-state notifications through Cloud Pub/Sub, optional ratings and reviews, system backups where provided by Google, and ads on the web timer in a browser tab through Google AdSense
 - Cloudflare — hosting Android purchase verification, optional review-access authentication and their databases
 - Microsoft — distribution and updates for the Microsoft Store listing you open
@@ -151,6 +168,10 @@ DoneAt uses the following services to host pages, measure the official site and 
 On the web timer, clear this site’s data in your browser, including local storage and the language cookie. On Mac or Windows, uninstall the app and delete its data.
 
 On iPhone and iPad, uninstalling removes the data stored on that device. If you enabled iCloud sync, the private iCloud copy remains available to your other devices. Delete from iCloud in DoneAt’s Records & Data settings deletes the iCloud copy and clears the associated synced records on devices signed in to that Apple Account when they next sync. Removing records only from this device leaves the iCloud copy available to restore. Backup files you previously exported must be deleted separately from the places where you saved or shared them.
+
+On iPhone, deleting a workplace removes its location from DoneAt. Delete Automation Data, at the bottom of the Workplace Automation page, removes saved workplaces, events, pending times and days marked as working elsewhere from the device, and turns automation off. Turning off Location Detection stops monitoring. Adopted work times and their source details stay in your records until you change or delete them. Uninstalling removes everything stored on the device.
+
+DoneAt keeps nothing read from Apple Health, so there is no sleep data in DoneAt to delete. Your sleep stays in the Health app, where you manage it.
 
 On Android, you can remove records in Records & Data. Clearing app storage or uninstalling removes its local app data. Exported files must be deleted separately. System backup copies may remain under your device or account’s backup settings and may restore data when you reinstall or move to another device; manage those copies through the system backup provider. DoneAt cannot delete them for you. Deleting app data or uninstalling does not cancel a subscription; manage subscriptions in the store where you purchased them.
 
