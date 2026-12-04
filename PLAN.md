@@ -413,3 +413,13 @@
 - [x] 长文页排版与内链升级（`ContentArticle.astro`、`global.css`）：消除低对比硬编码透明度色（统一走 `--muted` / `--rule` / `--tile`），新增零水合页面快速目录（桌面右侧粘性大纲 + 窄屏折叠目录）、FAQ 编辑式编号及底部跨页引导链接条。
 - [x] SEO 与技术标头升级（`config.ts`、`jsonld.ts`、`BaseLayout.astro`、`vercel.json`、`docs/seo.md`、`scripts/check-seo.mjs`）：规范 19 语 `og:locale`（`ll_CC`）与 `og:locale:alternate`、`og:image:alt`/`twitter:image:alt`、`color-scheme`；`vi` 跳过无用 `GeistVF.woff2` 预加载；全站补齐 `BreadcrumbList`、`AboutPage`、`WebPage`（含 ISO `dateModified`）、`SoftwareApplication.installUrl` 与 `softwareRequirements`（保留既有 `offers` 0 元、`sameAs` 与 `llms.txt`）；`vercel.json` 补充静态资源缓存与安全响应头。
 - [ ] 真机浏览器明暗／多语视觉与交互复核（本轮沙箱内无法启动本地 Chrome，已完成海外与国内双构建、链接图谱、对比度、锚点与 SEO 全量自动验收）。
+
+## 2026-12-05 DoneAt 4.0 官网改版（分支 `feat/site-4-0-redesign`）
+
+- [x] 全站换 4.0「水位」色票与宽体特粗标题字；首页重写为八段（规则见 AGENTS 文末）。
+- [x] `site.json` `ios4Live` 一处切换「4.0 即将到来」与正式上架；两种状态都在浏览器实测。
+- [x] 首页文案全部取自 4.0 商店文案（`scripts/v4-copy.mjs`），素材取自 4.0 商店截图假数据（`scripts/v4-media.mjs`），19 语。
+- [x] 移除首屏实时卡片、滚动场景脚本与首页 Android 机位（`LiveShiftCard`、`home-scenes`、`home-story`、`AndroidHero`、`canvas-confetti`）。
+- [ ] 4.0 上架当天把 `ios4Live` 改为 `true`；Watch 截图重拍后重跑 `scripts/v4-media.mjs`。
+- [ ] th、ar、hi-IN、mr-IN、vi 的 4.0 商店文案尚未经母语者审阅（随商店文案一起）。
+

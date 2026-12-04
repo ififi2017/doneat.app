@@ -1,0 +1,81 @@
+---
+// An iPhone in Apple's official iPhone 17 Pro Max frame (Cosmic Orange,
+// assets/device/frames, Apple Design Resources) showing a DoneAt 4.0
+// capture. The capture is 1206 × 2622, the frame's screen hole the same ratio.
+import { Picture } from "astro:assets";
+import frameOrange from "../../assets/device/frames/iphone-17-pro-max-cosmic-orange.png";
+import type { HallLocale } from "../lib/config";
+import { v4Image } from "../lib/v4";
+
+interface Props {
+  locale: HallLocale;
+  shot: string;
+  alt: string;
+  priority?: boolean;
+  class?: string;
+  sizes?: string;
+}
+
+const { locale, shot, alt, priority = false, class: className, sizes = "(min-width: 1921px) 20vw, (min-width: 880px) 22rem, 70vw" } = Astro.props;
+const loading = priority ? "eager" : "lazy";
+const fetchpriority = priority ? "high" : "auto";
+---
+
+<div class:list={["v4-phone", className]}>
+  <div class="v4-phone-screen">
+    <Picture src={v4Image("iphone", locale, shot)} alt={alt} formats={["webp"]} fallbackFormat="webp" widths={[360, 720]} sizes={sizes} loading={loading} fetchpriority={fetchpriority} decoding="async" />
+  </div>
+  <Picture src={frameOrange} alt="" formats={["webp"]} fallbackFormat="webp" widths={[400, 800, 1200]} sizes={sizes} pictureAttributes={{ class: "v4-phone-frame" }} loading={loading} fetchpriority={fetchpriority} aria-hidden="true" />
+</div>
+
+<style>
+  /* Zero specificity, so the page decides each phone's width. */
+  :global(:where(.v4-phone)) {
+    position: relative;
+    width: 100%;
+    isolation: isolate;
+  }
+  .v4-phone::before {
+    content: "";
+    position: absolute;
+    inset: 0.7% 1.4%;
+    z-index: -1;
+    border-radius: 19% / 9.3%;
+    box-shadow: 0 1.75rem 3.5rem color-mix(in srgb, var(--color-plum) 30%, transparent);
+    pointer-events: none;
+  }
+  .v4-phone-screen {
+    position: absolute;
+    top: 2.2%;
+    left: 5.102041%;
+    width: 89.795918%;
+    height: 95.6%;
+    overflow: hidden;
+    border-radius: 14.4% / 6.62%;
+    background: var(--color-cream);
+  }
+  .v4-phone-screen :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .v4-phone-frame {
+    position: relative;
+    z-index: 1;
+    display: block;
+    pointer-events: none;
+    user-select: none;
+  }
+  .v4-phone-frame :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  @media (prefers-color-scheme: dark) {
+    .v4-phone::before {
+      box-shadow: 0 1.75rem 3.5rem rgb(0 0 0 / 0.55);
+    }
+  }
+</style>

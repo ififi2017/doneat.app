@@ -1,0 +1,1864 @@
+{
+  "en": {
+    "storeLocale": "en-US",
+    "name": "DoneAt: Shift Countdown Timer",
+    "subtitle": "Work Schedule, Rota & Earnings",
+    "promo": "DoneAt 4.0: One day, filled. Know when you’re done, at a glance. Counting down without opening the app. Arrive at work, and your start is recorded.",
+    "question": "How many hours until your shift ends? How much have you made today? DoneAt answers both. Set your start and end times, and the countdown takes out your lunch break, so you see how much work is really left. The basic shift countdown is always free.",
+    "heroTitle": "Know when you’re done, at a glance.",
+    "heroSub": "Counted to the second, with today’s earnings worked out.",
+    "surfacesTitle": "Phone away, still counting down.",
+    "surfacesSub": "Widgets and Apple Watch show it too.",
+    "surfacesSubIpad": "Home Screen and Lock Screen widgets show it too.",
+    "tagline": "Full means done.",
+    "shots": {
+      "workplace": {
+        "title": "Arrive at work, and your start is recorded.",
+        "sub": "Leaving is recorded too, so staying late counts as overtime."
+      },
+      "days-month": {
+        "title": "Day by day, the whole month at a glance.",
+        "sub": "Hours worked and overtime, one cell a day."
+      },
+      "schedule": {
+        "title": "Rotating shifts and night shifts fit right in.",
+        "sub": "Pick a shift, then swipe across the calendar."
+      },
+      "leave": {
+        "title": "Take fewer days off, rest for more.",
+        "sub": "Finds the longest breaks from your holidays and schedule."
+      },
+      "focus": {
+        "title": "Your workday, laid out in focus blocks.",
+        "sub": "Plan tasks and breaks that keep lunch free and end before you clock off."
+      },
+      "day": {
+        "title": "Your whole day, laid out.",
+        "sub": "Work, overtime and your own time on one timeline."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: One day, filled",
+      "body": "Redesigned from the ground up. Now is your day, filling up: it rises while you work, holds at lunch, and overtime spills over the top. Four tabs: Now, Focus, Days and Me."
+    },
+    "watch": {
+      "heading": "On your wrist, too",
+      "body": "The Apple Watch app is free and redrawn. Clock out, set overtime or end lunch from your wrist, and see the day's level on your watch face."
+    },
+    "work": {
+      "heading": "However you work",
+      "items": [
+        "9 to 5, alternating weeks, rotating shifts, night shifts past midnight: you can schedule them all.",
+        "Set your own lunch break. When lunch starts, the countdown pauses, and that time doesn't count toward your hours.",
+        "Came in early, leaving early, working overtime, or want to time a day you weren't scheduled? Just change that day, not your whole schedule.",
+        "Free roster: if your shifts are all over the place, plan each day yourself. The brush makes it quick: pick a shift, then tap or swipe across the calendar. Different summer and winter hours? Shifts can switch times by date automatically.",
+        "Want to see your pay? Turn on Money Earned Today, plus weekly and yearly totals. Overtime pay is set once each for workdays, rest days and public holidays. Rather not? Leave it off.",
+        "Get reminders to start, stop, take lunch, or get up and move.",
+        "Plan time off: enter how much leave and comp time you have left. DoneAt checks holidays and your shifts, finds the time off that works, and adds the one you pick in one tap.",
+        "Can read your sleep from Apple Health to show how long you slept each night in Days and work out your waking time in Life."
+      ]
+    },
+    "glance": {
+      "heading": "No need to open the app",
+      "body": "Home Screen and Lock Screen widgets, Live Activities and the Dynamic Island, all redrawn. iPhone landscape, iPad and iPhone Duo each get their own layout. Share your countdown, your week or a time-off plan. Available in 19 languages, following your system language."
+    },
+    "free": {
+      "heading": "Free to use",
+      "body": "The shift countdown, the Apple Watch app and recording with Shortcuts are always free. So are your last 7 days of records, exporting or deleting your data, your total overtime hours and 3 time-off plan searches."
+    },
+    "plus": {
+      "heading": "DoneAt Plus includes:",
+      "items": [
+        "Workplace Automation: save up to five workplaces, and DoneAt records when you arrive and leave, for you to review or apply automatically.",
+        "Older records and the Year view.",
+        "Life view: add life milestones and the pay for each job, look back, and get a rough idea of your lifetime earnings before tax.",
+        "Edit any past day in Days.",
+        "Focus: schedule tasks, focus and break blocks. The timer never eats into lunch or runs past the end of your shift.",
+        "As many time-off plan searches as you like.",
+        "Shift alarms: wake up at the time you set before every shift.",
+        "Weekly, monthly and yearly reports that look back on how much you worked and how much you rested.",
+        "iCloud sync. If your subscription ends, sync that's already on keeps working.",
+        "Plus widgets."
+      ]
+    },
+    "billing": "Subscribe monthly or yearly, or buy Lifetime once. New yearly subscribers get 7 days free. Subscriptions renew automatically, and you can cancel anytime.",
+    "privacy": {
+      "heading": "Your data, your call",
+      "items": [
+        "Your data stays on your device by default. Turn on iCloud sync and your records, pay and settings go to your own private Apple database. Notifications only show time and progress, never your pay, and shared images and links only include shift times. No sign-up, no ads.",
+        "Workplace locations stay on your iPhone. Sleep from Apple Health is never saved or synced."
+      ]
+    },
+    "carryOver": "Your shifts, records and settings carry over.",
+    "tabs": {
+      "now": "Now",
+      "focus": "Focus",
+      "days": "Days",
+      "me": "Me"
+    }
+  },
+  "zh-CN": {
+    "storeLocale": "zh-Hans",
+    "name": "DoneAt - 下班倒计时·倒班排班",
+    "subtitle": "离下班还有多久，今天挣了多少",
+    "promo": "DoneAt 4.0：一天，就是一格。几点下班，一眼就知道。不打开 App，也在倒计时。到公司，自动记下上班。",
+    "question": "还有几个小时下班？今天这班挣了多少？ DoneAt 就是回答这两个问题的。设好上下班时间，倒计时会自动扣掉午休，算的是你真正还要干多久。基础的下班倒计时一直免费。",
+    "heroTitle": "几点下班，一眼就知道。",
+    "heroSub": "倒计时到秒，顺便算好今天赚了多少。",
+    "surfacesTitle": "不在手上，也在倒计时。",
+    "surfacesSub": "小组件和 Apple Watch 同步显示。",
+    "surfacesSubIpad": "主屏幕和锁定屏幕的小组件同步显示。",
+    "tagline": "满格，就下班。",
+    "shots": {
+      "workplace": {
+        "title": "到公司，自动记下上班。",
+        "sub": "离开时也记下，晚走就是加班。"
+      },
+      "days-month": {
+        "title": "每天一格，月底一眼看完。",
+        "sub": "上了多久、加了多少班，一天一格记下来。"
+      },
+      "schedule": {
+        "title": "轮班、夜班，都排得进来。",
+        "sub": "选好班次，在日历上一滑就填好。"
+      },
+      "leave": {
+        "title": "少请几天假，多休几天。",
+        "sub": "结合节假日和班表，找出能连休的方案。"
+      },
+      "focus": {
+        "title": "上班时间，排成一段段专注。",
+        "sub": "排好待办和休息，不占午休，也不拖过下班。"
+      },
+      "day": {
+        "title": "一天怎么过，摊开来看。",
+        "sub": "上班、加班和自己的时间，排在同一条时间线上。"
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0：一天，就是一格",
+      "body": "从头到尾重新设计。“现在”整页就是今天这一格：上班时慢慢装满，午休时停住，加班就溢出来。四个页签：现在、专注、日子、我的。"
+    },
+    "watch": {
+      "heading": "手腕上也能看",
+      "body": "Apple Watch 版免费，也整个重画。在手腕上就能下班、设置加班、提前结束午休，表盘上看得到今天的水位。"
+    },
+    "work": {
+      "heading": "不管你怎么上班",
+      "items": [
+        "朝九晚五、大小周、轮班轮休、跨过零点的夜班，都能排。",
+        "午休时间自己定，到了午休倒计时会暂停，这段时间不算进你的工时。",
+        "临时早来、早走、加班，或者某天没排班也想计时，改当天就行，不用动整个排班。",
+        "自由排班：班次不固定也没关系，每天上什么班自己排。排的时候有画笔帮忙，选好班次，在月历上点一下或一路划过去就填好了。夏天冬天作息不一样，也可以让班次按日期自动换时间。",
+        "想看工资就打开今日已赚，还有本周和今年的收入汇总。加班费按平日、休息日、法定节假日各设一次。不想看就关着。",
+        "上下班、午休、该起来活动一下，都可以提醒你。",
+        "休假规划：记下年假、调休还剩几天，它会结合节假日和排班找出能休的方案，定了就一键排进去。",
+        "可读取 Apple 健康的睡眠，在日子里显示每晚睡多久、计算人生页的醒着时间。"
+      ]
+    },
+    "glance": {
+      "heading": "不打开 App 也能看",
+      "body": "主屏幕和锁屏的小组件、实时活动、灵动岛全部重画。iPhone 横屏、iPad、iPhone Duo 都有自己的布局。倒计时、这一周、请假方案都能分享。支持 19 种语言，跟着系统走。"
+    },
+    "free": {
+      "heading": "免费就能用",
+      "body": "下班倒计时、Apple Watch 版、用快捷指令记录上下班一直免费。最近 7 天的记录、导出和删除数据、加班总时长，以及 3 次休假方案查询，也都免费。"
+    },
+    "plus": {
+      "heading": "DoneAt Plus 包括：",
+      "items": [
+        "工作地点自动化：最多保存五个工作地点，到达和离开时 DoneAt 会记下来，你可以先复核，也可以自动应用。",
+        "更早的记录和年视图。",
+        "人生视图：加上人生节点和每段工作的薪资，回看过去，也估一估这辈子税前大概能挣多少。",
+        "在日子里补改以前的任何一天。",
+        "专注：排好待办、专注和休息时段，计时不会占用午休，也不会拖过下班。",
+        "不限次数查询休假方案。",
+        "班次闹钟：每个班开始前，按你设的时间叫你起床。",
+        "周报、月报和年报，回头看看这段时间干了多少、歇了多少。",
+        "iCloud 同步。订阅到期后，已经开着的同步不会断。",
+        "Plus 小组件。"
+      ]
+    },
+    "billing": "可以按月或按年订阅，也可以一次买下终身版。首次订阅年订可以免费试用 7 天。订阅会自动续期，随时可以取消。",
+    "privacy": {
+      "heading": "数据在你手里",
+      "items": [
+        "数据默认只存在你的设备上。打开 iCloud 同步后，记录、薪资和设置会存进你自己的 Apple 私有数据库。通知里只有时间和进度，不会出现工资；分享出去的图片和链接也只带班次时间。不用注册，没有广告。",
+        "工作地点的位置只留在你的手机里。Apple 健康的睡眠不会保存，也不会同步。"
+      ]
+    },
+    "carryOver": "升级后，班次、记录和设置都还在。",
+    "tabs": {
+      "now": "现在",
+      "focus": "专注",
+      "days": "日子",
+      "me": "我的"
+    }
+  },
+  "zh-TW": {
+    "storeLocale": "zh-Hant",
+    "name": "DoneAt - 下班倒數計時・班表",
+    "subtitle": "輪班排班、薪水計算、動態島小工具",
+    "promo": "DoneAt 4.0：一天，就是一格。幾點下班，一眼就知道。不打開 App，也在倒數。到公司，自動記下上班。",
+    "question": "還有幾個小時下班？今天這班賺了多少？ DoneAt 就是回答這兩個問題的。設好上下班時間，倒數會自動扣掉午休，算的是你真正還要做多久。基本的下班倒數一直免費。",
+    "heroTitle": "幾點下班，一眼就知道。",
+    "heroSub": "倒數到秒，順便算好今天賺了多少。",
+    "surfacesTitle": "不在手上，也在倒數。",
+    "surfacesSub": "小工具和 Apple Watch 同步顯示。",
+    "surfacesSubIpad": "主畫面和鎖定畫面的小工具同步顯示。",
+    "tagline": "滿格，就下班。",
+    "shots": {
+      "workplace": {
+        "title": "到公司，自動記下上班。",
+        "sub": "離開時也記下，晚走就是加班。"
+      },
+      "days-month": {
+        "title": "每天一格，月底一眼看完。",
+        "sub": "上了多久、加了多少班，一天一格記下來。"
+      },
+      "schedule": {
+        "title": "輪班、夜班，都排得進來。",
+        "sub": "選好班次，在月曆上一滑就填好。"
+      },
+      "leave": {
+        "title": "少請幾天假，多休幾天。",
+        "sub": "結合假日和班表，找出能連休的方案。"
+      },
+      "focus": {
+        "title": "上班時間，排成一段段專注。",
+        "sub": "排好待辦和休息，不占午休，也不拖過下班。"
+      },
+      "day": {
+        "title": "一天怎麼過，攤開來看。",
+        "sub": "上班、加班和自己的時間，排在同一條時間線上。"
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0：一天，就是一格",
+      "body": "從頭到尾重新設計。「現在」整頁就是今天這一格：上班時慢慢裝滿，午休時停住，加班就滿出來。四個分頁：現在、專注、日子、我的。"
+    },
+    "watch": {
+      "heading": "手腕上也能看",
+      "body": "Apple Watch 版免費，也整個重畫。在手腕上就能下班、設定加班、提早結束午休，錶面上看得到今天的水位。"
+    },
+    "work": {
+      "heading": "不管你怎麼上班",
+      "items": [
+        "朝九晚五、隔週休、輪班輪休、跨過午夜的夜班，都能排。",
+        "午休時間自己定，午休時倒數會暫停，這段時間不算進你的工時。",
+        "臨時提早到、提早走、加班，或某天沒排班也想計時，改當天就好，不用動整個班表。",
+        "自由排班：班次不固定也沒關係，每天上什麼班自己排。排的時候有畫筆幫忙，選好班次，在月曆上點一下或一路滑過去就填好了。夏天冬天作息不一樣，也可以讓班次依日期自動換時間。",
+        "想看薪水就打開今日已賺，還有本週和今年的收入摘要。加班費分平日、休息日、國定假日各設一次。不想看就關著。",
+        "上下班、午休、該起來動一動，都可以提醒你。",
+        "規劃休假：記下特休、補休還剩幾天，它會結合節假日和班表找出能休的方案，定了就一鍵排進去。",
+        "可讀取 Apple 健康的睡眠，在日子裡顯示每晚睡多久、計算人生頁的醒著時間。"
+      ]
+    },
+    "glance": {
+      "heading": "不打開 App 也能看",
+      "body": "主畫面和鎖定畫面的小工具、即時動態、動態島全部重畫。iPhone 橫向、iPad、iPhone Duo 都有自己的版面。倒數、這一週、請假方案都能分享。支援 19 種語言，跟著系統走。"
+    },
+    "free": {
+      "heading": "免費就能用",
+      "body": "下班倒數、Apple Watch 版、用捷徑記錄上下班一直免費。最近 7 天的紀錄、匯出和刪除資料、加班總時數，以及 3 次休假方案查詢，也都免費。"
+    },
+    "plus": {
+      "heading": "DoneAt Plus 包括：",
+      "items": [
+        "工作地點自動化：最多儲存五個工作地點，抵達和離開時 DoneAt 會記下來，你可以先複核，也可以自動套用。",
+        "較早的紀錄和年檢視。",
+        "人生檢視：加上人生里程碑和每段工作的薪資，回顧過去，也估一估這輩子稅前大概能賺多少。",
+        "在日子裡補改以前的任何一天。",
+        "專注：排好待辦、專注和休息時段，計時不會占用午休，也不會拖過下班。",
+        "不限次數查詢休假方案。",
+        "班次鬧鐘：每個班開始前，依你設的時間叫你起床。",
+        "週報、月報與年報，回頭看看這段時間做了多少、休了多少。",
+        "iCloud 同步。訂閱到期後，已經開著的同步不會斷。",
+        "Plus 小工具。"
+      ]
+    },
+    "billing": "可以按月或按年訂閱，也可以一次買下終身版。第一次訂閱年訂可以免費試用 7 天。訂閱會自動續訂，隨時可以取消。",
+    "privacy": {
+      "heading": "資料在你手裡",
+      "items": [
+        "資料預設只存在你的裝置上。打開 iCloud 同步後，紀錄、薪資和設定會存進你自己的 Apple 私人資料庫。通知裡只有時間和進度，不會出現薪水；分享出去的圖片和連結也只帶班次時間。免註冊、無廣告。",
+        "工作地點的位置只留在你的手機。Apple 健康的睡眠不會儲存，也不會同步。"
+      ]
+    },
+    "carryOver": "升級後，班次、紀錄和設定都還在。",
+    "tabs": {
+      "now": "現在",
+      "focus": "專注",
+      "days": "日子",
+      "me": "我的"
+    }
+  },
+  "zh-HK": {
+    "storeLocale": "zh-Hant",
+    "name": "DoneAt - 下班倒數計時・班表",
+    "subtitle": "輪班排班、薪水計算、動態島小工具",
+    "promo": "DoneAt 4.0：一天，就是一格。幾點下班，一眼就知道。不打開 App，也在倒數。到公司，自動記下上班。",
+    "question": "還有幾個小時下班？今天這班賺了多少？ DoneAt 就是回答這兩個問題的。設好上下班時間，倒數會自動扣掉午休，算的是你真正還要做多久。基本的下班倒數一直免費。",
+    "heroTitle": "幾點下班，一眼就知道。",
+    "heroSub": "倒數到秒，順便算好今天賺了多少。",
+    "surfacesTitle": "不在手上，也在倒數。",
+    "surfacesSub": "小工具和 Apple Watch 同步顯示。",
+    "surfacesSubIpad": "主畫面和鎖定畫面的小工具同步顯示。",
+    "tagline": "滿格，就下班。",
+    "shots": {
+      "workplace": {
+        "title": "到公司，自動記下上班。",
+        "sub": "離開時也記下，晚走就是加班。"
+      },
+      "days-month": {
+        "title": "每天一格，月底一眼看完。",
+        "sub": "上了多久、加了多少班，一天一格記下來。"
+      },
+      "schedule": {
+        "title": "輪班、夜班，都排得進來。",
+        "sub": "選好班次，在月曆上一滑就填好。"
+      },
+      "leave": {
+        "title": "少請幾天假，多休幾天。",
+        "sub": "結合假日和班表，找出能連休的方案。"
+      },
+      "focus": {
+        "title": "上班時間，排成一段段專注。",
+        "sub": "排好待辦和休息，不占午休，也不拖過下班。"
+      },
+      "day": {
+        "title": "一天怎麼過，攤開來看。",
+        "sub": "上班、加班和自己的時間，排在同一條時間線上。"
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0：一天，就是一格",
+      "body": "從頭到尾重新設計。「現在」整頁就是今天這一格：上班時慢慢裝滿，午休時停住，加班就滿出來。四個分頁：現在、專注、日子、我的。"
+    },
+    "watch": {
+      "heading": "手腕上也能看",
+      "body": "Apple Watch 版免費，也整個重畫。在手腕上就能下班、設定加班、提早結束午休，錶面上看得到今天的水位。"
+    },
+    "work": {
+      "heading": "不管你怎麼上班",
+      "items": [
+        "朝九晚五、隔週休、輪班輪休、跨過午夜的夜班，都能排。",
+        "午休時間自己定，午休時倒數會暫停，這段時間不算進你的工時。",
+        "臨時提早到、提早走、加班，或某天沒排班也想計時，改當天就好，不用動整個班表。",
+        "自由排班：班次不固定也沒關係，每天上什麼班自己排。排的時候有畫筆幫忙，選好班次，在月曆上點一下或一路滑過去就填好了。夏天冬天作息不一樣，也可以讓班次依日期自動換時間。",
+        "想看薪水就打開今日已賺，還有本週和今年的收入摘要。加班費分平日、休息日、國定假日各設一次。不想看就關著。",
+        "上下班、午休、該起來動一動，都可以提醒你。",
+        "規劃休假：記下特休、補休還剩幾天，它會結合節假日和班表找出能休的方案，定了就一鍵排進去。",
+        "可讀取 Apple 健康的睡眠，在日子裡顯示每晚睡多久、計算人生頁的醒著時間。"
+      ]
+    },
+    "glance": {
+      "heading": "不打開 App 也能看",
+      "body": "主畫面和鎖定畫面的小工具、即時動態、動態島全部重畫。iPhone 橫向、iPad、iPhone Duo 都有自己的版面。倒數、這一週、請假方案都能分享。支援 19 種語言，跟著系統走。"
+    },
+    "free": {
+      "heading": "免費就能用",
+      "body": "下班倒數、Apple Watch 版、用捷徑記錄上下班一直免費。最近 7 天的紀錄、匯出和刪除資料、加班總時數，以及 3 次休假方案查詢，也都免費。"
+    },
+    "plus": {
+      "heading": "DoneAt Plus 包括：",
+      "items": [
+        "工作地點自動化：最多儲存五個工作地點，抵達和離開時 DoneAt 會記下來，你可以先複核，也可以自動套用。",
+        "較早的紀錄和年檢視。",
+        "人生檢視：加上人生里程碑和每段工作的薪資，回顧過去，也估一估這輩子稅前大概能賺多少。",
+        "在日子裡補改以前的任何一天。",
+        "專注：排好待辦、專注和休息時段，計時不會占用午休，也不會拖過下班。",
+        "不限次數查詢休假方案。",
+        "班次鬧鐘：每個班開始前，依你設的時間叫你起床。",
+        "週報、月報與年報，回頭看看這段時間做了多少、休了多少。",
+        "iCloud 同步。訂閱到期後，已經開著的同步不會斷。",
+        "Plus 小工具。"
+      ]
+    },
+    "billing": "可以按月或按年訂閱，也可以一次買下終身版。第一次訂閱年訂可以免費試用 7 天。訂閱會自動續訂，隨時可以取消。",
+    "privacy": {
+      "heading": "資料在你手裡",
+      "items": [
+        "資料預設只存在你的裝置上。打開 iCloud 同步後，紀錄、薪資和設定會存進你自己的 Apple 私人資料庫。通知裡只有時間和進度，不會出現薪水；分享出去的圖片和連結也只帶班次時間。免註冊、無廣告。",
+        "工作地點的位置只留在你的手機。Apple 健康的睡眠不會儲存，也不會同步。"
+      ]
+    },
+    "carryOver": "升級後，班次、紀錄和設定都還在。",
+    "tabs": {
+      "now": "現在",
+      "focus": "專注",
+      "days": "日子",
+      "me": "我的"
+    }
+  },
+  "ja": {
+    "storeLocale": "ja",
+    "name": "DoneAt - 定時・退勤カウントダウン",
+    "subtitle": "夜勤・交代勤務のシフト表と給料計算",
+    "promo": "DoneAt 4.0：1日は、ひとつのマス。何時に終わるか、ひと目で。アプリを開かなくても、カウントダウン。会社に着いたら、出勤を自動で記録。",
+    "question": "退勤まであと何時間？今日のシフトでいくら稼いだ？ DoneAtはこの2つに答えるアプリです。始業と終業の時刻を設定すれば、カウントダウンが昼休みを自動で差し引き、本当に働く残り時間を表示します。基本の退勤カウントダウンはずっと無料です。",
+    "heroTitle": "何時に終わるか、ひと目で。",
+    "heroSub": "秒までカウントダウン。今日の収入も計算済み。",
+    "surfacesTitle": "手に持っていなくても、カウントダウン。",
+    "surfacesSub": "ウィジェットとApple Watchにも表示。",
+    "surfacesSubIpad": "ホーム画面とロック画面のウィジェットにも表示。",
+    "tagline": "満タンで、退勤。",
+    "shots": {
+      "workplace": {
+        "title": "会社に着いたら、出勤を自動で記録。",
+        "sub": "職場を出た時刻も記録。遅くまで残れば残業に。"
+      },
+      "days-month": {
+        "title": "1日1マス、月末にひと目で振り返り。",
+        "sub": "勤務時間と残業を、1日1マスで記録。"
+      },
+      "schedule": {
+        "title": "交代制も夜勤も、まとめて組める。",
+        "sub": "シフトを選んで、カレンダーをなぞるだけ。"
+      },
+      "leave": {
+        "title": "休みは少なく取って、長く休む。",
+        "sub": "祝日と勤務表から、いちばん長い連休を探します。"
+      },
+      "focus": {
+        "title": "勤務時間を、フォーカスのブロックに。",
+        "sub": "タスクと休憩を、昼休みを避けて退勤前までに。"
+      },
+      "day": {
+        "title": "1日の過ごし方を、広げて見る。",
+        "sub": "仕事、残業、自分の時間を1本のタイムラインに。"
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0：1日は、ひとつのマス",
+      "body": "一から作り直しました。「いま」は画面全体が今日のマス。働くほど満ちていき、昼休みは止まり、残業はあふれ出します。タブはいま・フォーカス・日々・自分の4つ。"
+    },
+    "watch": {
+      "heading": "手首でも見られる",
+      "body": "Apple Watch版は無料で、こちらも描き直しました。手首から退勤、残業の設定、昼休みの早めの終了ができ、文字盤で今日の水位が見られます。"
+    },
+    "work": {
+      "heading": "どんな働き方でも",
+      "items": [
+        "定時勤務、隔週休み、交代勤務、日付をまたぐ夜勤も、すべて組めます。",
+        "昼休みは自分で設定。昼休み中はカウントダウンが止まり、その時間は勤務時間に入りません。",
+        "早出、早退、残業、シフトがない日の計測も、その日だけ変えればOK。シフト全体を作り直す必要はありません。",
+        "自由シフト：シフトが決まっていなくても大丈夫。毎日の勤務を自分で組めます。塗り分け機能を使えば、シフトを選んで月間カレンダーをタップするか、なぞるだけで入力完了。夏と冬で勤務時間が違うなら、日付に合わせてシフトの時間を自動で切り替えることもできます。",
+        "給料が気になるときは今日の収入見込みをオン。週と年の収入サマリーも見られます。残業代は平日・休みの日・祝日でそれぞれ一度設定するだけ。見たくなければオフのままで。",
+        "始業・終業、昼休み、体を動かす時間をリマインダーでお知らせ。",
+        "休暇の計画：年次有給休暇や代休の残りを入れると、祝日とシフトに合わせて取れる休暇プランを探します。決まったらワンタップで追加。",
+        "Appleヘルスケアの睡眠データを読み取り、「日々」に毎晩の睡眠時間を表示し、「人生」で起きている時間を計算できます。"
+      ]
+    },
+    "glance": {
+      "heading": "アプリを開かなくても見られる",
+      "body": "ホーム画面とロック画面のウィジェット、ライブアクティビティ、Dynamic Islandをすべて描き直しました。iPhoneの横向き、iPad、iPhone Duoにはそれぞれのレイアウトがあります。カウントダウン、今週、休暇プランを共有できます。19言語に対応し、システムの言語に合わせて表示します。"
+    },
+    "free": {
+      "heading": "無料で使える機能",
+      "body": "退勤カウントダウン、Apple Watch版、ショートカットでの記録はずっと無料。直近7日間の記録、データの書き出しと削除、残業の合計時間、休暇プランの検索3回も無料です。"
+    },
+    "plus": {
+      "heading": "DoneAt Plusでできること：",
+      "items": [
+        "勤務先の自動記録：勤務先を最大5か所保存すると、着いたときと出たときをDoneAtが記録します。確認してから反映することも、自動で反映することもできます。",
+        "過去の記録と年ビュー。",
+        "ライフビュー：人生の節目や仕事ごとの給与を追加して、これまでを振り返り、生涯の税引き前収入の目安も確認。",
+        "日々で過去の日付を修正。",
+        "フォーカス：タスク、集中、休憩の時間を計画。タイマーが昼休みに食い込んだり、終業を過ぎたりすることはありません。",
+        "休暇プランを回数無制限で検索。",
+        "シフトアラーム：各シフトの前、設定した時間に起こします。",
+        "週・月・年のレポートで、どれだけ働いて、どれだけ休んだかを振り返り。",
+        "iCloud同期。サブスクリプションが終了しても、オンにしてある同期は止まりません。",
+        "Plusウィジェット。"
+      ]
+    },
+    "billing": "月額・年額のサブスクリプションのほか、買い切りプランを一度だけ購入することもできます。年額プランを初めて購読する方は7日間無料でお試しいただけます。サブスクリプションは自動更新され、いつでも解約できます。",
+    "privacy": {
+      "heading": "データはあなたのもの",
+      "items": [
+        "データは標準でデバイス内にのみ保存されます。iCloud同期をオンにすると、記録・給与・設定はあなた専用のAppleのプライベートデータベースに保存されます。通知には時刻と進捗だけが表示され、給与は出ません。共有する画像やリンクにも勤務時間しか含まれません。登録不要、広告なし。",
+        "勤務先の位置情報はiPhoneの中だけに残ります。Appleヘルスケアの睡眠は保存も同期もしません。"
+      ]
+    },
+    "carryOver": "シフト、記録、設定はアップデート後も引き継がれます。",
+    "tabs": {
+      "now": "いま",
+      "focus": "フォーカス",
+      "days": "日々",
+      "me": "自分"
+    }
+  },
+  "ko": {
+    "storeLocale": "ko",
+    "name": "DoneAt - 퇴근 카운트다운·교대근무",
+    "subtitle": "3교대 근무표, 위젯, 오늘 번 돈",
+    "promo": "DoneAt 4.0: 하루는 한 칸. 퇴근 시간, 한눈에. 앱을 열지 않아도 카운트다운. 회사에 도착하면 출근 자동 기록.",
+    "question": "퇴근까지 몇 시간 남았을까요? 오늘 근무로 얼마 벌었을까요? DoneAt은 이 두 가지에 답해 줘요. 출퇴근 시간만 정하면 점심시간을 알아서 빼고, 실제로 일해야 하는 남은 시간을 보여줘요. 기본 퇴근 카운트다운은 언제나 무료예요.",
+    "heroTitle": "퇴근 시간, 한눈에.",
+    "heroSub": "초 단위 카운트다운에 오늘 번 금액까지.",
+    "surfacesTitle": "손에 없어도 카운트다운.",
+    "surfacesSub": "위젯과 Apple Watch에도 함께 보여요.",
+    "surfacesSubIpad": "홈 화면과 잠금 화면 위젯에도 함께 보여요.",
+    "tagline": "가득 차면, 퇴근.",
+    "shots": {
+      "workplace": {
+        "title": "회사에 도착하면 출근 자동 기록.",
+        "sub": "퇴근도 기록돼요. 늦게 남으면 초과 근무로."
+      },
+      "days-month": {
+        "title": "하루 한 칸, 월말에 한눈에.",
+        "sub": "근무 시간과 초과 근무, 하루 한 칸."
+      },
+      "schedule": {
+        "title": "교대 근무도 야간 근무도 다 넣을 수 있어요.",
+        "sub": "근무를 고르고 달력 위를 쓸어 넘기면 끝."
+      },
+      "leave": {
+        "title": "휴가는 적게, 쉬는 날은 길게.",
+        "sub": "공휴일과 근무표로 가장 긴 연휴를 찾아요."
+      },
+      "focus": {
+        "title": "근무 시간을 집중 블록으로.",
+        "sub": "할 일과 휴식을 점심시간은 피하고 퇴근 전까지."
+      },
+      "day": {
+        "title": "나의 하루, 펼쳐 보기.",
+        "sub": "근무, 초과 근무, 내 시간을 하나의 타임라인에."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: 하루는 한 칸",
+      "body": "처음부터 새로 디자인했어요. '지금'은 화면 전체가 오늘의 한 칸이에요. 일할수록 차오르고, 점심시간엔 멈추고, 초과 근무는 넘쳐흘러요. 탭은 지금, 집중, 나날, 나 네 개예요."
+    },
+    "watch": {
+      "heading": "손목에서도 확인",
+      "body": "Apple Watch 버전은 무료이고 새로 그렸어요. 손목에서 퇴근하고, 초과 근무를 정하고, 점심을 일찍 끝낼 수 있어요. 시계 페이스에서 오늘의 수위가 보여요."
+    },
+    "work": {
+      "heading": "어떻게 일하든",
+      "items": [
+        "주 5일 근무, 격주 근무, 교대 근무, 자정을 넘기는 야간 근무까지 모두 짤 수 있어요.",
+        "점심시간은 직접 정해요. 점심시간이 되면 카운트다운이 멈추고, 그 시간은 근무 시간에 들어가지 않아요.",
+        "일찍 출근하거나 일찍 퇴근할 때, 야근할 때, 근무가 없는 날 시간을 재고 싶을 때도 그날만 바꾸면 돼요. 근무표 전체를 손댈 필요가 없어요.",
+        "자유 근무표: 근무가 들쭉날쭉해도 괜찮아요. 날마다 직접 짜면 돼요. 근무 칠하기로 근무를 고르고 달력을 탭하거나 쓸어 주면 끝이에요. 여름과 겨울 근무 시간이 다르면 날짜에 맞춰 근무 시간이 자동으로 바뀌게 할 수도 있어요.",
+        "급여가 궁금하면 오늘 번 금액을 켜세요. 이번 주와 올해 수입 요약도 볼 수 있어요. 초과 근무 수당은 평일, 휴무일, 공휴일별로 한 번씩만 정하면 돼요. 보기 싫으면 꺼 두면 돼요.",
+        "출근, 퇴근, 점심시간, 잠깐 일어나 움직일 때를 알려 드려요.",
+        "휴가 계획: 남은 연차와 대체휴가를 적어 두면 공휴일과 근무표에 맞춰 쉴 수 있는 계획을 찾아 줘요. 정하면 한 번에 일정에 넣어요.",
+        "Apple 건강의 수면 기록을 읽어 '나날'에 매일 밤 잔 시간을 보여 주고, '인생'에서 깨어 있는 시간을 계산할 수 있어요."
+      ]
+    },
+    "glance": {
+      "heading": "앱을 열지 않아도 보여요",
+      "body": "홈 화면과 잠금 화면 위젯, 실시간 액티비티, Dynamic Island를 모두 새로 그렸어요. iPhone 가로 모드, iPad, iPhone Duo는 각자 레이아웃이 있어요. 카운트다운, 이번 주, 휴가 계획을 공유할 수 있어요. 19개 언어를 지원하고 시스템 언어를 따라가요."
+    },
+    "free": {
+      "heading": "무료로 쓸 수 있어요",
+      "body": "퇴근 카운트다운, Apple Watch 버전, 단축어로 기록하기는 항상 무료예요. 최근 7일 기록, 데이터 내보내기와 삭제, 초과 근무 합계, 휴가 계획 검색 3회도 무료예요."
+    },
+    "plus": {
+      "heading": "DoneAt Plus에 포함된 기능:",
+      "items": [
+        "근무지 자동화: 근무지를 최대 5곳까지 저장하면 도착하고 떠날 때 DoneAt이 기록해요. 먼저 확인하거나 자동으로 반영할 수 있어요.",
+        "이전 기록과 연간 보기.",
+        "인생 보기: 삶의 이정표와 직장별 급여를 넣어 지난날을 돌아보고, 평생 세전 수입이 대략 얼마일지도 가늠해 봐요.",
+        "나날에서 지난 날짜 수정.",
+        "집중: 할 일, 집중, 휴식 시간을 계획해요. 타이머가 점심시간을 침범하거나 퇴근 시간을 넘기지 않아요.",
+        "휴가 계획 검색 무제한.",
+        "근무 알람: 근무가 시작되기 전, 정한 시간에 깨워 줘요.",
+        "주간·월간·연간 리포트로 얼마나 일하고 얼마나 쉬었는지 돌아보기.",
+        "iCloud 동기화. 구독이 끝나도 이미 켜 둔 동기화는 계속돼요.",
+        "Plus 위젯."
+      ]
+    },
+    "billing": "월간이나 연간으로 구독하거나, 평생 이용권을 한 번에 구매할 수 있어요. 연간 구독을 처음 시작하면 7일 무료 체험을 할 수 있어요. 구독은 자동 갱신되며 언제든 취소할 수 있어요.",
+    "privacy": {
+      "heading": "내 데이터는 내가 관리",
+      "items": [
+        "데이터는 기본적으로 기기에만 저장돼요. iCloud 동기화를 켜면 기록, 급여, 설정이 나만의 Apple 개인 데이터베이스에 저장돼요. 알림에는 시간과 진행 상황만 나오고 급여는 나오지 않아요. 공유하는 이미지와 링크에도 근무 시간만 들어가요. 가입도 광고도 없어요.",
+        "근무지 위치는 iPhone에만 남아요. Apple 건강의 수면 기록은 저장하거나 동기화하지 않아요."
+      ]
+    },
+    "carryOver": "근무, 기록, 설정은 업데이트 후에도 그대로예요.",
+    "tabs": {
+      "now": "지금",
+      "focus": "집중",
+      "days": "나날",
+      "me": "나"
+    }
+  },
+  "fr": {
+    "storeLocale": "fr-FR",
+    "name": "DoneAt - Travail posté, 3x8",
+    "subtitle": "Compte à rebours et salaire",
+    "promo": "DoneAt 4.0 : Une journée, une case. L’heure de sortie, d’un coup d’œil. Le décompte, sans ouvrir l’app. Arrivé au travail, l’entrée est notée.",
+    "question": "Encore combien d'heures avant la fin de votre service ? Combien avez-vous gagné aujourd'hui ? DoneAt répond à ces deux questions. Indiquez vos heures de début et de fin : le compte à rebours retire automatiquement la pause déjeuner et affiche le temps de travail qui reste vraiment. Le compte à rebours de base est gratuit.",
+    "heroTitle": "L’heure de sortie, d’un coup d’œil.",
+    "heroSub": "Compte à rebours à la seconde, et vos gains du jour calculés.",
+    "surfacesTitle": "Pas en main, et le décompte continue.",
+    "surfacesSub": "Widgets et Apple Watch l’affichent aussi.",
+    "surfacesSubIpad": "Les widgets de l’écran d’accueil et de l’écran verrouillé l’affichent aussi.",
+    "tagline": "Plein, c’est fini.",
+    "shots": {
+      "workplace": {
+        "title": "Arrivé au travail, l’entrée est notée.",
+        "sub": "Le départ est noté aussi : rester plus tard compte en heures sup."
+      },
+      "days-month": {
+        "title": "Une case par jour, le mois d’un coup d’œil.",
+        "sub": "Heures travaillées et heures sup, une case par jour."
+      },
+      "schedule": {
+        "title": "Rotations et nuits, tout trouve sa place.",
+        "sub": "Choisissez un poste, puis glissez sur le calendrier."
+      },
+      "leave": {
+        "title": "Moins de jours posés, plus de repos.",
+        "sub": "Trouve vos plus longues pauses selon jours fériés et planning."
+      },
+      "focus": {
+        "title": "Votre journée, en blocs de concentration.",
+        "sub": "Tâches et pauses planifiées, hors pause déjeuner et avant la sortie."
+      },
+      "day": {
+        "title": "Votre journée, d’un bout à l’autre.",
+        "sub": "Travail, heures sup et temps libre sur une même frise."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0 : Une journée, une case",
+      "body": "Entièrement repensé. Maintenant, c’est la case du jour : elle se remplit pendant que vous travaillez, et les heures sup débordent par le haut. Onglets : Maintenant, Focus, Jours et Moi."
+    },
+    "watch": {
+      "heading": "Aussi à votre poignet",
+      "body": "L'app Apple Watch est gratuite et redessinée : terminez, fixez des heures sup ou écourtez la pause depuis le poignet."
+    },
+    "work": {
+      "heading": "Quel que soit votre rythme",
+      "items": [
+        "Horaires de bureau, semaines alternées, 3x8, services de nuit après minuit : tout se planifie.",
+        "Choisissez votre pause déjeuner. Pendant la pause, le compte à rebours s'arrête et ce temps n'est pas compté dans vos heures.",
+        "En avance, en retard, heures sup ou journée imprévue ? Modifiez juste ce jour-là, pas tout le planning.",
+        "Planning libre : planifiez chaque jour vous-même, vite avec le pinceau. Les services changent d’horaires été et hiver selon la date.",
+        "Envie de voir votre salaire ? Activez Gains du jour, avec les bilans de la semaine et de l'année. Les heures sup se règlent une fois pour les jours travaillés, de repos et fériés. Sinon, laissez-le désactivé.",
+        "Des rappels pour commencer, finir, déjeuner ou vous lever pour bouger un peu.",
+        "Planifier des congés : indiquez vos congés payés et récupérations restants ; DoneAt trouve les congés possibles selon fériés et planning.",
+        "Peut lire votre sommeil dans Apple Santé pour afficher dans Jours combien de temps vous avez dormi chaque nuit et calculer votre temps éveillé dans Vie."
+      ]
+    },
+    "glance": {
+      "heading": "Sans ouvrir l'app",
+      "body": "Widgets d'accueil et de verrouillage, Activités en direct et Dynamic Island : tout est redessiné. iPhone en paysage, iPad et iPhone Duo ont leur mise en page. Partagez compte à rebours, semaine ou plan de congés. En 19 langues, selon le système."
+    },
+    "free": {
+      "heading": "Gratuit au quotidien",
+      "body": "Le compte à rebours, l’app Apple Watch et l’enregistrement par Raccourcis sont toujours gratuits. Tout comme les relevés des 7 derniers jours, l’export ou la suppression de vos données, le total des heures sup et 3 recherches de plans de congés."
+    },
+    "plus": {
+      "heading": "DoneAt Plus comprend :",
+      "items": [
+        "Automatisation du lieu de travail : jusqu’à cinq lieux ; DoneAt note vos arrivées et départs, à vérifier ou appliquer automatiquement.",
+        "Les anciens relevés et la vue Année.",
+        "Vue Vie : étapes de vie et salaire de chaque emploi, pour revenir sur le passé et estimer vos gains bruts sur une vie.",
+        "Modifier n’importe quel jour passé dans Jours.",
+        "Focus : planifiez concentration et pauses dans votre service, sans empiéter sur le déjeuner ni la fin du service.",
+        "Les recherches de plans de congés, sans limite.",
+        "Réveils de service : un réveil à l'heure choisie avant chaque service.",
+        "Les bilans de la semaine, du mois et de l'année : combien vous avez travaillé, combien vous vous êtes reposé.",
+        "La synchronisation iCloud. À la fin de l'abonnement, une synchronisation déjà activée continue.",
+        "Widgets Plus."
+      ]
+    },
+    "billing": "Abonnez-vous au mois ou à l'année, ou achetez l'accès à vie en une fois. Premier abonnement annuel : 7 jours offerts. Abonnements renouvelés automatiquement, résiliables à tout moment.",
+    "privacy": {
+      "heading": "Vos données vous appartiennent",
+      "items": [
+        "Par défaut, vos données restent uniquement sur votre appareil. Avec la synchronisation iCloud, vos relevés, votre salaire et vos réglages sont stockés dans votre propre base de données Apple privée. Les notifications n'affichent que l'heure et la progression, jamais votre salaire ; les images et liens partagés ne contiennent que les horaires. Sans inscription, sans pub.",
+        "Vos lieux de travail restent sur votre iPhone. Le sommeil d’Apple Santé n’est jamais enregistré ni synchronisé."
+      ]
+    },
+    "carryOver": "Vos services, relevés et réglages sont conservés.",
+    "tabs": {
+      "now": "Maintenant",
+      "focus": "Focus",
+      "days": "Jours",
+      "me": "Moi"
+    }
+  },
+  "de": {
+    "storeLocale": "de-DE",
+    "name": "DoneAt - Feierabend Countdown",
+    "subtitle": "Schichtplan, Dienstplan & Lohn",
+    "promo": "DoneAt 4.0: Ein Tag, ein Feld. Feierabend? Auf einen Blick. Countdown, ohne die App zu öffnen. Bei der Arbeit angekommen, Beginn erfasst.",
+    "question": "Wie viele Stunden noch bis Feierabend? Was hast du heute schon verdient? DoneAt beantwortet genau diese zwei Fragen. Trag Arbeitsbeginn und -ende ein, und der Countdown zieht deine Mittagspause automatisch ab – so siehst du, wie lange du wirklich noch arbeiten musst. Der einfache Feierabend-Countdown ist kostenlos.",
+    "heroTitle": "Feierabend? Auf einen Blick.",
+    "heroSub": "Sekundengenau gezählt, samt dem, was du heute verdient hast.",
+    "surfacesTitle": "Nicht in der Hand – und doch im Blick.",
+    "surfacesSub": "Auch auf Widgets und der Apple Watch.",
+    "surfacesSubIpad": "Auch als Widget auf Home- und Sperrbildschirm.",
+    "tagline": "Voll heißt Feierabend.",
+    "shots": {
+      "workplace": {
+        "title": "Bei der Arbeit angekommen, Beginn erfasst.",
+        "sub": "Auch das Gehen wird erfasst – wer länger bleibt, macht Überstunden."
+      },
+      "days-month": {
+        "title": "Ein Feld pro Tag, der Monat auf einen Blick.",
+        "sub": "Arbeitszeit und Überstunden, ein Feld pro Tag."
+      },
+      "schedule": {
+        "title": "Wechselschicht, Nachtschicht – passt alles rein.",
+        "sub": "Schicht wählen, dann über den Kalender wischen."
+      },
+      "leave": {
+        "title": "Weniger Urlaubstage, mehr frei.",
+        "sub": "Findet aus Feiertagen und Schichtplan deine längste Auszeit."
+      },
+      "focus": {
+        "title": "Arbeitszeit in Fokusblöcken.",
+        "sub": "Aufgaben und Pausen planen – um die Mittagspause herum, fertig vor Feierabend."
+      },
+      "day": {
+        "title": "Dein ganzer Tag auf einen Blick.",
+        "sub": "Arbeit, Überstunden und deine Zeit auf einer Zeitleiste."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Ein Tag, ein Feld",
+      "body": "Von Grund auf neu gestaltet. „Jetzt“ ist das Feld des Tages: Es füllt sich, während du arbeitest, und Überstunden laufen oben über. Vier Tabs: Jetzt, Fokus, Tage und Ich."
+    },
+    "watch": {
+      "heading": "Auch am Handgelenk",
+      "body": "Die Apple Watch-App ist kostenlos und neu gezeichnet. Feierabend machen, Überstunden festlegen oder die Pause beenden geht am Handgelenk; das Zifferblatt zeigt den Pegel des Tages."
+    },
+    "work": {
+      "heading": "Egal, wie du arbeitest",
+      "items": [
+        "Feste Arbeitszeiten, Wechselwochen, Wechselschicht oder Nachtschicht über Mitternacht – du kannst alles planen.",
+        "Deine Mittagspause legst du selbst fest. Während der Pause hält der Countdown an, und die Zeit zählt nicht zu deiner Arbeitszeit.",
+        "Früher angefangen, früher Schluss, Überstunden oder ein ungeplanter Arbeitstag? Ändere einfach diesen Tag, nicht den ganzen Dienstplan.",
+        "Freier Dienstplan: Plane jeden Tag selbst, schnell mit dem Pinsel. Schichten wechseln Sommer- und Winterzeiten automatisch nach Datum.",
+        "Willst du dein Gehalt sehen, schalte „Heute verdient“ ein, dazu Wochen- und Jahresübersichten. Zuschläge legst du je einmal für Arbeitstage, freie Tage und Feiertage fest. Wenn nicht, lass es aus.",
+        "Erinnerungen an Arbeitsbeginn, Feierabend, Mittagspause und ans Aufstehen und Bewegen.",
+        "Urlaub planen: Trag deinen Resturlaub und Freizeitausgleich ein; DoneAt findet mit Feiertagen und Dienstplan machbare Auszeiten.",
+        "Liest auf Wunsch deinen Schlaf aus Apple Health, zeigt unter „Tage“, wie lange du jede Nacht geschlafen hast, und berechnet unter „Leben“ deine wache Zeit."
+      ]
+    },
+    "glance": {
+      "heading": "Ohne die App zu öffnen",
+      "body": "Widgets auf Home- und Sperrbildschirm, Live-Aktivitäten und Dynamic Island, alles neu gezeichnet. iPhone quer, iPad und iPhone Duo haben eigene Layouts. Teile Countdown, Woche oder Urlaubsplan. In 19 Sprachen, passend zur Systemsprache."
+    },
+    "free": {
+      "heading": "Kostenlos nutzbar",
+      "body": "Feierabend-Countdown, Apple Watch-App und Erfassen per Kurzbefehl sind immer kostenlos. Ebenso die Einträge der letzten 7 Tage, Export und Löschen deiner Daten, deine gesamten Überstunden und 3 Plansuchen für Urlaub."
+    },
+    "plus": {
+      "heading": "DoneAt Plus enthält:",
+      "items": [
+        "Arbeitsort-Automatik: Bis zu fünf Arbeitsorte; DoneAt erfasst, wann du ankommst und gehst – zum Prüfen oder automatisch übernommen.",
+        "Ältere Einträge und die Jahresansicht.",
+        "Lebensansicht: Ergänze Lebensstationen und das Gehalt jeder Arbeitsphase, blick zurück und schätz ab, was du im Leben ungefähr brutto verdienst.",
+        "Vergangene Tage unter „Tage“ nachtragen.",
+        "Fokus: Plane Fokus- und Pausenblöcke in deiner Schicht, ohne Mittagspause und Feierabend anzutasten.",
+        "Unbegrenzt viele Plansuchen in der Urlaubsplanung.",
+        "Schichtwecker: Vor jeder Schicht weckt er dich zu der Zeit, die du festlegst.",
+        "Wochen-, Monats- und Jahresberichte: Wie viel hast du gearbeitet, wie viel hast du dich erholt?",
+        "iCloud-Synchronisierung. Läuft dein Abo aus, bleibt eine bereits aktive Synchronisierung bestehen.",
+        "Plus-Widgets."
+      ]
+    },
+    "billing": "Abonniere monatlich oder jährlich oder kaufe Lifetime einmalig. Neue Jahresabonnenten testen 7 Tage kostenlos. Abos verlängern sich automatisch und lassen sich jederzeit kündigen.",
+    "privacy": {
+      "heading": "Deine Daten gehören dir",
+      "items": [
+        "Deine Daten bleiben standardmäßig nur auf deinem Gerät. Mit der iCloud-Synchronisierung landen Einträge, Gehalt und Einstellungen in deiner eigenen privaten Apple-Datenbank. Mitteilungen zeigen nur Zeit und Fortschritt, nie dein Gehalt; geteilte Bilder und Links enthalten nur Schichtzeiten. Keine Anmeldung, keine Werbung.",
+        "Arbeitsorte bleiben auf deinem iPhone. Schlaf aus Apple Health wird nie gespeichert oder synchronisiert."
+      ]
+    },
+    "carryOver": "Schichten, Einträge und Einstellungen werden übernommen.",
+    "tabs": {
+      "now": "Jetzt",
+      "focus": "Fokus",
+      "days": "Tage",
+      "me": "Ich"
+    }
+  },
+  "es": {
+    "storeLocale": "es-ES",
+    "name": "DoneAt - Cuenta atrás y turnos",
+    "subtitle": "Cuadrante, jornada y sueldo",
+    "promo": "DoneAt 4.0: Un día, lleno. Tu hora de salida, de un vistazo. La cuenta sigue sin abrir la app. Llegas al trabajo y tu entrada queda registrada.",
+    "question": "¿Cuántas horas te quedan para salir? ¿Cuánto has ganado hoy en este turno? DoneAt responde a esas dos preguntas. Pon tu hora de entrada y de salida, y la cuenta atrás descuenta sola la pausa para comer, así ves cuánto te queda de verdad. La cuenta atrás básica es gratis, siempre.",
+    "heroTitle": "Tu hora de salida, de un vistazo.",
+    "heroSub": "Cuenta atrás al segundo y lo que llevas ganado hoy.",
+    "surfacesTitle": "Sin el móvil en la mano, sigue la cuenta.",
+    "surfacesSub": "Los widgets y el Apple Watch también lo muestran.",
+    "surfacesSubIpad": "Los widgets de la pantalla de inicio y la de bloqueo también lo muestran.",
+    "tagline": "Completo, y a casa.",
+    "shots": {
+      "workplace": {
+        "title": "Llegas al trabajo y tu entrada queda registrada.",
+        "sub": "También se registra la salida: quedarte más cuenta como horas extra."
+      },
+      "days-month": {
+        "title": "Día a día, el mes de un vistazo.",
+        "sub": "Horas trabajadas y horas extra, una casilla al día."
+      },
+      "schedule": {
+        "title": "Turnos rotativos y de noche, todo cabe.",
+        "sub": "Elige un turno y desliza por el calendario."
+      },
+      "leave": {
+        "title": "Pide menos días, descansa más.",
+        "sub": "Encuentra tus descansos más largos con festivos y turnos."
+      },
+      "focus": {
+        "title": "Tu jornada, en bloques de enfoque.",
+        "sub": "Tareas y descansos que respetan la comida y acaban antes de salir."
+      },
+      "day": {
+        "title": "Tu día, de principio a fin.",
+        "sub": "Trabajo, horas extra y tu tiempo en una sola línea."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Un día, lleno",
+      "body": "Rediseñado desde cero. Ahora es tu día llenándose: sube mientras trabajas, se detiene en la comida y las horas extra se desbordan por arriba. Cuatro pestañas: Ahora, Enfoque, Días y Yo."
+    },
+    "watch": {
+      "heading": "También en la muñeca",
+      "body": "La app para Apple Watch es gratis y está rediseñada. Sal, fija horas extra o termina la comida desde la muñeca, y mira el nivel del día en la esfera."
+    },
+    "work": {
+      "heading": "Trabajes como trabajes",
+      "items": [
+        "Horario de oficina, semanas alternas, turnos rotativos, turnos de noche que pasan de medianoche: todo se puede programar.",
+        "Tú decides la pausa para comer. Durante la pausa, la cuenta atrás se detiene y ese rato no cuenta como horas de trabajo.",
+        "¿Has entrado antes, sales antes, haces horas extra o quieres cronometrar un día sin turno? Cambia solo ese día, sin tocar todo el cuadrante.",
+        "Horario libre: planifica cada día tú mismo, rápido con el pincel. Los turnos cambian su horario de verano e invierno por fecha.",
+        "Si quieres ver lo que ganas, activa Dinero ganado hoy, con resúmenes de la semana y del año. Las horas extra se fijan una vez para días laborables, de descanso y festivos. Si no, déjalo apagado.",
+        "Avisos para entrar, salir, comer o levantarte a moverte un poco.",
+        "Planificar vacaciones: apunta los días de vacaciones y compensación que te quedan; DoneAt encuentra opciones con festivos y turnos.",
+        "Puede leer tu sueño de Apple Salud para mostrar en Días cuánto has dormido cada noche y calcular tu tiempo despierto en Vida."
+      ]
+    },
+    "glance": {
+      "heading": "Sin abrir la app",
+      "body": "Widgets en la pantalla de inicio y la bloqueada, Actividades en directo y Dynamic Island, todo rediseñado. iPhone en horizontal, iPad e iPhone Duo tienen su propio diseño. Comparte tu cuenta atrás, tu semana o un plan de vacaciones. En 19 idiomas, según el idioma del sistema."
+    },
+    "free": {
+      "heading": "Gratis para empezar",
+      "body": "La cuenta atrás, la app para Apple Watch y registrar con Atajos son siempre gratis. También los registros de los últimos 7 días, exportar o borrar tus datos, el total de horas extra y 3 búsquedas de planes de vacaciones."
+    },
+    "plus": {
+      "heading": "DoneAt Plus incluye:",
+      "items": [
+        "Automatización del lugar de trabajo: hasta cinco lugares; DoneAt registra cuándo llegas y te vas, para revisar o aplicar solo.",
+        "Registros anteriores y la vista Año.",
+        "Vista Vida: añade hitos vitales y el sueldo de cada etapa laboral, repasa tu pasado y calcula a grandes rasgos cuánto ganarás en bruto a lo largo de tu vida.",
+        "Edita cualquier día pasado en Días.",
+        "Enfoque: organiza bloques de concentración y descanso en tu turno, sin tocar la comida ni la hora de salida.",
+        "Búsquedas de planes de vacaciones sin límite.",
+        "Alarmas de turno: te despiertan a la hora que elijas antes de cada turno.",
+        "Informes semanales, mensuales y anuales para ver cuánto has trabajado y cuánto has descansado.",
+        "Sincronización con iCloud. Si tu suscripción termina, la sincronización que ya tenías activada sigue funcionando.",
+        "Widgets de Plus."
+      ]
+    },
+    "billing": "Suscríbete por meses o por años, o compra el acceso de por vida una sola vez. Si es tu primera suscripción anual, tienes 7 días gratis. Las suscripciones se renuevan automáticamente y puedes cancelarlas cuando quieras.",
+    "privacy": {
+      "heading": "Tus datos son tuyos",
+      "items": [
+        "Por defecto, tus datos se quedan solo en tu dispositivo. Si activas la sincronización con iCloud, tus registros, sueldo y ajustes se guardan en tu propia base de datos privada de Apple. Las notificaciones solo muestran la hora y el progreso, nunca tu sueldo; las imágenes y enlaces que compartes solo incluyen los horarios. Sin registro y sin anuncios.",
+        "Los lugares de trabajo se quedan en tu iPhone. El sueño de Apple Salud nunca se guarda ni se sincroniza."
+      ]
+    },
+    "carryOver": "Tus turnos, registros y ajustes se conservan.",
+    "tabs": {
+      "now": "Ahora",
+      "focus": "Enfoque",
+      "days": "Días",
+      "me": "Yo"
+    }
+  },
+  "it": {
+    "storeLocale": "it",
+    "name": "DoneAt - Conto alla rovescia",
+    "subtitle": "Turnista: calendario e paga",
+    "promo": "DoneAt 4.0: Un giorno, una casella. L’ora di uscita, a colpo d’occhio. Il conto alla rovescia, senza aprire l’app. Arrivi al lavoro, l’entrata è registrata.",
+    "question": "Quante ore mancano a fine turno? Quanto hai guadagnato oggi? DoneAt risponde proprio a queste due domande. Imposta l'orario di inizio e di fine: il conto alla rovescia toglie da solo la pausa pranzo e ti mostra quanto lavoro ti resta davvero. Il conto alla rovescia di base è sempre gratis.",
+    "heroTitle": "L’ora di uscita, a colpo d’occhio.",
+    "heroSub": "Conto alla rovescia al secondo, con quanto hai guadagnato oggi.",
+    "surfacesTitle": "Anche senza telefono in mano, il conto continua.",
+    "surfacesSub": "Lo mostrano anche i widget e Apple Watch.",
+    "surfacesSubIpad": "Lo mostrano anche i widget nella schermata Home e di blocco.",
+    "tagline": "Pieno, si esce.",
+    "shots": {
+      "workplace": {
+        "title": "Arrivi al lavoro, l’entrata è registrata.",
+        "sub": "Anche l’uscita viene registrata: se resti di più, è straordinario."
+      },
+      "days-month": {
+        "title": "Una casella al giorno, il mese a colpo d’occhio.",
+        "sub": "Ore lavorate e straordinari, una casella al giorno."
+      },
+      "schedule": {
+        "title": "Turni a rotazione e notturni, ci stanno tutti.",
+        "sub": "Scegli un turno e scorri sul calendario."
+      },
+      "leave": {
+        "title": "Meno giorni di ferie, più riposo.",
+        "sub": "Trova le pause più lunghe tra festivi e turni."
+      },
+      "focus": {
+        "title": "La giornata, in blocchi di concentrazione.",
+        "sub": "Attività e pause che lasciano libero il pranzo e finiscono prima dell’uscita."
+      },
+      "day": {
+        "title": "La tua giornata, tutta in vista.",
+        "sub": "Lavoro, straordinari e tempo libero su un’unica linea."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Un giorno, una casella",
+      "body": "Ridisegnato da zero. Ora è la casella di oggi: si riempie mentre lavori, si ferma in pausa pranzo e gli straordinari traboccano dall’alto. Quattro schede: Ora, Focus, Giorni e Io."
+    },
+    "watch": {
+      "heading": "Anche al polso",
+      "body": "L'app per Apple Watch è gratis e ridisegnata. Dal polso esci, imposti gli straordinari o chiudi la pausa pranzo, e vedi il livello del giorno sul quadrante."
+    },
+    "work": {
+      "heading": "Comunque lavori",
+      "items": [
+        "Orario d'ufficio, settimane alterne, turni a rotazione, turni di notte oltre la mezzanotte: si può pianificare tutto.",
+        "La pausa pranzo la decidi tu. Durante la pausa il conto alla rovescia si ferma e quel tempo non conta nelle ore lavorate.",
+        "Entrato prima, esci prima, fai straordinari o vuoi cronometrare un giorno senza turno? Cambi solo quel giorno, senza toccare tutti i turni.",
+        "Turni liberi: pianifica ogni giorno da te, in fretta con il pennello. I turni cambiano orario estivo e invernale in base alla data.",
+        "Vuoi vedere quanto guadagni? Attiva Guadagno di oggi, con i riepiloghi della settimana e dell'anno. Gli straordinari si impostano una volta per giorni lavorativi, di riposo e festivi. Altrimenti lascialo spento.",
+        "Promemoria per iniziare, staccare, pranzare o alzarti a sgranchirti.",
+        "Pianifica le ferie: segna ferie e riposi che ti restano; DoneAt trova le soluzioni possibili con festività e turni.",
+        "Può leggere il tuo sonno da Apple Salute per mostrarti in Giorni quanto hai dormito ogni notte e calcolare in Vita il tempo che passi sveglio."
+      ]
+    },
+    "glance": {
+      "heading": "Senza aprire l'app",
+      "body": "Widget nella schermata Home e di blocco, Attività in tempo reale e Dynamic Island, tutto ridisegnato. iPhone in orizzontale, iPad e iPhone Duo hanno il loro layout. Condividi il conto alla rovescia, la settimana o un piano ferie. In 19 lingue, in base alla lingua del sistema."
+    },
+    "free": {
+      "heading": "Gratis per tutti",
+      "body": "Il conto alla rovescia, l’app per Apple Watch e la registrazione con Comandi Rapidi sono sempre gratis. Lo sono anche le registrazioni degli ultimi 7 giorni, esportare o eliminare i dati, il totale degli straordinari e 3 ricerche di piani ferie."
+    },
+    "plus": {
+      "heading": "DoneAt Plus comprende:",
+      "items": [
+        "Automazione del luogo di lavoro: fino a cinque luoghi; DoneAt registra quando arrivi ed esci, da rivedere o applicare da solo.",
+        "I registri precedenti e la vista Anno.",
+        "Vista Vita: aggiungi le tappe della tua vita e lo stipendio di ogni lavoro, guarda indietro e fai una stima di quanto guadagnerai lordo nell'arco della vita.",
+        "Modifica qualsiasi giorno passato in Giorni.",
+        "Focus: pianifica blocchi di concentrazione e pause nel turno, senza toccare pranzo e fine turno.",
+        "Ricerche di piani di ferie senza limiti.",
+        "Sveglie dei turni: ti svegliano all'ora che scegli prima di ogni turno.",
+        "Report settimanali, mensili e annuali per vedere quanto hai lavorato e quanto ti sei riposato.",
+        "Sincronizzazione iCloud. Se l'abbonamento scade, la sincronizzazione già attiva continua.",
+        "Widget Plus."
+      ]
+    },
+    "billing": "Abbonati al mese o all'anno, oppure acquista l'accesso a vita una volta sola. Chi si abbona all'anno per la prima volta ha 7 giorni gratis. Gli abbonamenti si rinnovano automaticamente e puoi annullarli quando vuoi.",
+    "privacy": {
+      "heading": "I tuoi dati restano tuoi",
+      "items": [
+        "Per impostazione predefinita i dati restano solo sul tuo dispositivo. Se attivi la sincronizzazione iCloud, registri, stipendio e impostazioni vengono salvati nel tuo database Apple privato. Le notifiche mostrano solo orario e avanzamento, mai lo stipendio; immagini e link condivisi contengono solo gli orari dei turni. Nessuna registrazione, niente pubblicità.",
+        "I luoghi di lavoro restano sul tuo iPhone. Il sonno di Apple Salute non viene mai salvato né sincronizzato."
+      ]
+    },
+    "carryOver": "Turni, registrazioni e impostazioni vengono mantenuti.",
+    "tabs": {
+      "now": "Ora",
+      "focus": "Focus",
+      "days": "Giorni",
+      "me": "Io"
+    }
+  },
+  "pt": {
+    "storeLocale": "pt-BR",
+    "name": "DoneAt - Fim do Expediente",
+    "subtitle": "Escala de trabalho e salário",
+    "promo": "DoneAt 4.0: Um dia, cheio. Que horas você sai, num relance. A contagem continua sem abrir o app. Chegou ao trabalho, a entrada fica registrada.",
+    "question": "Quantas horas faltam para acabar o expediente? Quanto você já ganhou hoje? O DoneAt responde essas duas perguntas. Defina o horário de entrada e de saída, e a contagem regressiva desconta sozinha o almoço, mostrando quanto trabalho falta de verdade. A contagem regressiva básica é sempre grátis.",
+    "heroTitle": "Que horas você sai, num relance.",
+    "heroSub": "Contagem até o segundo, com o que você já ganhou hoje.",
+    "surfacesTitle": "Sem o celular na mão, a contagem continua.",
+    "surfacesSub": "Widgets e Apple Watch mostram também.",
+    "surfacesSubIpad": "Widgets da Tela de Início e da Tela Bloqueada mostram também.",
+    "tagline": "Completo, hora de sair.",
+    "shots": {
+      "workplace": {
+        "title": "Chegou ao trabalho, a entrada fica registrada.",
+        "sub": "A saída também é registrada: ficar até mais tarde conta como hora extra."
+      },
+      "days-month": {
+        "title": "Dia a dia, o mês num relance.",
+        "sub": "Horas trabalhadas e horas extras, um quadrado por dia."
+      },
+      "schedule": {
+        "title": "Turnos rotativos e noturnos cabem aqui.",
+        "sub": "Escolha um turno e deslize pelo calendário."
+      },
+      "leave": {
+        "title": "Menos dias de folga pedidos, mais descanso.",
+        "sub": "Encontra as folgas mais longas com feriados e escala."
+      },
+      "focus": {
+        "title": "Seu expediente em blocos de foco.",
+        "sub": "Tarefas e pausas que respeitam o almoço e terminam antes da saída."
+      },
+      "day": {
+        "title": "Seu dia inteiro, à vista.",
+        "sub": "Trabalho, hora extra e seu tempo numa só linha do tempo."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Um dia, cheio",
+      "body": "Redesenhado do zero. O Agora é o seu dia enchendo: sobe enquanto você trabalha, para no almoço e a hora extra transborda por cima. Quatro abas: Agora, Foco, Dias e Eu."
+    },
+    "watch": {
+      "heading": "No pulso também",
+      "body": "O app para Apple Watch é grátis e foi redesenhado. Encerre o expediente, defina hora extra ou termine o almoço pelo pulso, e veja o nível do dia no mostrador."
+    },
+    "work": {
+      "heading": "Do seu jeito de trabalhar",
+      "items": [
+        "Horário comercial, semanas alternadas, escalas como 12x36, plantão noturno que passa da meia-noite: dá para montar tudo.",
+        "Você define o almoço. Durante o intervalo, a contagem para e esse tempo não entra nas horas trabalhadas.",
+        "Chegou mais cedo, vai sair mais cedo, fez hora extra ou quer cronometrar um dia fora da escala? É só mudar aquele dia, sem mexer na escala inteira.",
+        "Escala livre: monte cada dia você mesmo, rápido com o pincel. Os turnos trocam o horário de verão e inverno pela data.",
+        "Quer ver o salário? Ative Dinheiro ganho hoje, com resumos da semana e do ano. A hora extra é definida uma vez para dias úteis, de folga e feriados. Não quer? É só deixar desligado.",
+        "Lembretes para entrar, sair, almoçar ou levantar para se mexer um pouco.",
+        "Planeje suas férias: anote quantos dias de férias e de folga compensatória ainda restam. O DoneAt considera os feriados e sua escala, encontra as opções possíveis e adiciona a que você escolher com um toque.",
+        "Pode ler seu sono do Apple Saúde para mostrar em Dias quanto você dormiu cada noite e calcular seu tempo acordado em Vida."
+      ]
+    },
+    "glance": {
+      "heading": "Sem abrir o app",
+      "body": "Widgets na Tela de Início e na Tela Bloqueada, Atividades ao Vivo e Dynamic Island, tudo redesenhado. iPhone na horizontal, iPad e iPhone Duo têm layouts próprios. Compartilhe a contagem, sua semana ou um plano de férias. Em 19 idiomas, seguindo o idioma do sistema."
+    },
+    "free": {
+      "heading": "Grátis para usar",
+      "body": "A contagem regressiva, o app para Apple Watch e registrar com o Atalhos são sempre grátis. Também são grátis os registros dos últimos 7 dias, exportar ou apagar seus dados, o total de horas extras e 3 buscas de planos de férias."
+    },
+    "plus": {
+      "heading": "O DoneAt Plus inclui:",
+      "items": [
+        "Automação do local de trabalho: até cinco locais; o DoneAt registra quando você chega e sai, para revisar ou aplicar sozinho.",
+        "Registros anteriores e a visualização Ano.",
+        "Vista Vida: adicione marcos da vida e o salário de cada emprego, relembre o passado e tenha uma ideia de quanto vai ganhar bruto ao longo da vida.",
+        "Edite qualquer dia passado em Dias.",
+        "Foco: organize tarefas e blocos de foco e descanso. O timer nunca invade o almoço nem passa do fim do expediente.",
+        "Buscas de planos de férias sem limite.",
+        "Alarmes de turno: tocam no horário que você definir antes de cada turno.",
+        "Relatórios semanais, mensais e anuais para ver quanto você trabalhou e quanto descansou.",
+        "Sincronização com o iCloud. Se a assinatura acabar, a sincronização que já estava ligada continua.",
+        "Widgets do Plus."
+      ]
+    },
+    "billing": "Assine por mês ou por ano, ou compre o acesso vitalício uma única vez. Na primeira assinatura anual, você tem 7 dias grátis. As assinaturas renovam automaticamente e podem ser canceladas a qualquer momento.",
+    "privacy": {
+      "heading": "Seus dados são seus",
+      "items": [
+        "Por padrão, seus dados ficam só no seu dispositivo. Com a sincronização do iCloud ligada, registros, salário e ajustes vão para o seu próprio banco de dados privado da Apple. As notificações mostram só horário e progresso, nunca o salário; imagens e links compartilhados levam só os horários do turno. Sem cadastro, sem anúncios.",
+        "Os locais de trabalho ficam no seu iPhone. O sono do Apple Saúde nunca é salvo nem sincronizado."
+      ]
+    },
+    "carryOver": "Seus turnos, registros e ajustes continuam lá.",
+    "tabs": {
+      "now": "Agora",
+      "focus": "Foco",
+      "days": "Dias",
+      "me": "Eu"
+    }
+  },
+  "ru": {
+    "storeLocale": "ru",
+    "name": "DoneAt: Таймер до конца смены",
+    "subtitle": "График работы, вахта, зарплата",
+    "promo": "DoneAt 4.0: Один день — до краёв. Когда конец смены — видно сразу. Отсчёт идёт без открытия приложения. Пришли на работу — начало записано.",
+    "question": "Сколько часов до конца смены? Сколько вы уже заработали сегодня? DoneAt отвечает на оба вопроса. Укажите время начала и конца работы — отсчёт сам вычтет обед и покажет, сколько на самом деле осталось работать. Базовый отсчёт до конца смены всегда бесплатный.",
+    "heroTitle": "Когда конец смены — видно сразу.",
+    "heroSub": "Отсчёт до секунды и сколько вы уже заработали сегодня.",
+    "surfacesTitle": "Телефон не в руках, а отсчёт идёт.",
+    "surfacesSub": "Виджеты и Apple Watch тоже показывают.",
+    "surfacesSubIpad": "Виджеты на экране «Домой» и экране блокировки тоже показывают.",
+    "tagline": "Полный — значит, домой.",
+    "shots": {
+      "workplace": {
+        "title": "Пришли на работу — начало записано.",
+        "sub": "Уход тоже записывается: задержались — это переработка."
+      },
+      "days-month": {
+        "title": "День за днём — месяц как на ладони.",
+        "sub": "Отработанные часы и переработка, клетка на день."
+      },
+      "schedule": {
+        "title": "Сменный график и ночные смены — всё поместится.",
+        "sub": "Выберите смену и проведите по календарю."
+      },
+      "leave": {
+        "title": "Меньше дней отпуска, больше отдыха.",
+        "sub": "Находит самый долгий отдых с учётом праздников и графика."
+      },
+      "focus": {
+        "title": "Рабочее время — блоками фокуса.",
+        "sub": "Задачи и перерывы — не занимая обед и до конца смены."
+      },
+      "day": {
+        "title": "Весь день — по порядку.",
+        "sub": "Работа, переработка и личное время на одной шкале."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Один день — до краёв",
+      "body": "Полностью новый дизайн. «Сейчас» — это ваш день: он наполняется, пока вы работаете, а переработка переливается через край. Четыре вкладки: «Сейчас», «Фокус», «Дни» и «Я»."
+    },
+    "watch": {
+      "heading": "И на запястье",
+      "body": "Приложение для Apple Watch бесплатное и перерисовано. С запястья можно закончить смену, задать переработку или раньше закончить обед, а на циферблате виден уровень дня."
+    },
+    "work": {
+      "heading": "Как бы вы ни работали",
+      "items": [
+        "Пятидневка, чередующиеся недели, сменный график 2/2, ночные смены после полуночи — всё можно расписать.",
+        "Обеденный перерыв задаёте сами. Во время обеда отсчёт останавливается, и это время не идёт в рабочие часы.",
+        "Пришли раньше, уходите раньше, задержались или хотите засечь время в день вне графика? Просто измените этот день, не трогая весь график.",
+        "Свободный график: расписывайте каждый день сами, кистью это быстро. Летом и зимой смены могут сами менять время по датам.",
+        "Хотите видеть заработок — включите «Заработано сегодня», а ещё сводки за неделю и год. Оплата переработки задаётся один раз для рабочих, выходных и праздничных дней. Не хотите — просто не включайте.",
+        "Напоминания о начале и конце работы, обеде и о том, что пора размяться.",
+        "Планирование отпуска: укажите, сколько дней отпуска и отгулов осталось. DoneAt учтёт праздники и ваш график, найдёт подходящие варианты и одним нажатием добавит выбранный.",
+        "Может читать данные о сне из Apple Здоровье, чтобы показывать в разделе «Дни», сколько вы спали каждую ночь, и считать время бодрствования в разделе «Жизнь»."
+      ]
+    },
+    "glance": {
+      "heading": "Не открывая приложение",
+      "body": "Виджеты на экране «Домой» и экране блокировки, Live-активности и Dynamic Island — всё перерисовано. У iPhone в горизонтальной ориентации, iPad и iPhone Duo свои макеты. Делитесь отсчётом, неделей или планом отпуска. 19 языков, язык подстраивается под систему."
+    },
+    "free": {
+      "heading": "Бесплатно",
+      "body": "Отсчёт до конца смены, приложение для Apple Watch и запись через «Команды» всегда бесплатны. Как и записи за последние 7 дней, экспорт и удаление данных, общее время переработки и 3 поиска планов отпуска."
+    },
+    "plus": {
+      "heading": "В DoneAt Plus входит:",
+      "items": [
+        "Автоматизация рабочих мест: до пяти мест; DoneAt отмечает приход и уход, а вы проверяете или применяете автоматически.",
+        "Старые записи и вид «Год».",
+        "Вид «Жизнь»: добавьте жизненные этапы и зарплату на каждой работе, оглянитесь назад и прикиньте, сколько примерно заработаете за жизнь до вычета налогов.",
+        "Правка любого прошлого дня в «Днях».",
+        "Фокус: планируйте задачи, блоки концентрации и отдыха. Таймер не залезает на обед и не выходит за конец смены.",
+        "Поиск планов отпуска без ограничений.",
+        "Будильники смен: будят в выбранное вами время перед каждой сменой.",
+        "Недельные, месячные и годовые отчёты — сколько вы работали и сколько отдыхали.",
+        "Синхронизация iCloud. Если подписка закончится, уже включённая синхронизация продолжит работать.",
+        "Виджеты Plus."
+      ]
+    },
+    "billing": "Подписка на месяц или на год либо доступ навсегда одной покупкой. Новым подписчикам годового плана — 7 дней бесплатно. Подписки продлеваются автоматически, отменить можно в любой момент.",
+    "privacy": {
+      "heading": "Ваши данные — в ваших руках",
+      "items": [
+        "По умолчанию данные хранятся только на вашем устройстве. Если включить синхронизацию iCloud, записи, зарплата и настройки попадут в вашу личную частную базу данных Apple. В уведомлениях только время и прогресс, без зарплаты; в картинках и ссылках, которыми вы делитесь, только время смены. Без регистрации и рекламы.",
+        "Рабочие места остаются на вашем iPhone. Сон из Apple Здоровье никогда не сохраняется и не синхронизируется."
+      ]
+    },
+    "carryOver": "Смены, записи и настройки переносятся.",
+    "tabs": {
+      "now": "Сейчас",
+      "focus": "Фокус",
+      "days": "Дни",
+      "me": "Я"
+    }
+  },
+  "hi-IN": {
+    "storeLocale": "hi",
+    "name": "DoneAt - शिफ्ट काउंटडाउन टाइमर",
+    "subtitle": "ड्यूटी रोस्टर और आज की कमाई",
+    "promo": "DoneAt 4.0: एक दिन, एक खाना। छुट्टी कब, एक नज़र में। ऐप खोले बिना भी काउंटडाउन। ऑफ़िस पहुँचे, शुरुआत अपने-आप दर्ज।",
+    "question": "शिफ़्ट खत्म होने में कितने घंटे बचे हैं? आज इस शिफ़्ट में कितना कमाया? DoneAt इन्हीं दो सवालों का जवाब देता है। काम शुरू और खत्म होने का समय डालें, काउंटडाउन लंच ब्रेक अपने-आप घटा देता है, ताकि आपको पता चले कि असल में कितना काम बाकी है। बुनियादी काउंटडाउन हमेशा मुफ़्त है।",
+    "heroTitle": "छुट्टी कब, एक नज़र में।",
+    "heroSub": "सेकंड तक का काउंटडाउन, साथ में आज की कमाई।",
+    "surfacesTitle": "फ़ोन हाथ में न हो, तब भी काउंटडाउन।",
+    "surfacesSub": "विजेट और Apple Watch पर भी।",
+    "surfacesSubIpad": "होम स्क्रीन और लॉक स्क्रीन के विजेट पर भी।",
+    "tagline": "पूरा भरा, छुट्टी।",
+    "shots": {
+      "workplace": {
+        "title": "ऑफ़िस पहुँचे, शुरुआत अपने-आप दर्ज।",
+        "sub": "निकलना भी दर्ज, देर तक रुके तो ओवरटाइम।"
+      },
+      "days-month": {
+        "title": "हर दिन एक खाना, पूरा महीना एक नज़र में।",
+        "sub": "काम के घंटे और ओवरटाइम, हर दिन एक खाना।"
+      },
+      "schedule": {
+        "title": "रोटेशन हो या नाइट शिफ़्ट, सब फ़िट।",
+        "sub": "शिफ़्ट चुनें, फिर कैलेंडर पर स्वाइप करें।"
+      },
+      "leave": {
+        "title": "कम छुट्टी लें, ज़्यादा आराम पाएँ।",
+        "sub": "छुट्टियों और शेड्यूल से सबसे लंबी छुट्टी खोजता है।"
+      },
+      "focus": {
+        "title": "काम के घंटे, फ़ोकस के हिस्सों में।",
+        "sub": "काम और ब्रेक, लंच का समय खाली रखकर और छुट्टी से पहले खत्म।"
+      },
+      "day": {
+        "title": "आपका पूरा दिन, एक ही जगह पर।",
+        "sub": "काम, ओवरटाइम और अपना समय, एक ही टाइमलाइन पर।"
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: एक दिन, एक खाना।",
+      "body": "पूरी तरह नया डिज़ाइन। \"अभी\" आज का खाना है: काम करते-करते भरता है, लंच में रुकता है, और ओवरटाइम ऊपर से छलकता है। चार टैब: अभी, फ़ोकस, दिन और मैं।"
+    },
+    "watch": {
+      "heading": "कलाई पर भी",
+      "body": "Apple Watch ऐप मुफ़्त है और नए सिरे से बना है। कलाई से शिफ़्ट खत्म करें, ओवरटाइम तय करें या लंच जल्दी खत्म करें, और वॉच फ़ेस पर दिन का स्तर देखें।"
+    },
+    "work": {
+      "heading": "आप जैसे भी काम करें",
+      "items": [
+        "नौ से पाँच की नौकरी, बारी-बारी वाले हफ़्ते, रोटेशनल शिफ़्ट, आधी रात के बाद तक चलने वाली नाइट शिफ़्ट — सब शेड्यूल हो सकता है।",
+        "लंच ब्रेक आप खुद तय करें। लंच के दौरान काउंटडाउन रुक जाता है और वह समय आपके काम के घंटों में नहीं जुड़ता।",
+        "जल्दी आए, जल्दी जा रहे हैं, ओवरटाइम कर रहे हैं या बिना शिफ़्ट वाले दिन का समय नापना है? बस उसी दिन को बदलें, पूरा शेड्यूल छेड़ने की ज़रूरत नहीं।",
+        "फ़्री शेड्यूल: शिफ़्ट तय नहीं रहती? कोई बात नहीं, हर दिन की शिफ़्ट खुद लगाएँ। ब्रश से यह झटपट होता है: शिफ़्ट चुनें, फिर कैलेंडर पर टैप करें या उँगली फेरें। हर साल किसी तय अवधि में अलग समय? शिफ़्ट तारीख के हिसाब से अपने-आप समय बदल सकती है।",
+        "कमाई देखनी हो तो \"आज कमाई गई राशि\" चालू करें, साथ में हफ़्ते और साल का सारांश। ओवरटाइम का भुगतान कार्यदिवस, विश्राम दिवस और सार्वजनिक छुट्टी के लिए एक-एक बार तय होता है। न देखनी हो तो बंद ही रहने दें।",
+        "काम शुरू, खत्म, लंच और उठकर थोड़ा चलने-फिरने के रिमाइंडर।",
+        "छुट्टी की योजना: दर्ज करें कि कितनी अर्न्ड लीव और कॉम्प-ऑफ़ बची है। DoneAt सार्वजनिक छुट्टियों और आपकी शिफ़्ट के हिसाब से मुमकिन योजनाएँ ढूँढता है और आपकी चुनी योजना एक टैप में जोड़ देता है।",
+        "Apple स्वास्थ्य से आपकी नींद पढ़कर \"दिन\" में हर रात कितना सोए यह दिखा सकता है और \"जीवन\" में आपके जागने का समय गिन सकता है।"
+      ]
+    },
+    "glance": {
+      "heading": "ऐप खोले बिना",
+      "body": "होम स्क्रीन और लॉक स्क्रीन विजेट, लाइव ऐक्टिविटी और Dynamic Island, सब नए सिरे से बने हैं। iPhone लैंडस्केप, iPad और iPhone Duo के अपने लेआउट हैं। काउंटडाउन, अपना हफ़्ता या छुट्टी का प्लान शेयर करें। 19 भाषाओं में, सिस्टम की भाषा के हिसाब से।"
+    },
+    "free": {
+      "heading": "मुफ़्त में इस्तेमाल करें",
+      "body": "शिफ़्ट काउंटडाउन, Apple Watch ऐप और शॉर्टकट से रिकॉर्ड करना हमेशा मुफ़्त है। पिछले 7 दिनों के रिकॉर्ड, डेटा एक्सपोर्ट या डिलीट करना, कुल ओवरटाइम और छुट्टी प्लान की 3 खोजें भी मुफ़्त हैं।"
+    },
+    "plus": {
+      "heading": "DoneAt Plus में शामिल है:",
+      "items": [
+        "कार्यस्थल ऑटोमेशन: पाँच तक कार्यस्थल सहेजें; DoneAt आपके पहुँचने और निकलने का समय दर्ज करता है, जाँचने के लिए या अपने-आप लागू करने के लिए।",
+        "पुराने रिकॉर्ड और वर्ष दृश्य।",
+        "जीवन दृश्य: जीवन के पड़ाव और हर नौकरी का वेतन जोड़ें, पीछे मुड़कर देखें और अंदाज़ा लगाएँ कि जीवन भर में कर से पहले लगभग कितना कमाएँगे।",
+        "\"दिन\" में किसी भी पिछले दिन में बदलाव।",
+        "फ़ोकस: काम, फ़ोकस और ब्रेक के समय की योजना बनाएँ। टाइमर न लंच में घुसता है, न शिफ़्ट खत्म होने के बाद चलता है।",
+        "छुट्टी की योजनाएँ बिना किसी सीमा के खोजें।",
+        "शिफ़्ट अलार्म: हर शिफ़्ट से पहले आपके तय समय पर जगाता है।",
+        "साप्ताहिक, मासिक और वार्षिक रिपोर्ट, ताकि देख सकें कितना काम किया और कितना आराम।",
+        "iCloud सिंक। सदस्यता खत्म होने पर भी पहले से चालू सिंक चलता रहता है।",
+        "Plus विजेट।"
+      ]
+    },
+    "billing": "मासिक या वार्षिक सदस्यता लें, या आजीवन विकल्प एक बार में खरीदें। वार्षिक सदस्यता पहली बार लेने पर 7 दिन मुफ़्त। सदस्यता अपने-आप नवीनीकृत होती है और कभी भी रद्द की जा सकती है।",
+    "privacy": {
+      "heading": "आपका डेटा, आपके हाथ में",
+      "items": [
+        "डेटा डिफ़ॉल्ट रूप से सिर्फ़ आपके डिवाइस पर रहता है। iCloud सिंक चालू करने पर रिकॉर्ड, वेतन और सेटिंग्स आपके अपने निजी Apple डेटाबेस में सहेजे जाते हैं। सूचनाओं में सिर्फ़ समय और प्रगति दिखती है, वेतन नहीं; शेयर की गई इमेज और लिंक में सिर्फ़ शिफ़्ट का समय होता है। न साइन-अप, न विज्ञापन।",
+        "कार्यस्थल की लोकेशन आपके iPhone पर ही रहती है। Apple स्वास्थ्य की नींद न सहेजी जाती है, न सिंक होती है।"
+      ]
+    },
+    "carryOver": "आपकी शिफ़्ट, रिकॉर्ड और सेटिंग्स साथ आ जाती हैं।",
+    "tabs": {
+      "now": "अभी",
+      "focus": "फ़ोकस",
+      "days": "दिन",
+      "me": "मैं"
+    }
+  },
+  "mr-IN": {
+    "storeLocale": "mr-IN",
+    "name": "DoneAt - शिफ्ट काउंटडाउन",
+    "subtitle": "ड्युटीचे वेळापत्रक व आजची कमाई",
+    "promo": "DoneAt 4.0: एक दिवस, एक कप्पा. सुटका कधी, एका नजरेत. ॲप न उघडताही काउंटडाउन. कामावर पोहोचलात, सुरुवात आपोआप नोंद.",
+    "question": "शिफ्ट संपायला किती तास उरले? आज या शिफ्टमध्ये किती कमावलं? DoneAt या दोन प्रश्नांची उत्तरं देतं. कामाची सुरुवात आणि शेवटची वेळ टाका, काउंटडाउन जेवणाचा ब्रेक आपोआप वजा करतो आणि खरंच किती काम उरलं आहे ते दाखवतो. मूलभूत काउंटडाउन कायम मोफत आहे.",
+    "heroTitle": "सुटका कधी, एका नजरेत.",
+    "heroSub": "सेकंदापर्यंत काउंटडाउन, सोबत आजची कमाई.",
+    "surfacesTitle": "फोन हातात नसला तरी काउंटडाउन सुरू.",
+    "surfacesSub": "विजेट आणि Apple Watch वरही.",
+    "surfacesSubIpad": "होम स्क्रीन आणि लॉक स्क्रीनच्या विजेटवरही.",
+    "tagline": "पूर्ण भरला, सुटलो.",
+    "shots": {
+      "workplace": {
+        "title": "कामावर पोहोचलात, सुरुवात आपोआप नोंद.",
+        "sub": "निघणेही नोंदवले जाते, उशिरा थांबलात तर ओव्हरटाइम."
+      },
+      "days-month": {
+        "title": "रोज एक कप्पा, महिना एका नजरेत.",
+        "sub": "कामाचे तास आणि ओव्हरटाइम, रोज एक कप्पा."
+      },
+      "schedule": {
+        "title": "पाळ्या असोत की रात्रपाळी, सगळं बसतं.",
+        "sub": "पाळी निवडा, मग कॅलेंडरवर स्वाइप करा."
+      },
+      "leave": {
+        "title": "कमी रजा, जास्त विश्रांती.",
+        "sub": "सुट्ट्या आणि वेळापत्रकातून सर्वात लांब सुट्टी शोधते."
+      },
+      "focus": {
+        "title": "कामाचे तास, फोकसच्या टप्प्यांत.",
+        "sub": "कामं आणि ब्रेक, जेवणाची वेळ मोकळी ठेवून आणि सुटण्याआधी संपणारे."
+      },
+      "day": {
+        "title": "तुमचा पूर्ण दिवस, एकाच जागी.",
+        "sub": "काम, ओव्हरटाइम आणि स्वतःचा वेळ एकाच टाइमलाइनवर."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: एक दिवस, एक कप्पा",
+      "body": "पूर्णपणे नवीन डिझाइन. \"आत्ता\" म्हणजे आजचा कप्पा: काम करताना भरतो, जेवणाच्या सुट्टीत थांबतो, आणि ओव्हरटाइम वरून ओसंडतो. चार टॅब: आत्ता, फोकस, दिवस आणि मी."
+    },
+    "watch": {
+      "heading": "मनगटावरही",
+      "body": "Apple Watch ॲप मोफत आहे आणि नव्याने रेखाटले आहे. मनगटावरून शिफ्ट संपवा, ओव्हरटाइम ठरवा किंवा जेवणाची सुट्टी लवकर संपवा, आणि वॉच फेसवर दिवसाची पातळी पाहा."
+    },
+    "work": {
+      "heading": "तुम्ही कसंही काम करा",
+      "items": [
+        "नऊ ते पाच, आलटून-पालटून येणारे आठवडे, फिरत्या पाळ्या, मध्यरात्रीनंतरपर्यंत चालणारी रात्रपाळी — सगळं वेळापत्रकात बसतं.",
+        "जेवणाचा ब्रेक तुम्हीच ठरवा. ब्रेकमध्ये काउंटडाउन थांबतो आणि तो वेळ कामाच्या तासांत धरला जात नाही.",
+        "लवकर आलात, लवकर निघताय, ओव्हरटाइम करताय किंवा शिफ्ट नसलेल्या दिवसाचा वेळ मोजायचाय? फक्त तो दिवस बदला, संपूर्ण वेळापत्रकाला हात लावायची गरज नाही.",
+        "मुक्त वेळापत्रक: शिफ्ट ठरलेली नसते? हरकत नाही, प्रत्येक दिवस तुम्हीच लावा. ब्रशमुळे हे झटपट होतं: शिफ्ट निवडा, मग कॅलेंडरवर टॅप करा किंवा बोट फिरवा. दरवर्षी ठरावीक काळात वेगळ्या वेळा? शिफ्ट तारखेनुसार आपोआप वेळ बदलू शकते.",
+        "कमाई पाहायची असेल तर \"आज कमावलेली रक्कम\" सुरू करा, सोबत आठवडा आणि वर्षाचा सारांश. ओव्हरटाइमचा मोबदला कामाचा दिवस, विश्रांतीचा दिवस आणि सार्वजनिक सुट्टीसाठी एकदाच ठरवा. नको असेल तर बंदच ठेवा.",
+        "काम सुरू, संपणे, जेवण आणि उठून थोडं फिरण्यासाठी रिमाइंडर.",
+        "सुट्टीचे नियोजन: किती अर्जित रजा आणि कॉम्प-ऑफ उरली आहे ते नोंदवा. DoneAt सार्वजनिक सुट्ट्या आणि तुमच्या शिफ्टनुसार शक्य नियोजने शोधतं आणि तुम्ही निवडलेलं नियोजन एका टॅपमध्ये जोडतं.",
+        "Apple आरोग्यमधून तुमची झोप वाचून \"दिवस\" मध्ये रोज रात्री किती झोपलात ते दाखवतं आणि \"आयुष्य\" मध्ये तुमचा जागेपणाचा वेळ मोजतं."
+      ]
+    },
+    "glance": {
+      "heading": "ॲप न उघडता",
+      "body": "होम स्क्रीन आणि लॉक स्क्रीन विजेट, लाइव्ह ॲक्टिव्हिटी आणि Dynamic Island सगळे नव्याने रेखाटले आहेत. iPhone लँडस्केप, iPad आणि iPhone Duo साठी स्वतंत्र लेआउट आहेत. काउंटडाउन, तुमचा आठवडा किंवा सुट्टीचा प्लॅन शेअर करा. 19 भाषांमध्ये, सिस्टमच्या भाषेनुसार."
+    },
+    "free": {
+      "heading": "मोफत वापरा",
+      "body": "शिफ्ट काउंटडाउन, Apple Watch ॲप आणि शॉर्टकटने नोंद करणे नेहमी मोफत आहे. मागील 7 दिवसांच्या नोंदी, डेटा एक्सपोर्ट किंवा डिलीट करणे, एकूण ओव्हरटाइम आणि सुट्टीच्या प्लॅनचे 3 शोधही मोफत आहेत."
+    },
+    "plus": {
+      "heading": "DoneAt Plus मध्ये समाविष्ट:",
+      "items": [
+        "कामाच्या ठिकाणांचे ऑटोमेशन: पाच पर्यंत ठिकाणे जतन करा; तुम्ही कधी पोहोचलात आणि निघालात ते DoneAt नोंदवते, तपासण्यासाठी किंवा आपोआप लागू करण्यासाठी.",
+        "जुन्या नोंदी आणि वर्ष दृश्य.",
+        "जीवन दृश्य: आयुष्यातील टप्पे आणि प्रत्येक नोकरीचा पगार जोडा, मागे वळून पाहा आणि आयुष्यभरात करपूर्व साधारण किती कमवाल याचा अंदाज घ्या.",
+        "\"दिवस\" मध्ये कोणताही मागील दिवस बदला.",
+        "फोकस: कामे, फोकस आणि ब्रेकच्या वेळांचे नियोजन करा. टायमर जेवणाच्या ब्रेकमध्ये घुसत नाही आणि शिफ्ट संपल्यानंतर चालत नाही.",
+        "सुट्टीची नियोजने अमर्याद वेळा शोधा.",
+        "शिफ्ट अलार्म: प्रत्येक शिफ्टआधी तुम्ही ठरवलेल्या वेळी उठवतो.",
+        "साप्ताहिक, मासिक आणि वार्षिक अहवाल, किती काम केलं आणि किती विश्रांती घेतली ते पाहण्यासाठी.",
+        "iCloud सिंक. सदस्यता संपली तरी आधीच सुरू असलेलं सिंक चालू राहतं.",
+        "Plus विजेट."
+      ]
+    },
+    "billing": "मासिक किंवा वार्षिक सदस्यता घ्या, किंवा आजीवन पर्याय एकदाच खरेदी करा. वार्षिक सदस्यता पहिल्यांदा घेतल्यास 7 दिवस मोफत. सदस्यता आपोआप नूतनीकृत होते आणि कधीही रद्द करता येते.",
+    "privacy": {
+      "heading": "तुमचा डेटा, तुमच्या हातात",
+      "items": [
+        "डेटा डीफॉल्टनुसार फक्त तुमच्या डिव्हाइसवर राहतो. iCloud सिंक सुरू केल्यावर नोंदी, पगार आणि सेटिंग्ज तुमच्या स्वतःच्या खाजगी Apple डेटाबेसमध्ये जतन होतात. सूचनांमध्ये फक्त वेळ आणि प्रगती दिसते, पगार नाही; शेअर केलेल्या इमेज आणि लिंकमध्ये फक्त शिफ्टची वेळ असते. साइन-अप नाही, जाहिराती नाहीत.",
+        "कामाच्या ठिकाणांचे लोकेशन तुमच्या iPhone वरच राहते. Apple आरोग्यमधील झोप जतन किंवा सिंक होत नाही."
+      ]
+    },
+    "carryOver": "तुमच्या शिफ्ट, नोंदी आणि सेटिंग्ज सोबत येतात.",
+    "tabs": {
+      "now": "आत्ता",
+      "focus": "फोकस",
+      "days": "दिवस",
+      "me": "मी"
+    }
+  },
+  "tr": {
+    "storeLocale": "tr",
+    "name": "DoneAt: Vardiya & Mesai Sayacı",
+    "subtitle": "İş çıkışı, nöbet takvimi, maaş",
+    "promo": "DoneAt 4.0: Bir gün, dolu dolu. Mesai ne zaman bitiyor, bir bakışta. Uygulamayı açmadan da geri sayım. İşe vardığında girişin kendiliğinden kaydedilir.",
+    "question": "Mesainin bitmesine kaç saat kaldı? Bugün bu vardiyada ne kadar kazandın? DoneAt tam olarak bu iki soruyu yanıtlar. Giriş ve çıkış saatini ayarla; geri sayım öğle molasını kendisi düşer ve gerçekte ne kadar çalışman kaldığını gösterir. Temel mesai geri sayımı her zaman ücretsiz.",
+    "heroTitle": "Mesai ne zaman bitiyor, bir bakışta.",
+    "heroSub": "Saniyesine kadar geri sayım, bugünkü kazancınla birlikte.",
+    "surfacesTitle": "Elinde değil, yine de sayıyor.",
+    "surfacesSub": "Widget’lar ve Apple Watch da gösterir.",
+    "surfacesSubIpad": "Ana ekran ve kilit ekranı widget’ları da gösterir.",
+    "tagline": "Dolu, mesai bitti.",
+    "shots": {
+      "workplace": {
+        "title": "İşe vardığında girişin kendiliğinden kaydedilir.",
+        "sub": "Çıkış da kaydedilir; geç çıkarsan fazla mesai sayılır."
+      },
+      "days-month": {
+        "title": "Gün gün, ay sonunda tek bakışta.",
+        "sub": "Çalışılan saatler ve fazla mesai, günde bir kutu."
+      },
+      "schedule": {
+        "title": "Vardiyalı ya da gece, hepsi sığar.",
+        "sub": "Bir vardiya seç, sonra takvimde kaydır."
+      },
+      "leave": {
+        "title": "Daha az izin, daha uzun tatil.",
+        "sub": "Tatiller ve vardiyalarla en uzun tatili bulur."
+      },
+      "focus": {
+        "title": "Mesai saatlerin, odak bloklarında.",
+        "sub": "Öğle arasına dokunmayan, mesai bitmeden biten görevler ve molalar."
+      },
+      "day": {
+        "title": "Bütün günün, gözünün önünde.",
+        "sub": "İş, fazla mesai ve kendi zamanın tek zaman çizelgesinde."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Bir gün, dolu dolu",
+      "body": "Baştan tasarlandı. Şimdi bugünün ta kendisi: sen çalıştıkça dolar, öğle arasında durur, fazla mesai üstten taşar. Dört sekme: Şimdi, Odak, Günler ve Ben."
+    },
+    "watch": {
+      "heading": "Bileğinde de",
+      "body": "Apple Watch uygulaması ücretsiz ve yeniden çizildi. Bileğinden mesaiyi bitir, fazla mesai belirle ya da öğle arasını erken bitir; günün seviyesini kadranda gör."
+    },
+    "work": {
+      "heading": "Nasıl çalışırsan çalış",
+      "items": [
+        "Dokuz-beş mesai, dönüşümlü haftalar, rotasyonlu vardiyalar, gece yarısını geçen gece vardiyaları: Hepsini planlayabilirsin.",
+        "Öğle molanı kendin belirle. Mola sırasında geri sayım durur ve o süre çalışma saatlerine eklenmez.",
+        "Erken mi geldin, erken mi çıkıyorsun, fazla mesai mi yaptın ya da vardiyasız bir günün süresini mi tutmak istiyorsun? Sadece o günü değiştir, tüm planına dokunma.",
+        "Serbest program: Vardiyaların sabit değil mi? Sorun değil, her günü kendin planla. Fırçayla çok hızlı: Bir vardiya seç, sonra takvime dokun ya da parmağını kaydır. Yazın ve kışın farklı saatler mi? Vardiyalar tarihe göre saatlerini kendiliğinden değiştirebilir.",
+        "Kazancını görmek istersen Bugün kazanılan para'yı aç, haftalık ve yıllık özetler de cabası. Fazla mesai ücreti iş günü, dinlenme günü ve resmî tatil için birer kez ayarlanır. İstemezsen kapalı bırak.",
+        "Mesaiye başlama, bitirme, öğle yemeği ve kalkıp biraz hareket etme hatırlatıcıları.",
+        "İzin planla: Kalan yıllık izin ve telafi iznini gir; DoneAt resmî tatillere ve vardiyalarına göre mümkün izinleri bulur.",
+        "Apple Sağlık'taki uykunu okuyarak Günler'de her gece ne kadar uyuduğunu gösterebilir ve Yaşam'da uyanık geçirdiğin zamanı hesaplayabilir."
+      ]
+    },
+    "glance": {
+      "heading": "Uygulamayı açmadan",
+      "body": "Ana Ekran ve Kilit Ekranı widget'ları, Canlı Etkinlikler ve Dynamic Island baştan çizildi. Yatay iPhone, iPad ve iPhone Duo'nun kendi düzeni var. Geri sayımını, haftanı ya da bir izin planını paylaş. 19 dilde, sistem diline göre."
+    },
+    "free": {
+      "heading": "Ücretsiz kullan",
+      "body": "Mesai geri sayımı, Apple Watch uygulaması ve Kestirmeler ile kayıt her zaman ücretsiz. Son 7 günün kayıtları, verilerini dışa aktarma ya da silme, toplam fazla mesai ve 3 izin planı araması da ücretsiz."
+    },
+    "plus": {
+      "heading": "DoneAt Plus'ta neler var:",
+      "items": [
+        "İş Yeri Otomasyonu: beş iş yerine kadar; DoneAt varış ve çıkışını kaydeder, sen gözden geçirirsin ya da otomatik uygulanır.",
+        "Eski kayıtlar ve Yıl görünümü.",
+        "Yaşam görünümü: Hayatındaki dönüm noktalarını ve her işin maaşını ekle, geçmişe dönüp bak ve hayatın boyunca vergiler öncesi kabaca ne kadar kazanacağını tahmin et.",
+        "Günler'de geçmiş herhangi bir günü düzenle.",
+        "Odak: Görevleri, odak ve mola bloklarını planla. Zamanlayıcı öğle molana taşmaz, mesai bitişini de geçmez.",
+        "Sınırsız izin planı araması.",
+        "Vardiya alarmları: Her vardiyadan önce belirlediğin saatte seni uyandırır.",
+        "Ne kadar çalıştığına ve ne kadar dinlendiğine bakan haftalık, aylık ve yıllık raporlar.",
+        "iCloud eşzamanlaması. Aboneliğin biterse zaten açık olan eşzamanlama devam eder.",
+        "Plus widget’ları."
+      ]
+    },
+    "billing": "Aylık ya da yıllık abone ol veya ömür boyu erişimi tek seferde satın al. Yıllık plana ilk kez abone olanlara 7 gün ücretsiz. Abonelikler otomatik yenilenir, istediğin zaman iptal edebilirsin.",
+    "privacy": {
+      "heading": "Verilerin senin elinde",
+      "items": [
+        "Verilerin varsayılan olarak yalnızca cihazında kalır. iCloud eşzamanlamasını açarsan kayıtların, maaşın ve ayarların sana ait özel Apple veritabanında saklanır. Bildirimlerde yalnızca zaman ve ilerleme görünür, maaşın asla; paylaştığın görseller ve bağlantılar da yalnızca vardiya saatlerini içerir. Kayıt yok, reklam yok.",
+        "İş yeri konumları iPhone'unda kalır. Apple Sağlık'tan gelen uyku asla kaydedilmez ya da eşzamanlanmaz."
+      ]
+    },
+    "carryOver": "Vardiyaların, kayıtların ve ayarların aynen taşınır.",
+    "tabs": {
+      "now": "Şimdi",
+      "focus": "Odak",
+      "days": "Günler",
+      "me": "Ben"
+    }
+  },
+  "ar": {
+    "storeLocale": "ar-SA",
+    "name": "DoneAt - عداد نهاية الدوام",
+    "subtitle": "جدول المناوبات والراتب اليومي",
+    "promo": "DoneAt 4.0: يومٌ واحد، خانةٌ واحدة. موعد انصرافك، بنظرة واحدة. العدّ مستمر دون فتح التطبيق. تصل إلى العمل، فيُسجَّل بدء دوامك.",
+    "question": "كم ساعة بقيت حتى نهاية الدوام؟ وكم كسبت اليوم؟ DoneAt يجيبك عن السؤالين. حدّد وقت بداية الدوام ونهايته، وسيخصم العد التنازلي استراحة الغداء تلقائيًا ليعرض لك الوقت الذي بقي فعلًا من عملك. العد التنازلي الأساسي مجاني دائمًا.",
+    "heroTitle": "موعد انصرافك، بنظرة واحدة.",
+    "heroSub": "عدّ تنازلي بالثانية، مع ما كسبته اليوم.",
+    "surfacesTitle": "ليس في يدك، والعدّ مستمر.",
+    "surfacesSub": "الأدوات وApple Watch تعرضه أيضًا.",
+    "surfacesSubIpad": "أدوات الشاشة الرئيسية وشاشة القفل تعرضه أيضًا.",
+    "tagline": "اكتمل، انتهى الدوام.",
+    "shots": {
+      "workplace": {
+        "title": "تصل إلى العمل، فيُسجَّل بدء دوامك.",
+        "sub": "يُسجَّل الانصراف أيضًا، والبقاء متأخرًا يُحسب وقتًا إضافيًا."
+      },
+      "days-month": {
+        "title": "خانة لكل يوم، والشهر بنظرة واحدة.",
+        "sub": "ساعات العمل والوقت الإضافي، خانة لكل يوم."
+      },
+      "schedule": {
+        "title": "المناوبات الدورية والليلية، كلها في جدول واحد.",
+        "sub": "اختر المناوبة، ثم اسحب على التقويم."
+      },
+      "leave": {
+        "title": "إجازة أقصر، وراحة أطول.",
+        "sub": "يجد أطول إجازة من العطلات وجدول عملك."
+      },
+      "focus": {
+        "title": "ساعات العمل، في فترات تركيز.",
+        "sub": "مهام واستراحات لا تمسّ وقت الغداء وتنتهي قبل الانصراف."
+      },
+      "day": {
+        "title": "يومك كله، أمامك.",
+        "sub": "العمل والوقت الإضافي ووقتك الخاص على خط زمني واحد."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: يومٌ واحد، خانةٌ واحدة",
+      "body": "تصميم جديد بالكامل. «الآن» هو خانة اليوم: تمتلئ وأنت تعمل، وتتوقف وقت الغداء، ويفيض الوقت الإضافي من الأعلى. أربع علامات تبويب: «الآن» و«تركيز» و«الأيام» و«أنا»."
+    },
+    "watch": {
+      "heading": "على معصمك أيضًا",
+      "body": "تطبيق Apple Watch مجاني وأُعيد رسمه. أنهِ الدوام أو حدّد الوقت الإضافي أو أنهِ الغداء من معصمك، وشاهد منسوب اليوم على واجهة الساعة."
+    },
+    "work": {
+      "heading": "مهما كان نظام عملك",
+      "items": [
+        "دوام مكتبي، أسابيع متناوبة، ورديات دوّارة، ورديات ليلية بعد منتصف الليل: يمكنك جدولة كل ذلك.",
+        "حدّد استراحة الغداء بنفسك. أثناء الاستراحة يتوقف العد التنازلي، ولا يُحسب هذا الوقت من ساعات عملك.",
+        "جئت مبكرًا، أو ستنصرف مبكرًا، أو لديك وقت إضافي، أو تريد حساب يوم خارج الجدول؟ غيّر ذلك اليوم فقط، دون المساس بجدولك كله.",
+        "الجدول الحر: ورديات غير ثابتة؟ لا مشكلة، رتّب كل يوم بنفسك. مع الفرشاة يصبح الأمر سريعًا: اختر وردية، ثم اضغط على التقويم أو مرّر إصبعك عليه. مواعيد مختلفة في فترة معينة من كل عام؟ يمكن للورديات تغيير أوقاتها تلقائيًا حسب التاريخ.",
+        "تريد رؤية أجرك؟ فعّل «الأجر المكتسب اليوم» مع ملخصات الأسبوع والسنة. يُضبط أجر الوقت الإضافي مرة واحدة لأيام العمل وأيام الراحة والعطل الرسمية. لا تريد؟ اتركه مغلقًا.",
+        "تذكيرات ببداية الدوام ونهايته، والغداء، ووقت النهوض والحركة.",
+        "خطّط لإجازتك: سجّل كم بقي لك من الإجازة السنوية وأيام التعويض، وسيبحث DoneAt وفق العطلات وجدولك عن الخطط الممكنة، ويضيف الخطة التي تختارها بلمسة واحدة.",
+        "يمكنه قراءة نومك من Apple صحتي ليعرض في «الأيام» كم نمت كل ليلة، ويحسب وقت يقظتك في «العمر»."
+      ]
+    },
+    "glance": {
+      "heading": "دون فتح التطبيق",
+      "body": "الويدجت على الشاشة الرئيسية وشاشة القفل، والأنشطة المباشرة وDynamic Island، أُعيد رسمها كلها. لكلٍّ من iPhone أفقيًا وiPad وiPhone Duo تخطيط خاص. شارك العد التنازلي أو أسبوعك أو خطة إجازة. متوفر بـ19 لغة ويتبع لغة النظام."
+    },
+    "free": {
+      "heading": "مجاني للاستخدام",
+      "body": "العد التنازلي لنهاية الدوام وتطبيق Apple Watch والتسجيل عبر «الاختصارات» مجانية دائمًا. وكذلك سجلات آخر 7 أيام، وتصدير بياناتك أو حذفها، وإجمالي ساعات العمل الإضافي، و3 عمليات بحث عن خطط الإجازة."
+    },
+    "plus": {
+      "heading": "يشمل DoneAt Plus:",
+      "items": [
+        "أتمتة مكان العمل: احفظ حتى خمسة أماكن عمل، ويسجّل DoneAt وقت وصولك ومغادرتك لتراجعه أو يُطبَّق تلقائيًا.",
+        "السجلات الأقدم وعرض السنة.",
+        "عرض الحياة: أضف محطات حياتك وراتب كل وظيفة، وانظر إلى الماضي، وقدّر تقريبًا كم ستكسب طوال حياتك قبل الضرائب.",
+        "عدّل أي يوم سابق في «الأيام».",
+        "تركيز: رتّب المهام وفترات التركيز والراحة. لا يقتطع المؤقت من استراحة الغداء ولا يتجاوز نهاية الدوام.",
+        "البحث عن خطط الإجازات بلا حدود.",
+        "منبهات المناوبة: توقظك في الوقت الذي تحدده قبل كل مناوبة.",
+        "تقارير أسبوعية وشهرية وسنوية لترى كم عملت وكم ارتحت.",
+        "مزامنة iCloud. إذا انتهى الاشتراك، تستمر المزامنة المفعّلة من قبل.",
+        "أدوات Plus."
+      ]
+    },
+    "billing": "اشترك شهريًا أو سنويًا، أو اشترِ خيار مدى الحياة مرة واحدة. يحصل المشتركون الجدد في الخطة السنوية على 7 أيام مجانًا. تتجدد الاشتراكات تلقائيًا، ويمكنك الإلغاء في أي وقت.",
+    "privacy": {
+      "heading": "بياناتك بين يديك",
+      "items": [
+        "تبقى بياناتك افتراضيًا على جهازك فقط. وعند تفعيل مزامنة iCloud، تُحفظ السجلات والراتب والإعدادات في قاعدة بياناتك الخاصة لدى Apple. لا تعرض الإشعارات سوى الوقت والتقدم، ولا تعرض الراتب؛ والصور والروابط التي تشاركها لا تتضمن سوى مواعيد الدوام. بلا تسجيل ولا إعلانات.",
+        "تبقى أماكن العمل على iPhone. ولا يُحفظ النوم من Apple صحتي ولا يُزامَن."
+      ]
+    },
+    "carryOver": "وتنتقل نوباتك وسجلاتك وإعداداتك كما هي.",
+    "tabs": {
+      "now": "الآن",
+      "focus": "تركيز",
+      "days": "الأيام",
+      "me": "أنا"
+    }
+  },
+  "th": {
+    "storeLocale": "th",
+    "name": "DoneAt - นับถอยหลังเลิกงาน",
+    "subtitle": "ตารางกะ ตารางเวร และเงินเดือน",
+    "promo": "DoneAt 4.0: หนึ่งวัน คือหนึ่งช่อง เลิกงานกี่โมง รู้ได้ในแวบเดียว ไม่ต้องเปิดแอป ก็ยังนับถอยหลัง ถึงที่ทำงาน บันทึกเวลาเข้างานให้เอง",
+    "question": "อีกกี่ชั่วโมงจะเลิกงาน? กะนี้วันนี้ได้เงินไปเท่าไรแล้ว? DoneAt ตอบสองคำถามนี้ให้คุณ ตั้งเวลาเข้างานและเลิกงาน แล้วตัวนับถอยหลังจะหักเวลาพักกลางวันให้อัตโนมัติ คุณจะเห็นว่าเหลือเวลาทำงานจริงอีกเท่าไร การนับถอยหลังเลิกงานพื้นฐานใช้ฟรีเสมอ",
+    "heroTitle": "เลิกงานกี่โมง รู้ได้ในแวบเดียว",
+    "heroSub": "นับถอยหลังถึงวินาที พร้อมคิดให้ว่าวันนี้ได้เงินเท่าไร",
+    "surfacesTitle": "ไม่ได้ถือไว้ ก็ยังนับถอยหลัง",
+    "surfacesSub": "วิดเจ็ตและ Apple Watch แสดงพร้อมกัน",
+    "surfacesSubIpad": "วิดเจ็ตบนหน้าจอโฮมและหน้าจอล็อกแสดงพร้อมกัน",
+    "tagline": "เต็มช่อง ก็เลิกงาน",
+    "shots": {
+      "workplace": {
+        "title": "ถึงที่ทำงาน บันทึกเวลาเข้างาน ให้เอง",
+        "sub": "บันทึกเวลาออกด้วย อยู่ต่อก็นับเป็นโอที"
+      },
+      "days-month": {
+        "title": "วันละช่อง สิ้นเดือน ดูทีเดียวครบ",
+        "sub": "ชั่วโมงทำงานและโอที วันละช่อง"
+      },
+      "schedule": {
+        "title": "กะหมุนเวียน กะดึก จัดได้หมด",
+        "sub": "เลือกกะ แล้วปัดบนปฏิทิน"
+      },
+      "leave": {
+        "title": "ลาน้อยวัน ได้พักหลายวัน",
+        "sub": "หาช่วงหยุดที่ยาวที่สุดจากวันหยุดและตารางงาน"
+      },
+      "focus": {
+        "title": "เวลางาน จัดเป็นช่วงโฟกัส",
+        "sub": "จัดงานและช่วงพัก ไม่ทับพักเที่ยง และจบก่อนเลิกงาน"
+      },
+      "day": {
+        "title": "ทั้งวันของคุณ เห็นครบในที่เดียว",
+        "sub": "งาน โอที และเวลาส่วนตัว บนเส้นเวลาเดียว"
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: หนึ่งวัน คือหนึ่งช่อง",
+      "body": "ออกแบบใหม่ทั้งหมด \"ตอนนี้\" คือช่องของวันนี้ เต็มขึ้นระหว่างที่คุณทำงาน หยุดช่วงพักกลางวัน และโอทีจะล้นออกมาด้านบน มีสี่แท็บ: ตอนนี้ โฟกัส วันต่างๆ และฉัน"
+    },
+    "watch": {
+      "heading": "ดูบนข้อมือก็ได้",
+      "body": "แอป Apple Watch ใช้ฟรีและวาดใหม่ เลิกงาน ตั้งโอที หรือจบพักกลางวันได้จากข้อมือ และดูระดับน้ำของวันบนหน้าปัด"
+    },
+    "work": {
+      "heading": "ทำงานแบบไหนก็ได้",
+      "items": [
+        "เข้างานเก้าโมงเลิกห้าโมง สัปดาห์สลับ กะหมุนเวียน หรือกะดึกที่ข้ามเที่ยงคืน จัดตารางได้หมด",
+        "ตั้งเวลาพักกลางวันเองได้ พอถึงเวลาพัก ตัวนับถอยหลังจะหยุด และไม่นับช่วงนั้นเป็นเวลาทำงาน",
+        "มาก่อน กลับก่อน ทำโอที หรืออยากจับเวลาวันที่ไม่มีกะ แค่แก้วันนั้นวันเดียว ไม่ต้องแตะทั้งตาราง",
+        "จัดตารางอิสระ: กะไม่แน่นอนก็ไม่เป็นไร จัดเองได้ทุกวัน มีพู่กันช่วยให้เร็วขึ้น เลือกกะแล้วแตะหรือลากผ่านปฏิทินก็เสร็จ บางช่วงของปีเวลาทำงานไม่เหมือนเดิม? ให้กะเปลี่ยนเวลาเองตามวันที่ได้",
+        "อยากดูเงินก็เปิด \"รายได้ที่ได้รับวันนี้\" พร้อมสรุปของสัปดาห์และปีนี้ ค่าโอทีตั้งครั้งเดียวแยกสำหรับวันทำงาน วันหยุด และวันหยุดนักขัตฤกษ์ ไม่อยากดูก็ปิดไว้",
+        "เตือนเวลาเข้างาน เลิกงาน พักกลางวัน และลุกขึ้นขยับร่างกาย",
+        "วางแผนวันหยุด: ใส่จำนวนวันลาพักร้อนและวันหยุดชดเชยที่เหลือ DoneAt จะหาแผนที่หยุดได้ตามวันหยุดนักขัตฤกษ์และตารางกะ เลือกแล้วเพิ่มลงตารางได้ในแตะเดียว",
+        "อ่านข้อมูลการนอนจาก Apple สุขภาพ เพื่อแสดงใน \"วันต่างๆ\" ว่าคุณนอนนานแค่ไหนในแต่ละคืน และคำนวณเวลาที่คุณตื่นอยู่ใน \"ชีวิต\""
+      ]
+    },
+    "glance": {
+      "heading": "ไม่ต้องเปิดแอปก็เห็น",
+      "body": "วิดเจ็ตบนหน้าจอโฮมและหน้าจอล็อก กิจกรรมสด และ Dynamic Island วาดใหม่ทั้งหมด iPhone แนวนอน iPad และ iPhone Duo มีเลย์เอาต์ของตัวเอง แชร์การนับถอยหลัง สัปดาห์ของคุณ หรือแผนวันลาได้ รองรับ 19 ภาษาและใช้ภาษาตามระบบ"
+    },
+    "free": {
+      "heading": "ใช้ฟรีได้",
+      "body": "การนับถอยหลังเลิกงาน แอป Apple Watch และการบันทึกด้วยคำสั่งลัดใช้ฟรีเสมอ รวมถึงบันทึก 7 วันล่าสุด การส่งออกหรือลบข้อมูล ยอดรวมโอที และการค้นหาแผนวันลา 3 ครั้ง"
+    },
+    "plus": {
+      "heading": "DoneAt Plus มี:",
+      "items": [
+        "ระบบอัตโนมัติสถานที่ทำงาน: บันทึกที่ทำงานได้สูงสุดห้าแห่ง DoneAt จะบันทึกเวลาที่คุณมาถึงและออกไป ให้ตรวจดูก่อนหรือใช้อัตโนมัติ",
+        "บันทึกที่เก่ากว่าและมุมมองปี",
+        "มุมมองชีวิต: เพิ่มหมุดหมายในชีวิตและเงินเดือนของแต่ละงาน ย้อนดูที่ผ่านมา และประมาณว่าทั้งชีวิตจะหาเงินได้ราว ๆ เท่าไรก่อนหักภาษี",
+        "แก้ไขวันไหนก็ได้ที่ผ่านมาใน \"วันต่างๆ\"",
+        "โฟกัส: วางแผนงาน ช่วงโฟกัส และช่วงพัก ตัวจับเวลาจะไม่กินเวลาพักกลางวัน และไม่เลยเวลาเลิกงาน",
+        "ค้นหาแผนวันหยุดได้ไม่จำกัด",
+        "นาฬิกาปลุกตามกะ: ปลุกคุณตามเวลาที่ตั้งไว้ก่อนทุกกะ",
+        "รายงานรายสัปดาห์ รายเดือน และรายปี ย้อนดูว่าทำงานไปเท่าไร พักไปเท่าไร",
+        "ซิงค์ iCloud หากการสมัครสมาชิกสิ้นสุดลง การซิงค์ที่เปิดไว้แล้วจะไม่หยุด",
+        "วิดเจ็ต Plus"
+      ]
+    },
+    "billing": "สมัครรายเดือนหรือรายปีก็ได้ หรือซื้อสิทธิ์ใช้งานตลอดชีพครั้งเดียว สมัครรายปีครั้งแรกทดลองใช้ฟรี 7 วัน การสมัครจะต่ออายุอัตโนมัติและยกเลิกได้ทุกเมื่อ",
+    "privacy": {
+      "heading": "ข้อมูลอยู่ในมือคุณ",
+      "items": [
+        "ข้อมูลเก็บไว้บนอุปกรณ์ของคุณเท่านั้นตามค่าเริ่มต้น เมื่อเปิดซิงค์ iCloud บันทึก เงินเดือน และการตั้งค่าจะเก็บในฐานข้อมูล Apple ส่วนตัวของคุณเอง การแจ้งเตือนมีแค่เวลาและความคืบหน้า ไม่มีเงินเดือน ภาพและลิงก์ที่แชร์ก็มีแค่เวลากะ ไม่ต้องสมัครสมาชิก ไม่มีโฆษณา",
+        "ตำแหน่งที่ทำงานอยู่แค่ใน iPhone ของคุณ ข้อมูลการนอนจาก Apple สุขภาพไม่ถูกบันทึกหรือซิงค์"
+      ]
+    },
+    "carryOver": "กะงาน บันทึก และการตั้งค่ายังอยู่ครบหลังอัปเดต",
+    "tabs": {
+      "now": "ตอนนี้",
+      "focus": "โฟกัส",
+      "days": "วันต่างๆ",
+      "me": "ฉัน"
+    }
+  },
+  "id": {
+    "storeLocale": "id",
+    "name": "DoneAt - Hitung Mundur Kerja",
+    "subtitle": "Jadwal shift & gaji hari ini",
+    "promo": "DoneAt 4.0: Satu hari, satu kotak. Jam pulang, sekali lihat. Hitung mundur tanpa membuka aplikasi. Tiba di kantor, jam masuk tercatat.",
+    "question": "Berapa jam lagi sampai pulang? Sudah dapat berapa dari sif hari ini? DoneAt menjawab dua pertanyaan itu. Atur jam masuk dan pulang, lalu hitung mundur otomatis memotong istirahat makan siang, jadi kamu tahu berapa lama lagi benar-benar harus kerja. Hitung mundur dasar selalu gratis.",
+    "heroTitle": "Jam pulang, sekali lihat.",
+    "heroSub": "Hitung mundur sampai detik, plus penghasilanmu hari ini.",
+    "surfacesTitle": "Tak di tangan, tetap menghitung.",
+    "surfacesSub": "Widget dan Apple Watch ikut menampilkan.",
+    "surfacesSubIpad": "Widget di Layar Utama dan Layar Terkunci ikut menampilkan.",
+    "tagline": "Penuh, waktunya pulang.",
+    "shots": {
+      "workplace": {
+        "title": "Tiba di kantor, jam masuk tercatat.",
+        "sub": "Jam pulang juga tercatat, jadi pulang telat dihitung lembur."
+      },
+      "days-month": {
+        "title": "Satu kotak sehari, sebulan sekali lihat.",
+        "sub": "Jam kerja dan lembur, satu kotak sehari."
+      },
+      "schedule": {
+        "title": "Shift bergilir dan shift malam, semua bisa diatur.",
+        "sub": "Pilih shift, lalu geser di kalender."
+      },
+      "leave": {
+        "title": "Cuti lebih sedikit, libur lebih panjang.",
+        "sub": "Mencari libur terpanjang dari hari libur dan jadwalmu."
+      },
+      "focus": {
+        "title": "Jam kerja, tertata jadi blok fokus.",
+        "sub": "Tugas dan istirahat yang tak memotong makan siang dan selesai sebelum pulang."
+      },
+      "day": {
+        "title": "Seharianmu, terbentang jelas.",
+        "sub": "Kerja, lembur, dan waktumu sendiri dalam satu linimasa."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Satu hari, satu kotak",
+      "body": "Didesain ulang dari awal. Sekarang adalah kotak hari ini: terisi selama kamu bekerja, berhenti saat makan siang, dan lembur meluap dari atas. Empat tab: Sekarang, Fokus, Hari, dan Saya."
+    },
+    "watch": {
+      "heading": "Di pergelangan tangan juga",
+      "body": "Aplikasi Apple Watch gratis dan digambar ulang. Pulang, atur lembur, atau akhiri istirahat makan siang dari pergelangan tangan, dan lihat ketinggian air hari ini di muka jam."
+    },
+    "work": {
+      "heading": "Apa pun cara kerjamu",
+      "items": [
+        "Jam kantor biasa, minggu bergantian, sif bergilir, sampai sif malam yang lewat tengah malam: semua bisa dijadwalkan.",
+        "Atur sendiri jam istirahat makan siang. Saat istirahat, hitung mundur berhenti dan waktunya tidak dihitung sebagai jam kerja.",
+        "Datang lebih awal, pulang lebih cepat, lembur, atau mau menghitung waktu di hari tanpa sif? Cukup ubah hari itu saja, tanpa mengutak-atik seluruh jadwal.",
+        "Jadwal bebas: atur setiap hari sendiri, cepat dengan kuas. Sif bisa berganti jam musim panas dan dingin sesuai tanggal.",
+        "Mau lihat penghasilan? Nyalakan Uang yang didapat hari ini, plus ringkasan minggu ini dan tahun ini. Upah lembur diatur sekali untuk hari kerja, hari libur, dan hari libur nasional. Kalau tidak mau, biarkan mati.",
+        "Pengingat untuk mulai kerja, pulang, makan siang, dan bangun untuk bergerak sebentar.",
+        "Rencanakan cuti: catat sisa cuti tahunan dan cuti pengganti. DoneAt mencari rencana yang memungkinkan sesuai hari libur dan sifmu, lalu menambahkan yang kamu pilih dengan sekali ketuk.",
+        "Bisa membaca tidurmu dari Apple Kesehatan untuk menampilkan berapa lama kamu tidur tiap malam di Hari dan menghitung waktu terjagamu di Hidup."
+      ]
+    },
+    "glance": {
+      "heading": "Tanpa membuka aplikasi",
+      "body": "Widget di Layar Utama dan Layar Terkunci, Aktivitas Langsung, dan Dynamic Island, semuanya digambar ulang. iPhone lanskap, iPad, dan iPhone Duo punya tata letak sendiri. Bagikan hitung mundur, minggumu, atau rencana cuti. Tersedia dalam 19 bahasa, mengikuti bahasa sistem."
+    },
+    "free": {
+      "heading": "Gratis dipakai",
+      "body": "Hitung mundur, aplikasi Apple Watch, dan pencatatan lewat Pintasan selalu gratis. Begitu juga catatan 7 hari terakhir, ekspor atau hapus data, total jam lembur, dan 3 kali pencarian rencana cuti."
+    },
+    "plus": {
+      "heading": "DoneAt Plus mencakup:",
+      "items": [
+        "Otomatisasi Tempat Kerja: hingga lima tempat kerja; DoneAt mencatat kapan kamu tiba dan pergi, untuk ditinjau atau diterapkan otomatis.",
+        "Catatan lama dan tampilan Tahun.",
+        "Tampilan Hidup: tambahkan tonggak hidup dan gaji tiap pekerjaan, lihat ke belakang, dan kira-kira berapa penghasilan kotormu seumur hidup.",
+        "Edit hari mana pun yang sudah lewat di Hari.",
+        "Fokus: atur tugas, blok fokus, dan istirahat. Timer tidak akan memakan jam makan siang atau lewat dari jam pulang.",
+        "Cari rencana cuti tanpa batas.",
+        "Alarm sif: membangunkanmu pada jam yang kamu atur sebelum setiap sif.",
+        "Laporan mingguan, bulanan & tahunan untuk melihat seberapa banyak kamu kerja dan istirahat.",
+        "Sinkronisasi iCloud. Kalau langganan berakhir, sinkronisasi yang sudah aktif tetap jalan.",
+        "Widget Plus."
+      ]
+    },
+    "billing": "Berlangganan bulanan atau tahunan, atau beli akses seumur hidup sekali bayar. Pelanggan tahunan baru dapat 7 hari gratis. Langganan diperpanjang otomatis dan bisa dibatalkan kapan saja.",
+    "privacy": {
+      "heading": "Datamu, kendalimu",
+      "items": [
+        "Secara default, data hanya tersimpan di perangkatmu. Jika sinkronisasi iCloud dinyalakan, catatan, gaji, dan pengaturan disimpan di basis data Apple pribadimu sendiri. Notifikasi hanya menampilkan waktu dan progres, bukan gaji; gambar dan tautan yang dibagikan juga hanya berisi jam sif. Tanpa daftar, tanpa iklan.",
+        "Lokasi tempat kerja tetap di iPhone-mu. Tidur dari Apple Kesehatan tidak pernah disimpan atau disinkronkan."
+      ]
+    },
+    "carryOver": "Shift, catatan, dan pengaturanmu ikut terbawa.",
+    "tabs": {
+      "now": "Sekarang",
+      "focus": "Fokus",
+      "days": "Hari",
+      "me": "Saya"
+    }
+  },
+  "vi": {
+    "storeLocale": "vi",
+    "name": "DoneAt - Đếm ngược tan ca",
+    "subtitle": "Xếp ca, lịch làm, tính lương",
+    "promo": "DoneAt 4.0: Mỗi ngày là một ô. Mấy giờ tan ca, nhìn là biết. Không mở ứng dụng, vẫn đếm ngược. Đến chỗ làm, giờ vào tự được ghi.",
+    "question": "Còn mấy tiếng nữa là tan ca? Ca hôm nay kiếm được bao nhiêu rồi? DoneAt trả lời đúng hai câu hỏi đó. Đặt giờ vào và giờ tan ca, đếm ngược sẽ tự trừ giờ nghỉ trưa để cho bạn biết thật sự còn phải làm bao lâu. Đếm ngược tan ca cơ bản luôn miễn phí.",
+    "heroTitle": "Mấy giờ tan ca, nhìn là biết.",
+    "heroSub": "Đếm ngược tới từng giây, tính luôn hôm nay kiếm được bao nhiêu.",
+    "surfacesTitle": "Không cầm máy, vẫn đếm ngược.",
+    "surfacesSub": "Tiện ích và Apple Watch cùng hiển thị.",
+    "surfacesSubIpad": "Tiện ích trên Màn hình chính và Màn hình khóa cùng hiển thị.",
+    "tagline": "Đầy ô, tan ca.",
+    "shots": {
+      "workplace": {
+        "title": "Đến chỗ làm, giờ vào tự được ghi.",
+        "sub": "Giờ về cũng được ghi, ở lại muộn là tính làm thêm."
+      },
+      "days-month": {
+        "title": "Mỗi ngày một ô, cuối tháng nhìn là thấy.",
+        "sub": "Giờ làm và giờ làm thêm, mỗi ngày một ô."
+      },
+      "schedule": {
+        "title": "Xoay ca, ca đêm, đều xếp được.",
+        "sub": "Chọn ca, rồi vuốt trên lịch."
+      },
+      "leave": {
+        "title": "Xin nghỉ ít ngày, được nghỉ dài hơn.",
+        "sub": "Tìm kỳ nghỉ dài nhất từ ngày lễ và lịch làm."
+      },
+      "focus": {
+        "title": "Giờ làm việc, chia thành từng khối tập trung.",
+        "sub": "Xếp việc và giờ nghỉ, không lấn giờ trưa, xong trước giờ tan ca."
+      },
+      "day": {
+        "title": "Cả ngày của bạn, bày ra trước mắt.",
+        "sub": "Giờ làm, làm thêm và thời gian riêng trên cùng một dòng thời gian."
+      }
+    },
+    "fill": {
+      "heading": "DoneAt 4.0: Mỗi ngày là một ô",
+      "body": "Thiết kế lại từ đầu. Bây giờ là ô của hôm nay: đầy dần khi bạn làm việc, dừng lại lúc nghỉ trưa, còn tăng ca thì tràn qua miệng ô. Bốn tab: Bây giờ, Tập trung, Ngày và Tôi."
+    },
+    "watch": {
+      "heading": "Xem trên cổ tay cũng được",
+      "body": "Ứng dụng Apple Watch miễn phí và được vẽ lại. Tan ca, đặt giờ tăng ca hay kết thúc nghỉ trưa sớm ngay trên cổ tay, và xem mực nước trong ngày trên mặt đồng hồ."
+    },
+    "work": {
+      "heading": "Bạn làm việc kiểu gì cũng được",
+      "items": [
+        "Giờ hành chính, tuần xen kẽ, ca xoay vòng, ca đêm kéo qua nửa đêm: đều xếp được hết.",
+        "Tự đặt giờ nghỉ trưa. Đến giờ nghỉ, đếm ngược sẽ tạm dừng và khoảng đó không tính vào giờ làm.",
+        "Đi sớm, về sớm, tăng ca hay muốn tính giờ cho ngày không có ca? Chỉ cần sửa riêng ngày đó, không phải động vào cả lịch.",
+        "Lịch tự do: ca không cố định cũng không sao, mỗi ngày làm ca gì bạn tự xếp. Có cọ vẽ hỗ trợ: chọn ca rồi chạm hoặc vuốt qua lịch tháng là xong. Một khoảng thời gian cố định mỗi năm có giờ làm khác? Ca có thể tự đổi giờ theo ngày.",
+        "Muốn xem lương thì bật \"Số tiền đã kiếm hôm nay\", kèm tổng kết tuần này và năm nay. Tiền tăng ca chỉ cần đặt một lần cho ngày làm việc, ngày nghỉ và ngày lễ. Không muốn xem thì cứ tắt.",
+        "Nhắc giờ vào ca, tan ca, nghỉ trưa và lúc nên đứng dậy vận động.",
+        "Lên kế hoạch nghỉ: ghi lại số ngày phép năm và nghỉ bù còn lại, DoneAt sẽ tìm các kế hoạch nghỉ khả thi theo ngày lễ và lịch ca, chốt xong thì thêm vào lịch chỉ với một chạm.",
+        "Có thể đọc giấc ngủ từ Apple Sức khỏe để cho bạn thấy mỗi đêm ngủ bao lâu trong Ngày và tính thời gian thức trong Đời."
+      ]
+    },
+    "glance": {
+      "heading": "Không cần mở ứng dụng",
+      "body": "Tiện ích trên Màn hình chính và Màn hình khóa, Hoạt động trực tiếp và Dynamic Island đều được vẽ lại. iPhone xoay ngang, iPad và iPhone Duo có bố cục riêng. Chia sẻ đếm ngược, tuần của bạn hoặc kế hoạch nghỉ phép. Hỗ trợ 19 ngôn ngữ, theo ngôn ngữ hệ thống."
+    },
+    "free": {
+      "heading": "Dùng miễn phí",
+      "body": "Đếm ngược tan ca, ứng dụng Apple Watch và ghi giờ bằng Phím tắt luôn miễn phí. Bản ghi 7 ngày gần nhất, xuất hoặc xóa dữ liệu, tổng giờ tăng ca và 3 lần tìm kế hoạch nghỉ phép cũng miễn phí."
+    },
+    "plus": {
+      "heading": "DoneAt Plus gồm:",
+      "items": [
+        "Tự động hóa nơi làm việc: lưu tối đa năm nơi; DoneAt ghi lại lúc bạn đến và rời đi để bạn xem lại hoặc tự áp dụng.",
+        "Bản ghi cũ hơn và chế độ Năm.",
+        "Chế độ xem Cuộc đời: thêm các cột mốc cuộc đời và mức lương của từng công việc, nhìn lại quá khứ và ước lượng cả đời mình kiếm được khoảng bao nhiêu trước thuế.",
+        "Sửa bất kỳ ngày nào đã qua trong Ngày.",
+        "Tập trung: xếp việc cần làm, khoảng tập trung và nghỉ ngơi. Bộ hẹn giờ không lấn vào giờ nghỉ trưa, cũng không kéo quá giờ tan ca.",
+        "Tìm kế hoạch nghỉ không giới hạn.",
+        "Báo thức theo ca: đánh thức bạn trước mỗi ca theo giờ bạn đặt.",
+        "Báo cáo tuần, tháng và năm để nhìn lại mình đã làm bao nhiêu, nghỉ bao nhiêu.",
+        "Đồng bộ iCloud. Khi thuê bao hết hạn, đồng bộ đã bật vẫn không bị ngắt.",
+        "Tiện ích Plus."
+      ]
+    },
+    "billing": "Có thể đăng ký theo tháng hoặc theo năm, hoặc mua Gói trọn đời một lần. Lần đầu đăng ký gói năm được dùng thử miễn phí 7 ngày. Gói thuê bao tự động gia hạn, hủy bất cứ lúc nào.",
+    "privacy": {
+      "heading": "Dữ liệu trong tay bạn",
+      "items": [
+        "Dữ liệu mặc định chỉ lưu trên thiết bị của bạn. Khi bật đồng bộ iCloud, bản ghi, mức lương và cài đặt sẽ được lưu vào cơ sở dữ liệu Apple riêng tư của chính bạn. Thông báo chỉ có thời gian và tiến độ, không hiện lương; hình ảnh và liên kết chia sẻ cũng chỉ có giờ làm của ca. Không cần đăng ký, không quảng cáo.",
+        "Vị trí nơi làm việc chỉ ở trên iPhone của bạn. Giấc ngủ từ Apple Sức khỏe không bao giờ được lưu hay đồng bộ."
+      ]
+    },
+    "carryOver": "Ca làm, bản ghi và cài đặt vẫn được giữ lại.",
+    "tabs": {
+      "now": "Bây giờ",
+      "focus": "Tập trung",
+      "days": "Ngày",
+      "me": "Tôi"
+    }
+  }
+}

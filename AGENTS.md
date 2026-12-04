@@ -1,6 +1,6 @@
 # 开发交接（给下一个 agent）
 
-`doneat.app` 官网已于 2026-08-30 上线，由本仓的 Vercel 项目提供。本文件是维护规则。产品边界、路由和发布要求继续有效；2026-10-01 用户明确要求的官网重设计已取代旧首页分栏／窄屏居中条款，当前布局规则如下，并与 [PLAN.md](PLAN.md) 同步。先读两份文件，再写代码。
+`doneat.app` 官网已于 2026-08-30 上线，由本仓的 Vercel 项目提供。本文件是维护规则。产品边界、路由和发布要求继续有效；2026-12-05 用户要求的 DoneAt 4.0 重设计（见文末「2026-12-05 4.0 官网」）取代此前的首页布局、色板与首屏实时卡片条款，并与 [PLAN.md](PLAN.md) 同步。先读两份文件，再写代码。
 
 ## 你在哪个仓
 
@@ -35,18 +35,14 @@ Astro 门厅、英中长文、下载页都已上线。接着改现有工程，�
 - 「在浏览器里试试」用次要描边，仍去 `https://off.rainif.com/{lang}`。下载页不要再放这两颗按钮。
 - 商店徽章顺序是 **App Store → Google Play → Microsoft Store**（2026-10-19 Android 上架后加入 Google Play；国内站不显示 Google Play）。顶栏「打开网页版」仍去网页计时。
 - 首页整页（`.shift-page`）不可选中文字；下载 / FAQ / 关于等长文页照常可选。
-- 新版首页窄屏按语言起始边对齐，RTL 跟随阅读方向；章节竖叠，真实手机放在第 01 章，首屏不放手机。桌面首屏左为双行标题、品牌句和两个入口，右为与产品网页版同款的实时卡片（`LiveShiftCard.astro`）；窄屏卡片在入口下方。首屏不再重复顶栏的品牌字标。可五连击的品牌 mark 在收尾章标题上方用内联 SVG；官方商店徽章在收尾章提供，不要求重复放首屏。首页顶栏用 `tone="dark"`，两种系统配色下都是深梅色实色栏。顶栏不要用 `backdrop-filter`：盖在钉住的滚动场景上时，Chromium 会在栏里画出神秘方框。
+- 首页结构见文末「2026-12-05 4.0 官网」。窄屏按语言起始边对齐，RTL 跟随阅读方向。可五连击的品牌 mark 在收尾章（米色圆角底）用内联 SVG；官方商店徽章在收尾章。顶栏跟随系统明暗，不要用 `backdrop-filter`（Chromium 会在栏里画出神秘方框）。
 - 窄屏页脚可以折成多行，导航、社交图标、署名都居中。桌面仍左导航，右侧是社交图标 + 署名。
 - 页脚是：怎么算的、隐私、联系我们；社交图标列（现为 X `@doneatapp`，渠道写在 `site.json` 的 `socials`，不要把空位画出来）；署名 `© fi_niaR Studio` 和 Powered by Astro。署名用工作室标志 `> fi_niaR Studio█`（Geist Mono Bold 子集 `public/fonts/fi_niaR-Mark.woff2`，光标闪烁，减少动态效果时不闪），链到 https://finiar.app 。GitHub **源码**在顶栏图标，不进页脚，也不进社交列。
 
 ## 实现经验（不要重踩）
 
 - 门厅 mark 用内联 SVG（`BrandMark.astro`），不要 `<img src="/brand/….svg">`。用 img 时浏览器会先栅格化，放大后边缘虚。几何仍以 `assets/brand/off-work-countdown-mark.svg` 为准，不要另造。
-- 收尾章 mark 居中放在标题上方，不加负边距，约 5.5–8.5rem（随视口高度收），用深色 `drop-shadow` 托起（不是暖光）；不要另造 mark。
-- 收尾章（mark 到「在浏览器里试试」）要在 16:10 笔记本一屏内看完：上下留白、mark 和标题字号都同时按 `svh` 限制，暖光圆心固定在章节底边上方，不按章节高度百分比定位。1280×720、1440×800、1440×900 实测不超过一屏。章节另设 `min-height`，与顶栏、页脚合起来正好一屏（首页脚本量出两者高度写进 `--finale-chrome`），内容垂直居中；英文标题只有一行时也不会在上方露出前一章。
-- 收尾章居中排版：标题末尾的全角句号、换行处的「时间，」逗号用 `.end-punct` 收掉半个字宽，否则肉眼看整行偏左；说明句按句子成块换行；说明与平台行用标题同色（米色）。收尾章商店徽章用 `StoreEntries tone="dark"`：两枚都用黑色版（含微软官方脚本 `theme="dark"`），不随系统明暗变成一黑一白。
 - 文案层级：短标题大字，长句用导读字号（约 1.15–1.45rem）。不要把整句说明放成巨型粗体。
-- 首屏按高度和宽度同时限字号：1280×720、1440×800 这类带浏览器工具栏的笔记本首屏里，主按钮和整张卡片都要完整可见。
 - 全站字体是产品 Web／Desktop 同款 Geist（`public/fonts/GeistVF.woff2`，OFL 许可在 `public/licenses/geist-ofl.txt`），中日韩、阿拉伯、印地等文字回落系统字体。Geist 缺越南语声调字形，`vi` 整页用系统字体。
 - 全站外层栅格只由 `src/styles/global.css` 的 `--site-width`／`--site-gutter` 及 `.page-frame, .shift-frame` 定义。导航、首页、下载页和页脚用相同外边缘；长文阅读宽度在栅格内部约束，不能再覆盖外层 frame。色板与动效曲线同样由此文件统一管理。
 - 暖光用径向渐变淡到透明。实心圆放大 + `drop-shadow` 叠在深色底上会切出一圈发闷的红褐边。
@@ -54,13 +50,7 @@ Astro 门厅、英中长文、下载页都已上线。接着改现有工程，�
 - SVG 内的可聚焦元素（如彩蛋命中圆）浏览器按 `:focus` 而非 `:focus-visible` 画默认焦点框，点一下就出现方框。要显式 `:focus { outline: none }`，只在 `:focus-visible` 画圆形焦点环。
 - 五连击只打缺口里的橙色圆点（可加大透明命中圆），圆环和指针不计数。第五次指针绕 `512,512` 转一圈回到五点，角度累加，不要从 360 弹回 0。时长约 0.8s，对照 iOS `CelebratingBrandMark`。不要为它拉 React。
 - 下载对照表是**手机 / iPad vs 电脑**，不是网页 vs 桌面。三种状态：`included` 实心橙点、`limited` 空心、`absent` 短横 + 「没有」/「No」。不要只靠把字调淡。iOS 独有行不要发明产品里没有的功能。各平台都一样的功能只在表格上方「每个客户端都有」一行列一次，表格只放有差别的行；格子写几个词，整句说明留给上方功能区。
-- 第 02 章使用真实产品原始截图的准确裁切和官方 Watch 框，来源、版本与裁切坐标记录在 `assets/product/sources.json`。宣传标题用页面原生排字，不把带标题的商店海报贴在首页；不生成或重绘产品 UI。
-- 首页动效对照 Apple 产品页：`src/lib/home-scenes.ts` 只给每个 `[data-scene]` 写 0–1 的滚动进度（首屏 `--x`，其余 `--p`），并给 `html` 加 `scenes-on`；画面全部由 `home-story.css` 用进度算。`exit` 首屏随滚动上移淡出；`sticky` 一段钉住（左侧宣言逐词点亮、右侧 iPhone 真实录屏升起归位，随后三条价值依次点亮；各部分进度区间写在 `data-words`／`data-steps` 上）；`pass` 两段随进入展开（小组件与手表分层入场、收尾日落光升起）。首屏加载时标题逐行从遮罩里升起、卡片带模糊浮入。
-- 随滚动进度改 transform／opacity 的元素，在 `html.scenes-on` 下都要 `will-change: transform, opacity`（集中写在 `home-story.css` 顶部）。不提层时 Chromium 每帧重新栅格化暖光、阴影和图片，Windows 和 4K 屏上明显卡（实测小组件段每帧栅格化从约 38ms 降到约 6ms）。动画元素和包着播放中视频的元素不要用 `filter: drop-shadow`：前者改成图片自身的 `box-shadow`，机框阴影用机身形状的 `::before` + `box-shadow`。
 - 大屏缩放：`global.css` 的 `html` 字号在 1920×1080 以上随视口宽高中较小的一边放大（最多 175%），整套 rem 栅格随之等比放大，4K 显示器看到的是 1080p 的构图而不是窄栏。≤1920×1080 时仍是浏览器默认字号。横屏（含 4:3）首屏正好填满顶栏以下一屏，不露下一章；竖屏窗口按 `75vw` 封顶，不拉成一长条。尺寸要用 rem（含 Microsoft 徽章），不要写死 px；`sizes` 里的 rem 不跟随根字号，大屏档用 vw。
-- 所有进度变量默认取完成态：没有脚本、减少动态效果时不钉住、不拉高章节，整页静态可读；切换系统偏好会即时撤销。只动 transform／opacity／color，滚动监听用 rAF 节流、只算视口附近的章节。窄于 880px 不钉住，宣言按自身经过视口中线逐词点亮。不要再做只有文字没有画面的整屏段落。
-- 钉住段内容高度必须小于视口：19 语 × 390×700／390×844／1024×768／1280×720／1440×800／1920×1080 要实测，改文案或字号后重跑。
-- 首页机位用 timer loop（`en`/`zh` × `white`/`black`）。下载页手机用 review clip（`en-review` / `zh-review`）。不要对调。首页不要换成商店合成图。第 01 章 iPhone 与 Android（`assets/device/android/`，Pixel 真机隔离 Debug 包录制）并列，访客自己的平台在前；Android 套 Google 官方 Pixel 10 Pro 设备图稿（`assets/device/frames/pixel-10-pro.png`，CC BY 2.5，署名在各语 About 开源一节，来源与哈希见 `assets/device/README.md`），不要重绘或改色。下载页 Android 轮播用 Play 商店图（`assets/showcase/android-sources.json`）。
 - 商店图上印的标题搜索引擎读不到。下载页用商店图时，每张都要配一段页面上可见的功能说明和具体的 `alt`，只写该版本真实存在的功能（对照产品仓 `app-store-connect/ios/<版本>.json` 与 `docs/reviews/`）。
 - 下载页 iPhone 功能区是一个图位轮播多张商店图，说明列在旁边、始终可见，不要摆成商店图墙。轮播用内联脚本，不拉框架；悬停、键盘焦点、不在视口时暂停，`prefers-reduced-motion: reduce` 时不自动切换；没有脚本时停在第一张。
 - 新真机录屏常是别的机型尺寸（如 1284×2778）。等比缩放到 2868 高再居中裁到 1320×2868，不要拉伸；去音轨、`+faststart`。命令见 `assets/device/README.md`。
@@ -80,7 +70,7 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 
 ### S1 首页与铬层
 
-当前首页为四段：梅色傍晚首屏排字与实时卡片 → 宣言与 iPhone 真实录屏、三条价值 → 小组件与 Apple Watch → 梅色日落收尾与官方商店下载。首屏主 h1 的两段语义各占一个完整物理行；19 语按实际内容宽度适配字号，不截断、不行数裁切、不横向滚动。手机不在首屏，窄屏按语言起始边排列。
+当前首页为 4.0 八段，见文末「2026-12-05 4.0 官网」。以下条款中与之冲突的（首屏实时卡片、第 01 章机位录屏、三条价值、梅色傍晚首屏）已被取代。
 
 - Mark 默认定住，用内联 SVG。只有缺口里的橙色圆点接收五连击；第五次指针转一圈回到五点（与 iOS `CelebratingBrandMark` 相同）。悬停出柔和暖光；触摸点按放大并出光。`prefers-reduced-motion: reduce` 只做透明度变化。不要为它拉 React。
 - 英文门厅：DoneAt + `Know when your time is yours` + Work Shift Countdown。
@@ -97,7 +87,7 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 - 19 语选择器：自绘零水合组件（`<details>` + 链接），不要原生 `<select>`。内容页同一套组件，选项是该页已经发布的语言。
 - 亮暗只跟 `prefers-color-scheme`，不做主题开关。
 - `ar` RTL 至少不撑破顶栏。
-- 视觉用 008 品牌色：橙 `#F45A1E`／亮橙 `#FF9A45`、米 `#FFF1D8`、梅 `#30202C`。浅色页面是暖纸色 `#FBF6EE`、浅米 `#F5EADB` 与奶白卡片；首页首屏与收尾是梅色傍晚渐变（`--evening`），不要用纯黑或 Apple 式中性灰（用户 2026-10-01 明确否决）。橙用于 mark、标题渐变、链接和日落光。宣言／iPhone 段与小组件段跟随系统明暗。布局颜色以 `src/styles/global.css` 为权威，`site.json.colors` 同步 theme-color；不要建立首页／下载页各一套色板。按钮全站为胶囊形。
+- 视觉用 4.0「水位」色（产品 `OWCPalette`）：米 `#FFF1D8` 是空、橙 `#F97316` 是装满、梅 `#2B1935` 是字与夜；深色页底 `#160D1C`、橙降一阶 `#EA6A12`、加班暮紫 `#6E4A86`。橙上的字永远是梅色。不要用纯黑或 Apple 式中性灰（用户 2026-10-01 明确否决）。布局颜色以 `src/styles/global.css` 的角色变量（`--paper`、`--ink`、`--fill`、`--overflow`…）为权威；不要建立首页／下载页各一套色板。按钮全站为胶囊形（高 52pt 对应 3.25rem）。
 
 ### S2 五页长文（与门厅相同的 19 语）
 
@@ -121,7 +111,7 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 ## 硬禁止
 
 - 不要改产品仓；不要动 bundle id、updater、exe 名、GitHub slug。
-- 不要做第二份可供使用的倒计时 / PWA / Service Worker / 可安装 manifest。首屏卡片是唯一例外，边界如下（2026-10-01 用户批准）：
+- 不要做第二份可供使用的倒计时 / PWA / Service Worker / 可安装 manifest。4.0 首页的水位只画固定的示例时刻（不读访客时钟、不接受输入）。以下首屏卡片条款已随 2026-12-05 改版下线，留作历史（若要恢复卡片，仍按这些边界）：
   - 只用固定的周一至周五 09:00–17:00 示例班次，按访客设备的本地时间实时走；卡片上写明「示例班次」，不接受时间输入，不读写 localStorage／cookie，不上报任何时间。
   - 外观、文案和状态对照产品网页版卡片：Geist、白卡／暗色卡、`{{hours}} 小时 {{minutes}} 分钟 {{seconds}} 秒`、百分比气泡进度条、只滚动变化数字的 160ms 过渡、产品同款 canvas-confetti 参数。前九条文案逐字取自产品 `public/locales/*/translation.json`（见 `src/lib/live-card.ts`），产品改了要同步。
   - 状态：上班前「距上班还有」；班内倒计时；17:00 后「下班时间到！」+ 距下次上班，并放一次礼花；周末「今天不上班」。首屏第二行标题随进度变亮，下班后第一行退后。
@@ -160,3 +150,13 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 - 国内站由 GitHub environment `china` 和 `.github/workflows/deploy-china.yml` 发布到专用服务器。当前仅 `codex/china-site` 分支自动发布，main/Vercel 海外生产不变。不要擅自把国内变量加入 Vercel 项目。
 - 接收器与 Nginx 规则、凭证配置和回滚步骤见 `docs/china-deployment.md`；服务器密码、SSH 私钥不能入仓。
 - 修改共享组件时同时验证默认海外与国内构建。国内检查：`SITE_REGION=cn npm run build`、`SITE_REGION=cn npm run seo:check`；海外使用原命令。
+
+## 2026-12-05 4.0 官网（用户批准：风格与 4.0 App 一致，可大改，先上线）
+
+- **开关只有一处**：`site.json` 的 `ios4Live`。`false` = 「4.0 即将到来」：首页与下载页标示即将到来，所有下载按钮仍指向现有商店页（同一个 App id，装的是现有 3.x，4.0 以更新送达）；下载页仍是 3.2 轮播与 review 录屏。`true` = 上架：徽章改为「DoneAt 4.0」，下载页 iPhone 轮播与机位换成 4.0 画面。页面上永远不写日期。逻辑在 `src/lib/v4.ts`。
+- **文案只取商店**：`src/lib/v4-copy.json` 由 `scripts/v4-copy.mjs` 从产品私有仓的 `app-store-connect/ios/4.0.json`（描述块）、`4.0/screenshot-copy.json` + `media-copy.json`（截图标题）和 `Localizable.xcstrings`（四个页签名）生成，19 语齐全；zh-HK 用 zh-Hant。不要手写功能描述；商店改了就重跑脚本。新增的铬层短句只有 `v4Soon`／`v4Live`／`v4SoonNote`（`locales/chrome.json`）。
+- **素材只用商店假数据截图**：`assets/v4/` 由 `scripts/v4-media.mjs` 从 4.0 商店截图原始拍摄（raw4）生成，19 语 iPhone／iPad／Watch／小组件。不要放任何真实薪资或真实纪录；Watch 截图角落时钟为暂定稿，重拍后重跑脚本。
+- **首页八段**：首屏（徽章 + 「一天，就是一格」+ 4.0 说明 + 两个入口；右侧一格装到 71% 的容器托着「现在」真机画面）→ 一天六种水位（固定示例时刻：空、上升、午休斜纹停住、71%、满格、加班从上方溢出）→ 四个页签（现在／专注／日子／我的）→ 不管你怎么上班（工作地点自动化、休假规划、一天时间线 + 商店条目）→ iPad／Apple Watch／小组件（深色段）→ 免费 vs Plus → 隐私承诺 → 整片橙色「满格，就下班」收尾与商店徽章。
+- **字体**：标题与数字用 Archivo 宽体特粗（`--font-display`，OFL，`public/fonts/archivo/`），对应 App 的 SF Pro Expanded Heavy；正文仍是 Geist；中日韩、阿拉伯、印地、泰文回落系统字体。
+- **动效**：水位加载时倒入、水面 4 秒一个起伏（`OWCWave`）、六格进入视口依次装满。`prefers-reduced-motion: reduce` 时全部静止，没有脚本时直接显示终态。
+

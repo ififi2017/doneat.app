@@ -6,6 +6,7 @@ import {
   downloadShowcaseCopy,
 } from "../lib/download-showcase";
 import { isChineseHall, showGooglePlay, type ContentLocale } from "../lib/config";
+import { ios4Live, v4Copy, v4Image } from "../lib/v4";
 import enCalendar from "../../assets/showcase/en/iphone-calendar.webp";
 import enCountdown from "../../assets/showcase/en/iphone-countdown.webp";
 import enWatch from "../../assets/showcase/en/iphone-watch.webp";
@@ -39,13 +40,27 @@ const iphoneShots = zh
 const androidShots = zh
   ? { calendar: zhAndroidCalendar, leave: zhAndroidLeave, records: zhAndroidRecords, breaks: zhAndroidBreaks }
   : { calendar: enAndroidCalendar, leave: enAndroidLeave, records: enAndroidRecords, breaks: enAndroidBreaks };
+const v4 = v4Copy(locale);
+const v4Slides = [
+  { shot: "now", title: v4.heroTitle, body: v4.heroSub },
+  { shot: "workplace-intro", title: v4.shots.workplace.title, body: v4.shots.workplace.sub },
+  { shot: "days-month", title: v4.shots["days-month"].title, body: v4.shots["days-month"].sub },
+  { shot: "schedule", title: v4.shots.schedule.title, body: v4.shots.schedule.sub },
+  { shot: "leave", title: v4.shots.leave.title, body: v4.shots.leave.sub },
+  { shot: "focus", title: v4.shots.focus.title, body: v4.shots.focus.sub },
+  { shot: "day", title: v4.shots.day.title, body: v4.shots.day.sub },
+].map((slide) => ({ ...slide, alt: `${slide.title} ${slide.body}`, src: v4Image("iphone", locale, slide.shot) }));
 const tours = [
   {
     id: "download-iphone",
     heading: copy.iphoneHeading,
-    lede: copy.iphoneLede,
+    lede: ios4Live ? v4.fill.body : copy.iphoneLede,
     aspect: "720 / 1565",
-    slides: copy.iphoneFeatures.map((feature) => ({ ...feature, src: iphoneShots[feature.shot] })),
+    // Once 4.0 is live (site.json ios4Live), the tour shows the 4.0 screens
+    // with their store captions; until then it stays on the 3.2 listing.
+    slides: ios4Live
+      ? v4Slides
+      : copy.iphoneFeatures.map((feature) => ({ ...feature, src: iphoneShots[feature.shot] })),
   },
   ...(showGooglePlay
     ? [{

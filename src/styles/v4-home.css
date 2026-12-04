@@ -1,0 +1,771 @@
+/* DoneAt 4.0 homepage. The app's Fill language on the web: cream is empty,
+   orange is filled, plum is ink and night; a day is a container that fills
+   from the bottom, holds under a hatched band at lunch and takes overtime
+   from the top. Colours come from global.css roles only. */
+
+.v4-page {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.v4-display {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 850;
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+:lang(zh) .v4-display,
+:lang(ja) .v4-display,
+:lang(ko) .v4-display {
+  letter-spacing: 0;
+  line-height: 1.18;
+  font-weight: 900;
+}
+:lang(hi-IN) .v4-display,
+:lang(mr-IN) .v4-display,
+:lang(th) .v4-display,
+:lang(ar) .v4-display {
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.v4-h2 {
+  font-size: clamp(2.1rem, 4.6vw, 4rem);
+}
+.v4-h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  font-stretch: 108%;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.v4-lede {
+  margin: 1.25rem 0 0;
+  max-width: 38em;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.25vw, 1.25rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.v4-small {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.v4-section-head {
+  max-width: 54rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+.v4-plus {
+  display: inline-flex;
+  align-items: center;
+  margin-inline-start: 0.5em;
+  padding: 0.18em 0.6em;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  font-stretch: 100%;
+  letter-spacing: 0.02em;
+  vertical-align: 0.25em;
+}
+.v4-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 2.75rem;
+  color: inherit;
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+}
+.v4-text-link:hover {
+  text-decoration-color: var(--fill);
+}
+
+/* ---------- Badge: 4.0 coming soon / new ---------- */
+.v4-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1.5rem;
+  padding: 0.45rem 0.95rem 0.45rem 0.75rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.v4-badge-dot {
+  position: relative;
+  width: 0.7rem;
+  height: 0.7rem;
+  flex: none;
+  border-radius: 999px;
+  background: var(--fill);
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+/* Coming soon: the dot is a container still filling. */
+[data-launch="soon"] .v4-badge-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+  clip-path: inset(0 0 55% 0);
+}
+.v4-badge-on-fill {
+  border-color: var(--color-plum);
+  color: var(--color-plum);
+}
+.v4-badge-on-fill .v4-badge-dot {
+  background: var(--color-plum);
+}
+[data-launch="soon"] .v4-badge-on-fill .v4-badge-dot::after {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--color-plum);
+}
+
+/* ---------- Water ---------- */
+.v4-cell {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 2.5px solid var(--ink);
+  background: var(--paper);
+}
+.v4-water {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: calc(var(--level, 0) * 100%);
+  background: var(--fill);
+}
+.v4-wave {
+  position: absolute;
+  bottom: calc(100% - 1px);
+  /* Physical left: the swell scrolls the same way in RTL. */
+  left: 0;
+  width: 200%;
+  height: 0.75rem;
+  fill: var(--fill);
+  animation: v4-swell 4s linear infinite;
+}
+.v4-level.is-empty .v4-wave,
+.v4-level.is-full .v4-wave,
+.v4-level.is-overflow .v4-wave {
+  display: none;
+}
+@keyframes v4-swell {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes v4-pour {
+  from {
+    height: 0;
+  }
+}
+
+/* ---------- 1 · Hero ---------- */
+.v4-hero {
+  position: relative;
+  padding-block: clamp(2rem, 6vh, 5rem) clamp(3rem, 8vh, 6rem);
+}
+.v4-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  min-height: min(calc(100svh - 9rem), 56rem);
+}
+.v4-hero-title {
+  font-size: clamp(2.9rem, min(7.2vw, 11.5vh), 7.25rem);
+}
+.v4-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+.v4-actions .btn-secondary span {
+  font-size: 1.1em;
+}
+.v4-note {
+  margin: 1.1rem 0 0;
+  max-width: 34em;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.v4-hero-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-height: 0;
+}
+.v4-cell-hero {
+  position: absolute;
+  inset: 6% 4%;
+  border-radius: 2.75rem;
+}
+.v4-cell-hero .v4-water {
+  animation: v4-pour 1.6s var(--ease-out) 0.15s both;
+}
+.v4-hero-phone {
+  position: relative;
+  width: min(68%, 21rem, 34vh);
+  margin-block: 2rem;
+  animation: v4-rise 1.1s var(--ease-out) 0.25s both;
+}
+@keyframes v4-rise {
+  from {
+    opacity: 0;
+    transform: translateY(2.5rem);
+  }
+}
+
+/* ---------- 2 · Six levels ---------- */
+.v4-levels {
+  padding-block: clamp(4rem, 10vw, 8rem);
+}
+.v4-level-row {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v4-level {
+  display: grid;
+  gap: 0.85rem;
+  justify-items: center;
+}
+.v4-cell-small {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 1.4rem;
+}
+.v4-level .v4-water {
+  transition: height 1.1s var(--ease-out) calc(var(--i) * 140ms);
+}
+.v4-level-row.is-waiting .v4-water {
+  height: 0;
+}
+.v4-pause {
+  position: absolute;
+  inset-inline: 0;
+  bottom: calc(var(--level) * 100% - 0.2rem);
+  height: 1.5rem;
+  background: repeating-linear-gradient(
+    -45deg,
+    color-mix(in srgb, var(--ink) 45%, transparent) 0 2px,
+    transparent 2px 7px
+  );
+  transition: opacity 0.4s ease calc(var(--i) * 140ms + 0.9s);
+}
+.v4-over {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: calc(var(--over) * 100%);
+  background: var(--overflow);
+  transition: height 1s var(--ease-out) calc(var(--i) * 140ms + 1s);
+}
+.v4-level-row.is-waiting :is(.v4-pause) {
+  opacity: 0;
+}
+.v4-level-row.is-waiting .v4-over {
+  height: 0;
+}
+.v4-level-figure {
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  translate: 0 -50%;
+  z-index: 1;
+  color: var(--on-fill);
+  font-family: var(--font-display);
+  font-size: clamp(0.72rem, 1.45vw, 1.35rem);
+  font-weight: 900;
+  font-stretch: 125%;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+.v4-level.is-empty .v4-level-figure {
+  color: var(--ink);
+}
+.v4-level.is-overflow .v4-level-figure {
+  top: calc(var(--over) * 50%);
+  color: var(--on-overflow);
+}
+.v4-level-time {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 3 · Four tabs ---------- */
+.v4-tabs {
+  padding-block: clamp(3rem, 7vw, 6rem);
+  background: var(--surface);
+}
+.v4-tabbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.25rem;
+  width: min(100%, 34rem);
+  margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+  padding: 0.4rem;
+  border: 1.5px solid color-mix(in srgb, var(--ink) 18%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--fill) 55%, var(--paper));
+}
+.v4-tabbar-item {
+  display: grid;
+  flex: 1;
+  justify-items: center;
+  gap: 0.2rem;
+  padding: 0.55rem 0.25rem 0.5rem;
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+.v4-tabbar-item svg {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+.v4-tabbar-item:first-child,
+.v4-tabbar-item:hover {
+  background: color-mix(in srgb, var(--fill) 80%, var(--ink) 6%);
+}
+.v4-tab-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v4-tab-card .v4-phone {
+  width: min(100%, 16rem);
+  margin-inline: auto;
+}
+.v4-tab-label {
+  margin: 1.75rem 0 0.6rem;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- 4 · However you work ---------- */
+.v4-work {
+  padding-block: clamp(4rem, 9vw, 8rem);
+}
+.v4-more-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v4-more-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  overflow: hidden;
+  padding: clamp(1.5rem, 2.5vw, 2.25rem) clamp(1.5rem, 2.5vw, 2.25rem) 0;
+  border-radius: var(--radius-card);
+  background: var(--tile);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 10%, transparent);
+}
+.v4-more-card .v4-phone {
+  width: min(78%, 15rem);
+  margin: auto auto -28%;
+}
+.v4-more-card:nth-child(2) {
+  background: var(--fill);
+  color: var(--on-fill);
+}
+.v4-more-card:nth-child(2) .v4-small {
+  color: color-mix(in srgb, var(--on-fill) 82%, transparent);
+}
+.v4-work-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(2rem, 5vw, 4rem);
+  margin: clamp(3rem, 6vw, 4.5rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.v4-work-list li {
+  padding-block: 1.1rem;
+  border-top: 1.5px solid var(--rule);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* ---------- 5 · Devices ---------- */
+.v4-devices {
+  padding-block: clamp(4rem, 9vw, 8rem);
+  background: var(--evening);
+  color: var(--color-cream);
+}
+.v4-devices .v4-lede,
+.v4-devices .v4-small {
+  color: var(--night-muted);
+}
+.v4-bento {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+.v4-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 0;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: calc(var(--radius-card) * 1.25);
+  background: color-mix(in srgb, var(--color-cream) 7%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-cream) 12%, transparent);
+}
+.v4-tile-ipad {
+  grid-row: span 2;
+}
+.v4-ipad {
+  width: min(100%, 30rem);
+  margin: auto;
+  padding: 3.2%;
+  border-radius: 2rem;
+  background: #0d0a0f;
+  box-shadow:
+    inset 0 0 0 2px #3c3440,
+    0 2rem 4rem rgb(0 0 0 / 0.45);
+}
+.v4-ipad img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.05rem;
+}
+.v4-watch-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+.v4-watch {
+  position: relative;
+  width: min(48%, 13rem);
+  aspect-ratio: 560 / 880;
+  flex: none;
+}
+.v4-watch-screen {
+  position: absolute;
+  left: 12.857143%;
+  top: 21.818182%;
+  width: 74.285714%;
+  height: 56.363636%;
+  border-radius: 20%;
+  overflow: hidden;
+  background: #000;
+}
+.v4-watch-frame {
+  position: absolute;
+  inset: 0;
+}
+.v4-watch img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.v4-watch-states {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v4-watch-states img {
+  display: block;
+  width: clamp(4rem, 7vw, 5.5rem);
+  height: auto;
+  border-radius: 22%;
+}
+.v4-widgets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  width: min(100%, 26rem);
+  margin: auto;
+}
+.v4-widget-medium {
+  grid-column: span 2;
+}
+.v4-widgets img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- 6 · Free and Plus ---------- */
+.v4-plans {
+  padding-block: clamp(4rem, 9vw, 8rem);
+}
+.v4-plan-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-items: stretch;
+}
+.v4-plan {
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  border-radius: calc(var(--radius-card) * 1.25);
+}
+.v4-plan-free {
+  border: 2.5px solid var(--ink);
+}
+.v4-plan-plus {
+  background: var(--fill);
+  color: var(--on-fill);
+}
+.v4-plan-tag {
+  display: inline-block;
+  margin: 0 0 1.25rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+.v4-plan-plus .v4-plan-tag {
+  background: var(--color-plum);
+  color: var(--color-cream);
+}
+.v4-plan-title {
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+}
+.v4-plan-body {
+  margin: 1.25rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+.v4-plan-intro {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.v4-plan-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.v4-plan-list li {
+  position: relative;
+  padding-inline-start: 1.6rem;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+.v4-plan-list li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.32em;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 0.25rem;
+  border: 2px solid var(--color-plum);
+  background: linear-gradient(to top, var(--color-plum) 60%, transparent 60%);
+}
+.v4-plan-billing {
+  margin: 1.75rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1.5px solid color-mix(in srgb, var(--color-plum) 30%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ---------- 7 · Privacy ---------- */
+.v4-privacy {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+  border-top: 2.5px solid var(--ink);
+}
+.v4-privacy-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: start;
+}
+.v4-privacy-line {
+  margin: 0 0 1rem;
+  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
+  line-height: 1.6;
+}
+
+/* ---------- 8 · Finale: the day is full ---------- */
+.v4-finale {
+  position: relative;
+  margin-top: 1rem;
+  padding-block: clamp(4rem, 9vw, 7rem);
+  background: var(--fill);
+  color: var(--color-plum);
+  text-align: center;
+}
+.v4-finale-wave {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  overflow: hidden;
+  height: 0.75rem;
+  translate: 0 -100%;
+}
+.v4-finale-wave .v4-wave {
+  bottom: 0;
+}
+.v4-finale-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.v4-finale-mark {
+  display: grid;
+  place-items: center;
+  width: clamp(5rem, 11vh, 7rem);
+  aspect-ratio: 1;
+  margin-bottom: 2rem;
+  border-radius: 23%;
+  background: var(--color-cream);
+  box-shadow: 0 1.25rem 2.5rem color-mix(in srgb, var(--color-plum) 30%, transparent);
+}
+.v4-finale-mark svg {
+  width: 74%;
+  height: auto;
+}
+.v4-finale-title {
+  max-width: 14em;
+  margin-bottom: 2.25rem;
+  font-size: clamp(2.6rem, 7vw, 6.5rem);
+}
+.v4-finale-note {
+  max-width: 34em;
+  margin: 1.5rem 0 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.v4-finale .v4-text-link {
+  color: var(--color-plum);
+}
+.v4-finale .v4-text-link:hover {
+  text-decoration-color: var(--color-cream);
+}
+
+/* ---------- Narrow screens ---------- */
+@media (max-width: 1100px) {
+  .v4-tab-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 3.5rem;
+  }
+  .v4-more-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 34rem;
+  }
+  .v4-more-card .v4-phone {
+    width: min(62%, 15rem);
+    margin-bottom: -40%;
+  }
+  .v4-bento {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .v4-tile-ipad {
+    grid-row: auto;
+  }
+}
+@media (max-width: 880px) {
+  .v4-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    gap: 2.5rem;
+  }
+  .v4-hero-title {
+    font-size: clamp(2.6rem, 11.5vw, 4.5rem);
+  }
+  .v4-hero-phone {
+    width: min(60vw, 16rem);
+    margin-block: 2.5rem;
+  }
+  .v4-level-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 1.75rem;
+  }
+  .v4-level-figure {
+    font-size: clamp(0.85rem, 3.6vw, 1.35rem);
+  }
+  .v4-work-list,
+  .v4-plan-grid,
+  .v4-privacy-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  /* The four tabs swipe sideways on a phone, like the app's own pages. */
+  .v4-tab-grid {
+    display: flex;
+    gap: 1.25rem;
+    margin-inline: calc(var(--site-gutter) * -1);
+    padding-inline: var(--site-gutter);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--site-gutter);
+    scrollbar-width: none;
+  }
+  .v4-tab-card {
+    flex: 0 0 78%;
+    scroll-snap-align: start;
+  }
+  .v4-tab-card .v4-phone {
+    width: min(78%, 15rem);
+  }
+  .v4-tabbar-item {
+    font-size: 0.74rem;
+  }
+  .v4-watch-row {
+    gap: 0.75rem;
+  }
+}
+
+/* ---------- Reduced motion: every level at rest ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .v4-page *,
+  .v4-page *::before,
+  .v4-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

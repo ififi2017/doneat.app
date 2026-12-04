@@ -1,108 +1,242 @@
 ---
 import { Picture } from "astro:assets";
 import BrandMark from "../../components/BrandMark.astro";
-import AndroidHero from "../../components/AndroidHero.astro";
-import DeviceHero from "../../components/DeviceHero.astro";
-import LiveShiftCard from "../../components/LiveShiftCard.astro";
-import MediaControls from "../../components/MediaControls.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import StoreEntries from "../../components/StoreEntries.astro";
+import V4Phone from "../../components/V4Phone.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { brandSentence, contentLocaleFor, functionalSubtitle, HALL_LOCALES, homeTitle, isChineseHall, isHallLocale, t, webAppUrl } from "../../lib/config";
+import { contentLocaleFor, HALL_LOCALES, homeTitle, isHallLocale, t, webAppUrl } from "../../lib/config";
 import { homeJsonLd } from "../../lib/jsonld";
-import { homeStory } from "../../lib/home-story";
-import { heroLineWidth } from "../../lib/hero-title";
-import { homeDemo } from "../../lib/home-demo";
-import "../../styles/home-story.css";
-import enIsland from "../../../assets/product/en/island.webp";
-import enLive from "../../../assets/product/en/live.webp";
-import enWidget from "../../../assets/product/en/widget.webp";
-import enWatch from "../../../assets/product/en/watch.png";
-import zhIsland from "../../../assets/product/zh-CN/island.webp";
-import zhLive from "../../../assets/product/zh-CN/live.webp";
-import zhWidget from "../../../assets/product/zh-CN/widget.webp";
-import zhWatch from "../../../assets/product/zh-CN/watch.png";
+import { ios4Live, launchCopy, stripColon, stripVersion, v4Copy, v4Image } from "../../lib/v4";
 import watchFrame from "../../../assets/product/watch-frame.png";
+import "../../styles/v4-home.css";
 
 export function getStaticPaths() { return HALL_LOCALES.map((lang) => ({ params: { lang } })); }
 const locale = Astro.params.lang;
 if (!isHallLocale(locale)) throw new Error(`Unknown hall locale: ${locale}`);
-const copy = homeStory(locale);
-const demo = homeDemo(locale);
-// The finale title is centred: hang a closing full-width stop so its blank
-// half doesn't shift the line, and keep the comma with the Chinese noun.
-const getTitleEnd = /[。！？]$/u.test(copy.getTitle) ? copy.getTitle.slice(-1) : "";
-const getTitleBody = getTitleEnd ? copy.getTitle.slice(0, -1) : copy.getTitle;
-// Sentences wrap as units, so a short connective never dangles at a line end.
-const getBodySentences = copy.getBody.split(/(?<=[.!?])\s+/u);
-const getTitleParts = isChineseHall(locale) ? getTitleBody.split(/(时间，|時間，)/u) : [getTitleBody];
+
+const c = v4Copy(locale);
+const launch = launchCopy(locale);
 const description = t(locale, "homeDescription");
 const download = `/${contentLocaleFor(locale, "download")}/download`;
-const island = isChineseHall(locale) ? zhIsland : enIsland;
-const live = isChineseHall(locale) ? zhLive : enLive;
-const widget = isChineseHall(locale) ? zhWidget : enWidget;
-const watch = isChineseHall(locale) ? zhWatch : enWatch;
-const values = [t(locale, "valueLocal"), t(locale, "valueNoAccount"), t(locale, "valueSeeDone")];
+const privacy = `/${contentLocaleFor(locale, "privacy")}/privacy`;
+const web = webAppUrl(locale, "hall");
+
+// A sample day, 09:00–18:00 with lunch 12:00–13:00: the six levels of the
+// app's Fill container, at fixed clock times (no live clock, no input).
+const clock = new Intl.DateTimeFormat(locale, { hour: "numeric", minute: "2-digit", timeZone: "UTC" });
+const at = (h: number, m: number) => clock.format(Date.UTC(2026, 11, 4, h, m));
+const levels = [
+  { state: "empty", time: at(8, 50), fill: 0, over: 0, figure: "8:00:00" },
+  { state: "rising", time: at(11, 0), fill: 0.25, over: 0, figure: "6:00:00" },
+  { state: "paused", time: at(12, 30), fill: 0.375, over: 0, figure: "5:00:00" },
+  { state: "rising", time: at(15, 42), fill: 0.7125, over: 0, figure: "2:18:00" },
+  { state: "full", time: at(18, 0), fill: 1, over: 0, figure: "0:00:00" },
+  { state: "overflow", time: at(18, 49), fill: 1, over: 0.32, figure: "+0:49:00" },
+];
+
+const tabs = [
+  { id: "now", label: c.tabs.now, shot: "now", title: c.heroTitle, sub: c.heroSub, plus: false },
+  { id: "focus", label: c.tabs.focus, shot: "focus", title: c.shots.focus.title, sub: c.shots.focus.sub, plus: true },
+  { id: "days", label: c.tabs.days, shot: "days-month", title: c.shots["days-month"].title, sub: c.shots["days-month"].sub, plus: false },
+  { id: "me", label: c.tabs.me, shot: "schedule", title: c.shots.schedule.title, sub: c.shots.schedule.sub, plus: false },
+];
+const more = [
+  { shot: "workplace-intro", ...c.shots.workplace, plus: true },
+  { shot: "leave", ...c.shots.leave, plus: true },
+  { shot: "day", ...c.shots.day, plus: false },
+];
+const widgetAlt = `${c.glance.heading}. ${c.surfacesSub}`;
+const watchShots = ["lunch", "overtime", "finished"] as const;
 ---
 
-<BaseLayout locale={locale} title={homeTitle(locale)} description={description} path={`/${locale}`} hreflangKind="hall" jsonLd={homeJsonLd({locale,description})} trackPage="hall_view">
-  <div class="shift-page">
-    <SiteHeader locale={locale} currentPage="home" tone="dark" />
+<BaseLayout locale={locale} title={homeTitle(locale)} description={description} path={`/${locale}`} hreflangKind="hall" jsonLd={homeJsonLd({ locale, description })} trackPage="hall_view">
+  <div class="v4-page" data-launch={ios4Live ? "live" : "soon"}>
+    <SiteHeader locale={locale} currentPage="home" />
     <main id="content">
-      <section class="scene-hero" aria-labelledby="shift-title" data-scene="exit">
-        <div class="shift-frame hero-grid">
-          <div class="hero-copy">
-            <h1 class="shift-title" id="shift-title" style={`--hero-line-width:${heroLineWidth(locale)}`}><span><span>{copy.headlineWork}</span></span><span><span>{copy.headlineLife}</span></span></h1>
-            <p class="hero-sentence">{brandSentence(locale)}</p>
-            <div class="shift-actions"><a class="btn btn-primary" href={download} data-track="download_page_open">{t(locale,"downloadCta")}</a><a class="shift-web-link" href={webAppUrl(locale,"hall")} target="_blank" rel="noopener noreferrer" data-track="web_timer_open">{t(locale,"webCta")}<span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="hero-stage"><LiveShiftCard locale={locale} /></div>
-        </div>
-      </section>
-      <section class="scene-proof" id="see-it" aria-labelledby="proof-title" data-scene="sticky">
-        <div class="scene-pin">
-          <div class="shift-frame proof-layout">
-            <div class="proof-copy">
-              <h2 class="proof-title" id="proof-title">{copy.proofTitle}</h2>
-              <p class="proof-statement" data-words="0.04 0.42">{copy.proofBody}</p>
-              <ol class="phone-steps" data-steps="0.5 0.46">{values.map((v,i)=><li data-step={i}><span aria-hidden="true">0{i+1}</span>{v}</li>)}</ol>
-              <a class="story-link" href={download} data-track="download_page_open">{t(locale,"downloadCta")}<span aria-hidden="true">↗</span></a>
+      {/* 1 · One day, filled */}
+      <section class="v4-hero" aria-labelledby="v4-title">
+        <div class="shift-frame v4-hero-grid">
+          <div class="v4-hero-copy">
+            <p class="v4-badge"><span class="v4-badge-dot" aria-hidden="true"></span>{launch.badge}</p>
+            <h1 class="v4-display v4-hero-title" id="v4-title">{stripVersion(c.fill.heading)}</h1>
+            <p class="v4-lede">{c.fill.body}</p>
+            <div class="v4-actions">
+              <a class="btn btn-primary" href={download} data-track="download_page_open">{t(locale, "downloadCta")}</a>
+              <a class="btn btn-secondary" href={web} target="_blank" rel="noopener noreferrer" data-track="web_timer_open">{t(locale, "webCta")}<span aria-hidden="true">↗</span></a>
             </div>
-            <figure class="phone-device"><div class="phone-pair"><DeviceHero locale={locale} /><AndroidHero locale={locale} /></div><figcaption><span id="phone-title">{functionalSubtitle(locale)} · iPhone · Android</span><MediaControls locale={locale} /></figcaption></figure>
+            <p class="v4-note">{launch.note}</p>
+          </div>
+          <div class="v4-hero-stage">
+            <div class="v4-cell v4-cell-hero" aria-hidden="true">
+              <div class="v4-water" style="--level: 0.71">
+                <svg class="v4-wave" viewBox="0 0 2400 24" preserveAspectRatio="none"><path d="M0 12 Q 75 0 150 12 T 300 12 T 450 12 T 600 12 T 750 12 T 900 12 T 1050 12 T 1200 12 T 1350 12 T 1500 12 T 1650 12 T 1800 12 T 1950 12 T 2100 12 T 2250 12 T 2400 12 V 24 H 0 Z" /></svg>
+              </div>
+            </div>
+            <V4Phone locale={locale} shot="now" priority alt={`${c.heroTitle} ${c.heroSub}`} class="v4-hero-phone" />
           </div>
         </div>
       </section>
-      <section class="scene-carry" aria-labelledby="carry-title" data-scene="pass">
+
+      {/* 2 · A day in six levels */}
+      <section class="v4-levels" id="levels" aria-labelledby="levels-title">
         <div class="shift-frame">
-          <div class="carry-heading"><h2 id="carry-title">{copy.carryTitle}</h2><p>{copy.carryBody}</p></div>
-          <div class="carry-gallery">
-            <figure>
-              <div class="carry-widgets" role="img" aria-label={copy.widgetsAlt}>
-                <Picture pictureAttributes={{class: "carry-island"}} src={island} formats={["webp"]} fallbackFormat="webp" widths={[255,510]} alt="" aria-hidden="true" loading="lazy" />
-                <Picture pictureAttributes={{class: "carry-live"}} src={live} formats={["webp"]} fallbackFormat="webp" widths={[366,732]} alt="" aria-hidden="true" loading="lazy" />
-                <Picture pictureAttributes={{class: "carry-widget"}} src={widget} formats={["webp"]} fallbackFormat="webp" widths={[489,978]} alt="" aria-hidden="true" loading="lazy" />
+          <div class="v4-section-head">
+            <h2 class="v4-display v4-h2" id="levels-title">{c.heroTitle}</h2>
+            <p class="v4-lede">{c.heroSub} {c.work.items[1]}</p>
+          </div>
+          <ol class="v4-level-row" data-reveal>
+            {levels.map((level, index) => (
+              <li class:list={["v4-level", `is-${level.state}`]} style={`--level:${level.fill};--over:${level.over};--i:${index}`}>
+                <div class="v4-cell v4-cell-small">
+                  <div class="v4-water"><svg class="v4-wave" viewBox="0 0 2400 24" preserveAspectRatio="none"><path d="M0 12 Q 75 0 150 12 T 300 12 T 450 12 T 600 12 T 750 12 T 900 12 T 1050 12 T 1200 12 T 1350 12 T 1500 12 T 1650 12 T 1800 12 T 1950 12 T 2100 12 T 2250 12 T 2400 12 V 24 H 0 Z" /></svg></div>
+                  {level.state === "paused" && <div class="v4-pause" aria-hidden="true"></div>}
+                  {level.state === "overflow" && <div class="v4-over" aria-hidden="true"></div>}
+                  <span class="v4-level-figure" dir="ltr">{level.figure}</span>
+                </div>
+                <span class="v4-level-time">{level.time}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 3 · Four tabs */}
+      <section class="v4-tabs" id="tabs" aria-labelledby="tabs-title">
+        <div class="shift-frame">
+          <h2 class="sr-only" id="tabs-title">{tabs.map((tab) => tab.label).join(" · ")}</h2>
+          <nav class="v4-tabbar" aria-labelledby="tabs-title">
+            {tabs.map((tab) => (
+              <a href={`#tab-${tab.id}`} class="v4-tabbar-item">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  {tab.id === "now" && <><circle cx="12" cy="12" r="9.5" fill="currentColor" /><path d="M12 6.5V12h-4.5" fill="none" stroke="var(--paper)" stroke-width="2.2" stroke-linecap="round" /></>}
+                  {tab.id === "focus" && <><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 2v5M12 17v5M2 12h5M17 12h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></>}
+                  {tab.id === "days" && <><rect x="3" y="3" width="8" height="8" rx="2" fill="currentColor" /><rect x="13" y="3" width="8" height="8" rx="2" fill="currentColor" /><rect x="3" y="13" width="8" height="8" rx="2" fill="currentColor" /><rect x="13" y="13" width="8" height="8" rx="2" fill="currentColor" /></>}
+                  {tab.id === "me" && <><circle cx="12" cy="12" r="9.5" fill="currentColor" /><circle cx="12" cy="9.5" r="3.2" fill="var(--paper)" /><path d="M6.2 18.2c1.3-2.2 3.4-3.3 5.8-3.3s4.5 1.1 5.8 3.3" fill="var(--paper)" /></>}
+                </svg>
+                <span>{tab.label}</span>
+              </a>
+            ))}
+          </nav>
+          <ul class="v4-tab-grid">
+            {tabs.map((tab) => (
+              <li class="v4-tab-card" id={`tab-${tab.id}`}>
+                <V4Phone locale={locale} shot={tab.shot} alt={`${tab.label}: ${tab.title} ${tab.sub}`} sizes="(min-width: 1921px) 14vw, (min-width: 1100px) 16rem, (min-width: 640px) 40vw, 72vw" />
+                <p class="v4-tab-label">{tab.label}{tab.plus && <span class="v4-plus">Plus</span>}</p>
+                <h3 class="v4-h3">{tab.title}</h3>
+                <p class="v4-small">{tab.sub}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 4 · However you work */}
+      <section class="v4-work" id="work" aria-labelledby="work-title">
+        <div class="shift-frame">
+          <div class="v4-section-head">
+            <h2 class="v4-display v4-h2" id="work-title">{c.work.heading}</h2>
+          </div>
+          <ul class="v4-more-grid">
+            {more.map((item) => (
+              <li class="v4-more-card">
+                <div class="v4-more-copy">
+                  <h3 class="v4-h3">{item.title}{item.plus && <span class="v4-plus">Plus</span>}</h3>
+                  <p class="v4-small">{item.sub}</p>
+                </div>
+                <V4Phone locale={locale} shot={item.shot} alt={`${item.title} ${item.sub}`} sizes="(min-width: 1921px) 14vw, (min-width: 1100px) 15rem, 60vw" />
+              </li>
+            ))}
+          </ul>
+          <ul class="v4-work-list">
+            {c.work.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      </section>
+
+      {/* 5 · iPad, Apple Watch, widgets */}
+      <section class="v4-devices" id="devices" aria-labelledby="devices-title">
+        <div class="shift-frame">
+          <div class="v4-section-head">
+            <h2 class="v4-display v4-h2" id="devices-title">{c.surfacesTitle}</h2>
+            <p class="v4-lede">{c.glance.body}</p>
+          </div>
+          <div class="v4-bento">
+            <figure class="v4-tile v4-tile-ipad">
+              <div class="v4-ipad">
+                <Picture src={v4Image("ipad", locale, "now")} alt={`iPad: ${c.heroTitle}`} formats={["webp"]} fallbackFormat="webp" widths={[560, 1100]} sizes="(min-width: 1100px) 34rem, 86vw" loading="lazy" decoding="async" />
               </div>
-              <figcaption><h3>iPhone · iPad</h3><p>{demo.widgets}</p></figcaption>
+              <figcaption><h3 class="v4-h3">iPad</h3><p class="v4-small">{c.surfacesSubIpad}</p></figcaption>
             </figure>
-            <figure>
-              <div class="carry-watch">
-                <Picture pictureAttributes={{class: "watch-screen"}} src={watch} formats={["webp"]} fallbackFormat="webp" widths={[208,416]} alt={copy.watchAlt} loading="lazy" />
-                <Picture pictureAttributes={{class: "watch-frame"}} src={watchFrame} formats={["webp"]} fallbackFormat="webp" widths={[280,560]} alt="" aria-hidden="true" loading="lazy" />
+            <figure class="v4-tile v4-tile-watch">
+              <div class="v4-watch-row">
+                <div class="v4-watch">
+                  <Picture pictureAttributes={{ class: "v4-watch-screen" }} src={v4Image("watch", locale, "working")} alt={`Apple Watch: ${c.watch.body}`} formats={["webp"]} fallbackFormat="webp" widths={[208, 416]} sizes="12rem" loading="lazy" />
+                  <Picture pictureAttributes={{ class: "v4-watch-frame" }} src={watchFrame} alt="" aria-hidden="true" formats={["webp"]} fallbackFormat="webp" widths={[280, 560]} sizes="15rem" loading="lazy" />
+                </div>
+                <ul class="v4-watch-states" aria-hidden="true">
+                  {watchShots.map((shot) => (
+                    <li><Picture src={v4Image("watch", locale, shot)} alt="" formats={["webp"]} fallbackFormat="webp" widths={[208]} sizes="6rem" loading="lazy" /></li>
+                  ))}
+                </ul>
               </div>
-              <figcaption><h3>Apple Watch</h3><p>{t(locale,"valueSeeDone")}</p></figcaption>
+              <figcaption><h3 class="v4-h3">{c.watch.heading}</h3><p class="v4-small">{c.watch.body}</p></figcaption>
+            </figure>
+            <figure class="v4-tile v4-tile-widgets">
+              <div class="v4-widgets" role="img" aria-label={widgetAlt}>
+                <Picture pictureAttributes={{ class: "v4-widget-medium" }} src={v4Image("widgets", locale, "medium")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[655]} sizes="30rem" loading="lazy" />
+                <Picture pictureAttributes={{ class: "v4-widget-small" }} src={v4Image("widgets", locale, "small")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[306]} sizes="14rem" loading="lazy" />
+                <Picture pictureAttributes={{ class: "v4-widget-small" }} src={v4Image("widgets", locale, "week")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[306]} sizes="14rem" loading="lazy" />
+              </div>
+              <figcaption><h3 class="v4-h3">{c.glance.heading}</h3><p class="v4-small">{c.surfacesSub}</p></figcaption>
             </figure>
           </div>
         </div>
       </section>
-      <section class="scene-finale" id="get-doneat" aria-labelledby="get-title" data-scene="pass">
-        <div class="finale-glow" aria-hidden="true"></div>
-        <div class="shift-frame get-layout">
-          <BrandMark locale={locale} />
-          <h2 id="get-title">{getTitleParts.map(part => part === "时间，" || part === "時間，" ? <span class="get-title-word">{part.slice(0, -1)}<span class="end-punct">{part.slice(-1)}</span></span> : part)}{getTitleEnd && <span class="end-punct">{getTitleEnd}</span>}</h2>
-          <p>{getBodySentences.map((sentence, index) => <>{index > 0 && " "}<span class="sentence">{sentence}</span></>)}</p>
+
+      {/* 6 · Free and Plus */}
+      <section class="v4-plans" id="plans" aria-labelledby="plans-title">
+        <div class="shift-frame">
+          <h2 class="sr-only" id="plans-title">{c.free.heading} · DoneAt Plus</h2>
+          <div class="v4-plan-grid">
+            <article class="v4-plan v4-plan-free">
+              <p class="v4-plan-tag">DoneAt</p>
+              <h3 class="v4-display v4-plan-title">{c.free.heading}</h3>
+              <p class="v4-plan-body">{c.free.body}</p>
+              <p class="v4-plan-body v4-plan-intro">{c.question}</p>
+            </article>
+            <article class="v4-plan v4-plan-plus">
+              <p class="v4-plan-tag">Plus</p>
+              <h3 class="v4-display v4-plan-title">{stripColon(c.plus.heading)}</h3>
+              <ul class="v4-plan-list">{c.plus.items.map((item) => <li>{item}</li>)}</ul>
+              <p class="v4-plan-billing">{c.billing}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* 7 · Your data, your call */}
+      <section class="v4-privacy" id="privacy" aria-labelledby="privacy-title">
+        <div class="shift-frame v4-privacy-grid">
+          <h2 class="v4-display v4-h2" id="privacy-title">{c.privacy.heading}</h2>
+          <div>
+            {c.privacy.items.map((line) => <p class="v4-privacy-line">{line}</p>)}
+            <a class="v4-text-link" href={privacy}>{t(locale, "privacy")}<span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      {/* 8 · Full means done */}
+      <section class="v4-finale" id="get-doneat" aria-labelledby="get-title">
+        <div class="v4-finale-wave" aria-hidden="true"><svg class="v4-wave" viewBox="0 0 2400 24" preserveAspectRatio="none"><path d="M0 12 Q 75 0 150 12 T 300 12 T 450 12 T 600 12 T 750 12 T 900 12 T 1050 12 T 1200 12 T 1350 12 T 1500 12 T 1650 12 T 1800 12 T 1950 12 T 2100 12 T 2250 12 T 2400 12 V 24 H 0 Z" /></svg></div>
+        <div class="shift-frame v4-finale-inner">
+          <div class="v4-finale-mark"><BrandMark locale={locale} /></div>
+          <p class="v4-badge v4-badge-on-fill"><span class="v4-badge-dot" aria-hidden="true"></span>{launch.badge}</p>
+          <h2 class="v4-display v4-finale-title" id="get-title">{c.tagline}</h2>
           <StoreEntries locale={locale} variant="download" tone="dark" />
-          <a class="story-link get-web" href={webAppUrl(locale,"hall")} target="_blank" rel="noopener noreferrer" data-track="web_timer_open">{t(locale,"webCta")}<span aria-hidden="true">↗</span></a>
+          <p class="v4-finale-note">{launch.note}</p>
+          <a class="v4-text-link" href={web} target="_blank" rel="noopener noreferrer" data-track="web_timer_open">{t(locale, "webCta")}<span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </main>
@@ -111,57 +245,16 @@ const values = [t(locale, "valueLocal"), t(locale, "valueNoAccount"), t(locale, 
 </BaseLayout>
 
 <script>
-  import "../../lib/home-scenes";
-  // The finale and footer together fill the last screen; measure the chrome
-  // around them so the finale's min-height leaves no strip of the previous
-  // chapter showing above it.
-  const finale = document.querySelector<HTMLElement>(".scene-finale");
-  const chrome = [document.querySelector<HTMLElement>(".site-header"), document.querySelector<HTMLElement>(".site-footer")];
-  if (finale && chrome.every(Boolean)) {
-    const observer = new ResizeObserver(() => {
-      finale.style.setProperty("--finale-chrome", `${chrome.reduce((sum, el) => sum + (el?.offsetHeight ?? 0), 0)}px`);
-    });
-    chrome.forEach((el) => el && observer.observe(el));
-  }
-  const title = document.getElementById("shift-title");
-  if (title instanceof HTMLElement) {
-    const rows = Array.from(title.querySelectorAll<HTMLElement>(":scope > span"));
-    let frame = 0;
-    let observedWidth = -1;
-
-    // Correct only actual overflow from a substituted system font; never hide text.
-    function fitTitle() {
-      if (!(title instanceof HTMLElement)) return;
-      title.style.removeProperty("--hero-font-fit");
-      const available = title.getBoundingClientRect().width - 1;
-      if (available <= 0) return;
-      let size = parseFloat(getComputedStyle(title).fontSize);
-      // Glyph advances can round per character, so width is not exactly linear
-      // in font size; step with a small margin until it fits.
-      for (let attempt = 0; attempt < 6; attempt++) {
-        const widest = Math.max(...rows.map(row => row.getBoundingClientRect().width));
-        if (widest <= available) break;
-        size *= (available / widest) * 0.99;
-        title.style.setProperty("--hero-font-fit", `${Math.floor(size * 10) / 10}px`);
-      }
-    }
-
-    function scheduleFit() {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(fitTitle);
-    }
-
-    fitTitle();
-    document.fonts.ready.then(scheduleFit);
-    if (typeof ResizeObserver !== "undefined") {
-      new ResizeObserver(entries => {
-        const width = entries[0]?.contentRect.width ?? 0;
-        if (Math.abs(width - observedWidth) < 0.5) return;
-        observedWidth = width;
-        scheduleFit();
-      }).observe(title);
-    } else {
-      window.addEventListener("resize", scheduleFit, { passive: true });
-    }
+  // Levels fill in order once the row is on screen. Without scripts, or with
+  // reduced motion, they simply show their levels.
+  const row = document.querySelector<HTMLElement>("[data-reveal]");
+  if (row && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    row.classList.add("is-waiting");
+    const io = new IntersectionObserver((entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      row.classList.remove("is-waiting");
+      io.disconnect();
+    }, { threshold: 0.35 });
+    io.observe(row);
   }
 </script>
