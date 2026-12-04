@@ -46,8 +46,10 @@ for (const locale of hall.locales) {
 
   // Every "however you work" point is a card that opens with the store's own words.
   for (const item of c.work.items) {
-    const opening = item.slice(0, 8);
-    assert(has(opening), `${locale}: work card "${opening}"`);
+    // Card titles drop a trailing comma or colon, so compare without them.
+    const bare = (value) => value.replace(/[\s,，、،:：;；]+/gu, "");
+    const opening = bare(item).slice(0, 8);
+    assert(bare(text).includes(opening), `${locale}: work card "${opening}"`);
   }
   // Announcement bar at the top of the page, before the header.
   assert(html.indexOf('class="v4-announce"') > -1 && html.indexOf('class="v4-announce"') < html.indexOf("<header"), `${locale}: announcement bar first`);

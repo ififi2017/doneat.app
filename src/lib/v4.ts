@@ -124,6 +124,13 @@ export function freeItems(locale: HallLocale): string[] {
  * lead and the second sentence follows. All text is the store's, in order.
  */
 export function workCard(locale: HallLocale, item: string): { lead: string; rest: string } {
+  const { lead, rest } = splitWorkCard(locale, item);
+  // A card title ends without its comma, enumeration comma or colon
+  // (half-width, full-width and Arabic); full stops and question marks stay.
+  return { lead: lead.replace(/[\s,，、،:：;；]+$/u, ""), rest };
+}
+
+function splitWorkCard(locale: HallLocale, item: string): { lead: string; rest: string } {
   if (locale === "th") {
     const lead = item.split(" ")[0];
     return { lead, rest: item.slice(lead.length) };
