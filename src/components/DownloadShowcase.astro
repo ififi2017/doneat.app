@@ -1,11 +1,12 @@
 ---
 import { Picture } from "astro:assets";
 import DesktopClip from "./DesktopClip.astro";
+import MediaControls from "./MediaControls.astro";
 import {
   desktopMediaStem,
   downloadShowcaseCopy,
 } from "../lib/download-showcase";
-import { isChineseHall, showGooglePlay, type ContentLocale } from "../lib/config";
+import { isChineseHall, showGooglePlay, t, type ContentLocale } from "../lib/config";
 import { ios4Live, v4Copy, v4Image } from "../lib/v4";
 import enCalendar from "../../assets/showcase/en/iphone-calendar.webp";
 import enCountdown from "../../assets/showcase/en/iphone-countdown.webp";
@@ -54,6 +55,8 @@ const tours = [
   {
     id: "download-iphone",
     heading: copy.iphoneHeading,
+    // Before launch the 3.2 tour says which version it shows.
+    version: ios4Live ? null : t(locale, "v4CurrentVersion"),
     lede: ios4Live ? v4.fill.body : copy.iphoneLede,
     aspect: "720 / 1565",
     // Once 4.0 is live (site.json ios4Live), the tour shows the 4.0 screens
@@ -80,6 +83,7 @@ const tours = [
   {
     tours.map((tour) => (
       <section class="tour" aria-labelledby={tour.id} data-tour>
+        {"version" in tour && tour.version && <p class="tour-version">{tour.version}</p>}
         <h2 id={tour.id} class="article-block-title showcase-compare-title">
           {tour.heading}
         </h2>
@@ -145,6 +149,7 @@ const tours = [
       </figure>
     </div>
   </div>
+  <MediaControls locale={locale} />
 
   </section>
 

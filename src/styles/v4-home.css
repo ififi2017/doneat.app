@@ -32,6 +32,14 @@
   letter-spacing: 0;
   line-height: 1.3;
 }
+/* Chinese and Japanese headlines break only between phrases (Phrases.astro);
+   Korean keeps words whole. */
+.v4-phrase {
+  display: inline-block;
+}
+:lang(ko) :is(.v4-display, .v4-h3) {
+  word-break: keep-all;
+}
 .v4-h2 {
   font-size: clamp(2.1rem, 4.6vw, 4rem);
 }
@@ -100,17 +108,17 @@
   align-items: center;
   gap: 0.55rem;
   margin: 0 0 1.5rem;
-  padding: 0.45rem 0.95rem 0.45rem 0.75rem;
-  border: 1.5px solid var(--ink);
+  padding: 0.55rem 1.15rem 0.55rem 0.85rem;
+  border: 2px solid var(--ink);
   border-radius: 999px;
-  font-size: 0.9rem;
-  font-weight: 700;
+  font-size: 1.08rem;
+  font-weight: 750;
   line-height: 1.2;
 }
 .v4-badge-dot {
   position: relative;
-  width: 0.7rem;
-  height: 0.7rem;
+  width: 0.85rem;
+  height: 0.85rem;
   flex: none;
   border-radius: 999px;
   background: var(--fill);
@@ -136,6 +144,82 @@
 [data-launch="soon"] .v4-badge-on-fill .v4-badge-dot::after {
   background: transparent;
   box-shadow: inset 0 0 0 1.5px var(--color-plum);
+}
+
+/* ---------- Announcement bar ---------- */
+.v4-announce {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.6rem;
+  padding: 0.55rem var(--site-gutter);
+  background: var(--fill);
+  color: var(--on-fill);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+}
+.v4-announce .v4-badge-dot {
+  box-shadow: inset 0 0 0 1.5px var(--on-fill);
+  background: var(--on-fill);
+}
+[data-launch="soon"] .v4-announce .v4-badge-dot::after {
+  background: var(--fill);
+  box-shadow: inset 0 0 0 1.5px var(--on-fill);
+}
+.v4-announce strong {
+  font-weight: 800;
+}
+.v4-announce-arrow {
+  font-weight: 700;
+  transition: translate 160ms var(--ease-out);
+}
+.v4-announce:hover .v4-announce-arrow {
+  translate: 0.2rem 0;
+}
+[dir="rtl"] .v4-announce-arrow {
+  scale: -1 1;
+}
+.v4-announce:focus-visible {
+  outline: 2px solid var(--on-fill);
+  outline-offset: -4px;
+}
+
+/* ---------- Level gauge: the Now screen's time ruler, at the page edge ---------- */
+.v4-gauge {
+  --p: 0.71;
+  --o: 0;
+  position: fixed;
+  z-index: 30;
+  inset-inline-end: clamp(0.5rem, 1.1vw, 1.25rem);
+  top: 22vh;
+  width: 0.7rem;
+  height: 56vh;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 calc(10% - 1.5px), color-mix(in srgb, var(--ink) 45%, transparent) calc(10% - 1.5px) 10%),
+    var(--paper);
+  pointer-events: none;
+}
+.v4-gauge-fill,
+.v4-gauge-over {
+  position: absolute;
+  inset-inline: 0;
+}
+.v4-gauge-fill {
+  bottom: 0;
+  height: calc(var(--p) * 100%);
+  background: var(--fill);
+}
+.v4-gauge-over {
+  top: 0;
+  z-index: 1;
+  height: calc(var(--o) * 100%);
+  background: var(--overflow);
 }
 
 /* ---------- Water ---------- */
@@ -173,9 +257,10 @@
     transform: translateX(-50%);
   }
 }
+/* The hero pours from 40 % to its level: stopped at any frame, it is never an empty box. */
 @keyframes v4-pour {
   from {
-    height: 0;
+    height: 40%;
   }
 }
 
@@ -193,6 +278,12 @@
 }
 .v4-hero-title {
   font-size: clamp(2.9rem, min(7.2vw, 11.5vh), 7.25rem);
+}
+/* Full-width glyphs: a little smaller, so the longest phrase fits the column. */
+@media (min-width: 881px) {
+  :is(:lang(zh), :lang(ja)) .v4-hero-title {
+    font-size: clamp(2.6rem, min(5.4vw, 10vh), 6rem);
+  }
 }
 .v4-actions {
   display: flex;
@@ -231,10 +322,10 @@
   margin-block: 2rem;
   animation: v4-rise 1.1s var(--ease-out) 0.25s both;
 }
+/* Movement only: the phone is fully drawn from the first frame. */
 @keyframes v4-rise {
   from {
-    opacity: 0;
-    transform: translateY(2.5rem);
+    transform: translateY(1.5rem);
   }
 }
 
@@ -264,7 +355,7 @@
   transition: height 1.1s var(--ease-out) calc(var(--i) * 140ms);
 }
 .v4-level-row.is-waiting .v4-water {
-  height: 0;
+  height: calc(var(--level) * 45%);
 }
 .v4-pause {
   position: absolute;
@@ -295,7 +386,7 @@
 .v4-level-figure {
   position: absolute;
   inset-inline: 0;
-  top: 50%;
+  top: calc(var(--top, 0.5) * 100%);
   translate: 0 -50%;
   z-index: 1;
   color: var(--on-fill);
@@ -307,11 +398,12 @@
   letter-spacing: -0.03em;
   text-align: center;
 }
-.v4-level.is-empty .v4-level-figure {
+/* Above the water the figure is ink (plum on cream, cream at night); in the
+   water it is plum; in overtime it takes the overflow's own text colour. */
+.v4-level.is-on-paper .v4-level-figure {
   color: var(--ink);
 }
 .v4-level.is-overflow .v4-level-figure {
-  top: calc(var(--over) * 50%);
   color: var(--on-overflow);
 }
 .v4-level-time {
@@ -412,19 +504,73 @@
 .v4-more-card:nth-child(2) .v4-small {
   color: color-mix(in srgb, var(--on-fill) 82%, transparent);
 }
-.v4-work-list {
+/* Eight points as small cards; each carries a cell one step fuller than the
+   last, so the row reads as a day filling up. */
+.v4-point-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 clamp(2rem, 5vw, 4rem);
-  margin: clamp(3rem, 6vw, 4.5rem) 0 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.5vw, 1.25rem);
+  margin: clamp(2.5rem, 5vw, 4rem) 0 0;
   padding: 0;
   list-style: none;
 }
-.v4-work-list li {
-  padding-block: 1.1rem;
-  border-top: 1.5px solid var(--rule);
-  font-size: 1rem;
-  line-height: 1.6;
+.v4-point {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding: 1.35rem 1.35rem 1.5rem;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-card);
+  background: var(--tile);
+}
+.v4-point p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.97rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.v4-point-lead {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 800;
+  font-stretch: 108%;
+  line-height: 1.3;
+}
+.v4-point-cell {
+  position: relative;
+  width: 2rem;
+  height: 2.6rem;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 0.55rem;
+  background: var(--paper);
+}
+.v4-point-cell > span {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: calc(var(--level) * 100%);
+  background: var(--fill);
+}
+.v4-point-cell.is-paused::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: calc(var(--level) * 100%);
+  height: 0.55rem;
+  background: repeating-linear-gradient(-45deg, var(--ink) 0 1.5px, transparent 1.5px 4px);
+}
+.v4-point-cell.is-over::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 22%;
+  background: var(--overflow);
 }
 
 /* ---------- 5 · Devices ---------- */
@@ -439,7 +585,7 @@
 }
 .v4-bento {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   gap: clamp(1rem, 2vw, 1.5rem);
 }
 .v4-tile {
@@ -453,11 +599,35 @@
   background: color-mix(in srgb, var(--color-cream) 7%, transparent);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-cream) 12%, transparent);
 }
+/* iPad beside the Watch: caption on top, the iPad filling the rest of the
+   card and running off its bottom edge (the row's height comes from the
+   Watch card, so the tall portrait capture never leaves empty space). */
 .v4-tile-ipad {
-  grid-row: span 2;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding-bottom: 0;
+}
+.v4-tile-ipad figcaption {
+  order: -1;
+}
+.v4-tile-ipad .v4-ipad {
+  flex: 1 1 0;
+  min-height: 22rem;
+  overflow: hidden;
+  margin: 0;
+  padding-bottom: 0;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+/* Widgets run the full width underneath, beside their caption. */
+.v4-tile-widgets {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
 }
 .v4-ipad {
-  width: min(100%, 30rem);
+  width: 100%;
   margin: auto;
   padding: 3.2%;
   border-radius: 2rem;
@@ -480,7 +650,7 @@
 }
 .v4-watch {
   position: relative;
-  width: min(48%, 13rem);
+  width: min(44%, 12rem);
   aspect-ratio: 560 / 880;
   flex: none;
 }
@@ -513,19 +683,17 @@
 }
 .v4-watch-states img {
   display: block;
-  width: clamp(4rem, 7vw, 5.5rem);
+  width: clamp(5rem, 9vw, 7.5rem);
   height: auto;
   border-radius: 22%;
 }
 .v4-widgets {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
   gap: 0.9rem;
-  width: min(100%, 26rem);
+  width: 100%;
   margin: auto;
-}
-.v4-widget-medium {
-  grid-column: span 2;
 }
 .v4-widgets img {
   display: block;
@@ -544,6 +712,9 @@
   align-items: stretch;
 }
 .v4-plan {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   padding: clamp(1.75rem, 3.5vw, 3rem);
   border-radius: calc(var(--radius-card) * 1.25);
 }
@@ -556,6 +727,7 @@
 }
 .v4-plan-tag {
   display: inline-block;
+  align-self: flex-start;
   margin: 0 0 1.25rem;
   padding: 0.3rem 0.8rem;
   border-radius: 999px;
@@ -589,9 +761,12 @@
 }
 .v4-plan-list li {
   position: relative;
-  padding-inline-start: 1.6rem;
-  font-size: 0.98rem;
-  line-height: 1.55;
+  padding-inline-start: 1.75rem;
+  font-size: 1.12rem;
+  line-height: 1.5;
+}
+.v4-plan-list li::first-letter {
+  text-transform: uppercase;
 }
 .v4-plan-list li::before {
   content: "";
@@ -604,11 +779,15 @@
   border: 2px solid var(--color-plum);
   background: linear-gradient(to top, var(--color-plum) 60%, transparent 60%);
 }
+.v4-plan-free .v4-plan-list li::before {
+  border-color: var(--ink);
+  background: linear-gradient(to top, var(--fill) 60%, transparent 60%);
+}
 .v4-plan-billing {
-  margin: 1.75rem 0 0;
-  padding-top: 1.25rem;
+  margin: auto 0 0;
+  padding-block-start: 1.25rem;
   border-top: 1.5px solid color-mix(in srgb, var(--color-plum) 30%, transparent);
-  font-size: 0.9rem;
+  font-size: 0.98rem;
   line-height: 1.6;
 }
 
@@ -679,7 +858,9 @@
   font-size: 0.95rem;
   line-height: 1.55;
 }
-.v4-finale .v4-text-link {
+.v4-finale .v4-text-link,
+.v4-finale .hall-platforms,
+.v4-finale .hall-platforms * {
   color: var(--color-plum);
 }
 .v4-finale .v4-text-link:hover {
@@ -703,22 +884,102 @@
   .v4-bento {
     grid-template-columns: minmax(0, 1fr);
   }
-  .v4-tile-ipad {
-    grid-row: auto;
+  .v4-tile-widgets {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .v4-tile-ipad .v4-ipad {
+    flex: none;
+    width: min(100%, 30rem);
+    max-height: 30rem;
+    margin-inline: auto;
+  }
+  .v4-point-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 880px) {
+  /* Phone: badge, title, then the level with the phone in it, then the
+     buttons, so the first screen shows the product, not only words. */
+  .v4-hero {
+    padding-block: 1.25rem 2.5rem;
+  }
   .v4-hero-grid {
     grid-template-columns: minmax(0, 1fr);
     min-height: 0;
-    gap: 2.5rem;
+    gap: 0;
+  }
+  .v4-hero-copy {
+    display: contents;
+  }
+  .v4-hero .v4-badge {
+    order: 1;
+    justify-self: start;
+    margin-bottom: 1rem;
   }
   .v4-hero-title {
-    font-size: clamp(2.6rem, 11.5vw, 4.5rem);
+    order: 2;
+    font-size: clamp(2.4rem, 10.5vw, 4.5rem);
+  }
+  .v4-hero-stage {
+    order: 3;
+    height: min(78vw, 22rem, 42svh);
+    margin-top: 1.25rem;
+    overflow: hidden;
+    border-radius: 2rem;
+    place-items: start center;
+  }
+  .v4-cell-hero {
+    inset: 0;
+    border-radius: 2rem;
   }
   .v4-hero-phone {
-    width: min(60vw, 16rem);
-    margin-block: 2.5rem;
+    width: min(56vw, 15rem);
+    margin-block: 1.25rem 0;
+  }
+  .v4-hero .v4-actions {
+    order: 4;
+    margin-top: 1.25rem;
+  }
+  .v4-hero .v4-lede {
+    order: 5;
+  }
+  .v4-hero .v4-note {
+    order: 6;
+  }
+  /* The gauge becomes a thin bar along the top of the screen. */
+  .v4-gauge {
+    top: 0;
+    inset-inline: 0;
+    width: auto;
+    height: 0.25rem;
+    border: 0;
+    border-radius: 0;
+    background: color-mix(in srgb, var(--ink) 12%, transparent);
+  }
+  .v4-gauge-fill {
+    inset-block: 0;
+    inset-inline: 0 auto;
+    width: calc(var(--p) * 100%);
+    height: auto;
+  }
+  .v4-gauge-over {
+    inset-block: 0;
+    inset-inline: auto 0;
+    width: calc(var(--o) * 100%);
+    height: auto;
+  }
+  .v4-levels,
+  .v4-work,
+  .v4-devices,
+  .v4-plans {
+    padding-block: 3.5rem;
+  }
+  .v4-tabs,
+  .v4-privacy {
+    padding-block: 3rem;
+  }
+  .v4-section-head {
+    margin-bottom: 2rem;
   }
   .v4-level-row {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -727,13 +988,19 @@
   .v4-level-figure {
     font-size: clamp(0.85rem, 3.6vw, 1.35rem);
   }
-  .v4-work-list,
   .v4-plan-grid,
   .v4-privacy-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
 @media (max-width: 560px) {
+  .v4-announce {
+    font-size: 0.8rem;
+    padding-block: 0.45rem;
+  }
+  .v4-announce-arrow {
+    display: none;
+  }
   /* The four tabs swipe sideways on a phone, like the app's own pages. */
   .v4-tab-grid {
     display: flex;
@@ -757,6 +1024,30 @@
   }
   .v4-watch-row {
     gap: 0.75rem;
+  }
+  /* The eight points swipe sideways, like the tabs. */
+  .v4-point-grid {
+    display: flex;
+    gap: 0.85rem;
+    margin-inline: calc(var(--site-gutter) * -1);
+    padding-inline: var(--site-gutter);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--site-gutter);
+    scrollbar-width: none;
+  }
+  .v4-point {
+    flex: 0 0 78%;
+    scroll-snap-align: start;
+  }
+  .v4-tile {
+    padding: 1.25rem;
+  }
+  .v4-widgets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .v4-widget-medium {
+    grid-column: span 2;
   }
 }
 

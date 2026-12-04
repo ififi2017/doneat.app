@@ -671,8 +671,36 @@ body {
   width: 17rem;
   max-width: 100%;
 }
-.download-device > .media-control {
+.download-device {
+  position: relative;
+}
+/* "4.0 coming soon" / "New: DoneAt 4.0" hung beside the 4.0 phone. */
+.download-device-tag {
+  position: absolute;
+  top: clamp(1rem, 2.5vw, 1.75rem);
+  inset-inline-start: clamp(1rem, 2.5vw, 1.75rem);
+  margin: 0;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--on-fill);
+  font-size: 0.9rem;
+  font-weight: 750;
+  line-height: 1.2;
+}
+.desktop-section > .media-control {
   margin-top: 1.2rem;
+}
+/* Before launch the 3.2 tour is labelled with its version. */
+.tour-version {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.2rem 0.7rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
 }
 .download-index {
   display: flex;

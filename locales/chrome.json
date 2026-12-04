@@ -20,6 +20,27 @@
     "id": "Bahasa Indonesia",
     "vi": "Tiếng Việt"
   },
+  "localeShortNames": {
+    "en": "English",
+    "zh-CN": "简体中文",
+    "zh-TW": "繁中（台灣）",
+    "zh-HK": "繁中（香港）",
+    "ja": "日本語",
+    "ko": "한국어",
+    "fr": "Français",
+    "de": "Deutsch",
+    "es": "Español",
+    "it": "Italiano",
+    "pt": "Português",
+    "ru": "Русский",
+    "hi-IN": "हिन्दी",
+    "mr-IN": "मराठी",
+    "tr": "Türkçe",
+    "ar": "العربية",
+    "th": "ไทย",
+    "id": "Indonesia",
+    "vi": "Tiếng Việt"
+  },
   "ui": {
     "en": {
       "skipToContent": "Skip to content",
@@ -56,7 +77,8 @@
       "homeDescription": "A work-shift countdown for the browser, iPhone, iPad, Android, Mac and Windows. Your hours stay on your device. No account to create.",
       "v4Soon": "4.0 coming soon",
       "v4Live": "New: DoneAt 4.0",
-      "v4SoonNote": "Get DoneAt today; 4.0 arrives as an update."
+      "v4SoonNote": "Get DoneAt today; 4.0 arrives as an update.",
+      "v4CurrentVersion": "Current version 3.2"
     },
     "zh-CN": {
       "skipToContent": "跳到正文",
@@ -74,7 +96,7 @@
       "contactUs": "联系我们",
       "socials": "社交",
       "webCta": "在浏览器里试试",
-      "downloadCta": "详细了解客户端",
+      "downloadCta": "看看各平台的 App",
       "valueLocal": "数据留在这台设备",
       "valueNoAccount": "不用注册",
       "valueSeeDone": "看清下班时间",
@@ -93,7 +115,8 @@
       "homeDescription": "下班倒计时，浏览器、iPhone、iPad、Android、Mac 和 Windows 都能用。时间留在你的设备上，不用注册。",
       "v4Soon": "4.0 即将到来",
       "v4Live": "DoneAt 4.0 全新上线",
-      "v4SoonNote": "现在下载，4.0 推出时直接更新。"
+      "v4SoonNote": "现在下载，4.0 推出时直接更新。",
+      "v4CurrentVersion": "目前版本 3.2"
     },
     "zh-TW": {
       "skipToContent": "跳到正文",
@@ -111,7 +134,7 @@
       "contactUs": "聯絡我們",
       "socials": "社群",
       "webCta": "在瀏覽器裡試試",
-      "downloadCta": "詳細了解用戶端",
+      "downloadCta": "看看各平台的 App",
       "valueLocal": "資料留在這台裝置",
       "valueNoAccount": "不用註冊",
       "valueSeeDone": "看清下班時間",
@@ -130,7 +153,8 @@
       "homeDescription": "下班倒數計時，瀏覽器、iPhone、iPad、Android、Mac 與 Windows 都能用。時間留在你的裝置上，不必註冊。",
       "v4Soon": "4.0 即將到來",
       "v4Live": "DoneAt 4.0 全新登場",
-      "v4SoonNote": "現在下載，4.0 推出時直接更新。"
+      "v4SoonNote": "現在下載，4.0 推出時直接更新。",
+      "v4CurrentVersion": "目前版本 3.2"
     },
     "zh-HK": {
       "skipToContent": "跳到正文",
@@ -148,7 +172,7 @@
       "contactUs": "聯絡我哋",
       "socials": "社交",
       "webCta": "喺瀏覽器度試吓",
-      "downloadCta": "了解吓客戶端",
+      "downloadCta": "睇吓各平台嘅 App",
       "valueLocal": "資料留喺呢部裝置",
       "valueNoAccount": "唔使註冊",
       "valueSeeDone": "睇清放工時間",
@@ -167,7 +191,8 @@
       "homeDescription": "放工倒數，瀏覽器、iPhone、iPad、Android、Mac 同 Windows 都用得。時間留喺你部裝置，唔使註冊。",
       "v4Soon": "4.0 即將推出",
       "v4Live": "DoneAt 4.0 全新登場",
-      "v4SoonNote": "而家下載，4.0 推出時直接更新。"
+      "v4SoonNote": "而家下載，4.0 推出時直接更新。",
+      "v4CurrentVersion": "目前版本 3.2"
     },
     "ja": {
       "skipToContent": "本文へ",
@@ -204,7 +229,8 @@
       "homeDescription": "退勤カウントダウン。ブラウザ、iPhone、iPad、Android、Mac、Windows で使えます。時間はこの端末に残ります。アカウントは不要です。",
       "v4Soon": "4.0 まもなく登場",
       "v4Live": "DoneAt 4.0 登場",
-      "v4SoonNote": "今すぐ入手すれば、4.0 はアップデートで届きます。"
+      "v4SoonNote": "今すぐ入手すれば、4.0 はアップデートで届きます。",
+      "v4CurrentVersion": "現在のバージョン 3.2"
     },
     "ko": {
       "skipToContent": "본문으로",
@@ -241,7 +267,8 @@
       "homeDescription": "퇴근 카운트다운. 브라우저, iPhone, iPad, Android, Mac, Windows에서 쓸 수 있어요. 시간은 기기에 남습니다. 계정은 필요 없습니다.",
       "v4Soon": "4.0 곧 출시",
       "v4Live": "DoneAt 4.0 출시",
-      "v4SoonNote": "지금 받아 두면 4.0은 업데이트로 받을 수 있어요."
+      "v4SoonNote": "지금 받아 두면 4.0은 업데이트로 받을 수 있어요.",
+      "v4CurrentVersion": "현재 버전 3.2"
     },
     "fr": {
       "skipToContent": "Aller au contenu",
@@ -278,7 +305,8 @@
       "homeDescription": "Compte à rebours de fin de journée pour le navigateur, iPhone, iPad, Android, Mac et Windows. Vos horaires restent sur l’appareil. Pas de compte.",
       "v4Soon": "La 4.0 arrive bientôt",
       "v4Live": "Nouveau : DoneAt 4.0",
-      "v4SoonNote": "Téléchargez DoneAt dès maintenant : la 4.0 arrivera en mise à jour."
+      "v4SoonNote": "Téléchargez DoneAt dès maintenant : la 4.0 arrivera en mise à jour.",
+      "v4CurrentVersion": "Version actuelle 3.2"
     },
     "de": {
       "skipToContent": "Zum Inhalt",
@@ -315,7 +343,8 @@
       "homeDescription": "Feierabend-Countdown für Browser, iPhone, iPad, Android, Mac und Windows. Ihre Zeiten bleiben auf dem Gerät. Kein Konto.",
       "v4Soon": "4.0 kommt bald",
       "v4Live": "Neu: DoneAt 4.0",
-      "v4SoonNote": "Lade DoneAt jetzt – 4.0 kommt als Update."
+      "v4SoonNote": "Lade DoneAt jetzt – 4.0 kommt als Update.",
+      "v4CurrentVersion": "Aktuelle Version 3.2"
     },
     "es": {
       "skipToContent": "Saltar al contenido",
@@ -352,7 +381,8 @@
       "homeDescription": "Cuenta regresiva del turno para el navegador, iPhone, iPad, Android, Mac y Windows. Tus horarios se quedan en el dispositivo. Sin cuenta.",
       "v4Soon": "La 4.0 llega pronto",
       "v4Live": "Novedad: DoneAt 4.0",
-      "v4SoonNote": "Descarga DoneAt ahora: la 4.0 llegará como actualización."
+      "v4SoonNote": "Descarga DoneAt ahora: la 4.0 llegará como actualización.",
+      "v4CurrentVersion": "Versión actual 3.2"
     },
     "it": {
       "skipToContent": "Vai al contenuto",
@@ -389,7 +419,8 @@
       "homeDescription": "Conto alla rovescia del turno per browser, iPhone, iPad, Android, Mac e Windows. Gli orari restano sul dispositivo. Nessun account.",
       "v4Soon": "La 4.0 è in arrivo",
       "v4Live": "Novità: DoneAt 4.0",
-      "v4SoonNote": "Scarica DoneAt ora: la 4.0 arriverà come aggiornamento."
+      "v4SoonNote": "Scarica DoneAt ora: la 4.0 arriverà come aggiornamento.",
+      "v4CurrentVersion": "Versione attuale 3.2"
     },
     "pt": {
       "skipToContent": "Ir para o conteúdo",
@@ -426,7 +457,8 @@
       "homeDescription": "Contagem regressiva do expediente para o navegador, iPhone, iPad, Android, Mac e Windows. Seus horários ficam no dispositivo. Sem conta.",
       "v4Soon": "A 4.0 chega em breve",
       "v4Live": "Novo: DoneAt 4.0",
-      "v4SoonNote": "Baixe o DoneAt agora: a 4.0 chega como atualização."
+      "v4SoonNote": "Baixe o DoneAt agora: a 4.0 chega como atualização.",
+      "v4CurrentVersion": "Versão atual 3.2"
     },
     "ru": {
       "skipToContent": "К содержимому",
@@ -463,7 +495,8 @@
       "homeDescription": "Обратный отсчёт до конца смены для браузера, iPhone, iPad, Android, Mac и Windows. Расписание остаётся на устройстве. Без аккаунта.",
       "v4Soon": "Скоро версия 4.0",
       "v4Live": "Новое: DoneAt 4.0",
-      "v4SoonNote": "Установите DoneAt сейчас — 4.0 придёт обновлением."
+      "v4SoonNote": "Установите DoneAt сейчас — 4.0 придёт обновлением.",
+      "v4CurrentVersion": "Текущая версия 3.2"
     },
     "hi-IN": {
       "skipToContent": "सामग्री पर जाएँ",
@@ -500,7 +533,8 @@
       "homeDescription": "छुट्टी की उलटी गिनती — ब्राउज़र, iPhone, iPad, Android, Mac और Windows पर। समय डिवाइस पर रहता है। खाते की ज़रूरत नहीं।",
       "v4Soon": "4.0 जल्द आ रहा है",
       "v4Live": "नया: DoneAt 4.0",
-      "v4SoonNote": "DoneAt अभी डाउनलोड करें, 4.0 अपडेट के रूप में मिलेगा।"
+      "v4SoonNote": "DoneAt अभी डाउनलोड करें, 4.0 अपडेट के रूप में मिलेगा।",
+      "v4CurrentVersion": "मौजूदा वर्शन 3.2"
     },
     "mr-IN": {
       "skipToContent": "मुख्य मजकुराकडे जा",
@@ -537,7 +571,8 @@
       "homeDescription": "सुट्टीची उलट मोजणी — ब्राउझर, iPhone, iPad, Android, Mac आणि Windows वर. वेळ डिव्हाइसवर राहतो. खाते लागत नाही.",
       "v4Soon": "4.0 लवकरच येत आहे",
       "v4Live": "नवीन: DoneAt 4.0",
-      "v4SoonNote": "DoneAt आत्ताच डाउनलोड करा, 4.0 अपडेट म्हणून मिळेल."
+      "v4SoonNote": "DoneAt आत्ताच डाउनलोड करा, 4.0 अपडेट म्हणून मिळेल.",
+      "v4CurrentVersion": "सध्याची आवृत्ती 3.2"
     },
     "tr": {
       "skipToContent": "İçeriğe geç",
@@ -574,7 +609,8 @@
       "homeDescription": "Mesai çıkışı geri sayımı — tarayıcı, iPhone, iPad, Android, Mac ve Windows. Saatleriniz cihazda kalır. Hesap gerekmez.",
       "v4Soon": "4.0 çok yakında",
       "v4Live": "Yeni: DoneAt 4.0",
-      "v4SoonNote": "DoneAt'i şimdi indir, 4.0 güncelleme olarak gelecek."
+      "v4SoonNote": "DoneAt'i şimdi indir, 4.0 güncelleme olarak gelecek.",
+      "v4CurrentVersion": "Güncel sürüm 3.2"
     },
     "ar": {
       "skipToContent": "انتقل إلى المحتوى",
@@ -611,7 +647,8 @@
       "homeDescription": "عداد تنازلي لنهاية الدوام للمتصفح وiPhone وiPad وAndroid وMac وWindows. تبقى أوقاتك على جهازك. بلا حساب.",
       "v4Soon": "الإصدار 4.0 قريبًا",
       "v4Live": "جديد: DoneAt 4.0",
-      "v4SoonNote": "نزّل DoneAt الآن، وسيصلك الإصدار 4.0 كتحديث."
+      "v4SoonNote": "نزّل DoneAt الآن، وسيصلك الإصدار 4.0 كتحديث.",
+      "v4CurrentVersion": "الإصدار الحالي 3.2"
     },
     "th": {
       "skipToContent": "ข้ามไปยังเนื้อหา",
@@ -648,7 +685,8 @@
       "homeDescription": "นับถอยหลังเลิกงาน สำหรับเบราว์เซอร์, iPhone, iPad, Android, Mac และ Windows เวลาอยู่บนเครื่องคุณ ไม่ต้องสมัครบัญชี",
       "v4Soon": "4.0 เร็วๆ นี้",
       "v4Live": "ใหม่: DoneAt 4.0",
-      "v4SoonNote": "ดาวน์โหลด DoneAt ได้เลย แล้ว 4.0 จะมาเป็นอัปเดต"
+      "v4SoonNote": "ดาวน์โหลด DoneAt ได้เลย แล้ว 4.0 จะมาเป็นอัปเดต",
+      "v4CurrentVersion": "เวอร์ชันปัจจุบัน 3.2"
     },
     "id": {
       "skipToContent": "Lompat ke konten",
@@ -685,7 +723,8 @@
       "homeDescription": "Hitung mundur pulang kerja untuk browser, iPhone, iPad, Android, Mac, dan Windows. Waktu Anda tetap di perangkat. Tanpa akun.",
       "v4Soon": "4.0 segera hadir",
       "v4Live": "Baru: DoneAt 4.0",
-      "v4SoonNote": "Unduh DoneAt sekarang, 4.0 akan hadir sebagai pembaruan."
+      "v4SoonNote": "Unduh DoneAt sekarang, 4.0 akan hadir sebagai pembaruan.",
+      "v4CurrentVersion": "Versi saat ini 3.2"
     },
     "vi": {
       "skipToContent": "Chuyển tới nội dung",
@@ -722,7 +761,8 @@
       "homeDescription": "Đếm ngược giờ tan ca trên trình duyệt, iPhone, iPad, Android, Mac và Windows. Giờ làm việc ở lại trên máy bạn. Không cần tài khoản.",
       "v4Soon": "4.0 sắp ra mắt",
       "v4Live": "Mới: DoneAt 4.0",
-      "v4SoonNote": "Tải DoneAt ngay, bản 4.0 sẽ đến dưới dạng bản cập nhật."
+      "v4SoonNote": "Tải DoneAt ngay, bản 4.0 sẽ đến dưới dạng bản cập nhật.",
+      "v4CurrentVersion": "Phiên bản hiện tại 3.2"
     }
   }
 }

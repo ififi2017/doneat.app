@@ -1,7 +1,5 @@
 ---
-import DeviceHero from "./DeviceHero.astro";
 import MainlandAndroidEntry from "./MainlandAndroidEntry.astro";
-import MediaControls from "./MediaControls.astro";
 import DownloadShowcase from "./DownloadShowcase.astro";
 import V4Phone from "./V4Phone.astro";
 import { ios4Live, launchCopy, v4Copy } from "../lib/v4";
@@ -165,19 +163,9 @@ const jsonLd = isFaq
         {
           isDownload ? (
             <div class="download-device">
-              {ios4Live ? (
-                <V4Phone locale={locale} shot="now" priority alt={`${v4.heroTitle} ${v4.heroSub}`} class="download-v4-phone" sizes="(min-width: 880px) 17rem, 70vw" />
-              ) : (
-                <>
-                  <DeviceHero
-                    locale={locale}
-                    clip="review"
-                    priority
-                    alt={showcase.reviewAlt}
-                  />
-                  <MediaControls locale={locale} />
-                </>
-              )}
+              {/* Both states show the 4.0 Now screen; before launch it carries the coming-soon tag. */}
+              <V4Phone locale={locale} shot="now" priority alt={`${v4.heroTitle} ${v4.heroSub}`} class="download-v4-phone" sizes="(min-width: 880px) 17rem, 70vw" />
+              <p class="download-device-tag" data-launch={ios4Live ? "live" : "soon"}>{launch.badge}</p>
             </div>
           ) : null
         }

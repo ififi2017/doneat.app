@@ -28,6 +28,8 @@ export type ContentPage = (typeof CONTENT_PAGES)[number];
 export const CHINESE_HALL_LOCALES = ["zh-CN", "zh-TW", "zh-HK"] as const;
 
 export const localeNames: Record<HallLocale, string> = chrome.localeNames;
+/** Shorter names for the language button on phones (the menu keeps the full names). */
+export const localeShortNames: Record<HallLocale, string> = chrome.localeShortNames;
 
 const chromeUi = chrome.ui as Record<HallLocale, typeof chrome.ui.en>;
 

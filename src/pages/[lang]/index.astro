@@ -1,6 +1,7 @@
 ---
 import { Picture } from "astro:assets";
 import BrandMark from "../../components/BrandMark.astro";
+import Phrases from "../../components/Phrases.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import StoreEntries from "../../components/StoreEntries.astro";
@@ -8,7 +9,7 @@ import V4Phone from "../../components/V4Phone.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { contentLocaleFor, HALL_LOCALES, homeTitle, isHallLocale, t, webAppUrl } from "../../lib/config";
 import { homeJsonLd } from "../../lib/jsonld";
-import { ios4Live, launchCopy, stripColon, stripVersion, v4Copy, v4Image } from "../../lib/v4";
+import { freeItems, glanceParts, ios4Live, launchCopy, stripColon, stripVersion, v4Copy, v4Image, workCard } from "../../lib/v4";
 import watchFrame from "../../../assets/product/watch-frame.png";
 import "../../styles/v4-home.css";
 
@@ -34,7 +35,14 @@ const levels = [
   { state: "rising", time: at(15, 42), fill: 0.7125, over: 0, figure: "2:18:00" },
   { state: "full", time: at(18, 0), fill: 1, over: 0, figure: "0:00:00" },
   { state: "overflow", time: at(18, 49), fill: 1, over: 0.32, figure: "+0:49:00" },
-];
+].map((level) => {
+  // The figure sits in the middle of whichever part is larger: the empty
+  // part above the water (cream text) or the water itself (plum text), so it
+  // never meets the lunch band or the waterline.
+  const onPaper = level.state !== "overflow" && level.fill < 0.5;
+  const top = level.state === "overflow" ? level.over / 2 : onPaper ? (1 - level.fill) / 2 : 1 - level.fill / 2;
+  return { ...level, onPaper, top };
+});
 
 const tabs = [
   { id: "now", label: c.tabs.now, shot: "now", title: c.heroTitle, sub: c.heroSub, plus: false },
@@ -47,20 +55,29 @@ const more = [
   { shot: "leave", ...c.shots.leave, plus: true },
   { shot: "day", ...c.shots.day, plus: false },
 ];
-const widgetAlt = `${c.glance.heading}. ${c.surfacesSub}`;
+const glance = glanceParts(locale);
+const widgetAlt = `${c.glance.heading}. ${glance.widgets}`;
+const cards = c.work.items.map((item, index) => ({ ...workCard(locale, item), index }));
+const free = freeItems(locale);
 const watchShots = ["lunch", "overtime", "finished"] as const;
 ---
 
 <BaseLayout locale={locale} title={homeTitle(locale)} description={description} path={`/${locale}`} hreflangKind="hall" jsonLd={homeJsonLd({ locale, description })} trackPage="hall_view">
   <div class="v4-page" data-launch={ios4Live ? "live" : "soon"}>
+    <a class="v4-announce" href={download} data-track="download_page_open">
+      <span class="v4-badge-dot" aria-hidden="true"></span>
+      <strong>{launch.badge}</strong>{!ios4Live && <span class="v4-announce-note">{t(locale, "v4SoonNote")}</span>}
+      <span class="v4-announce-arrow" aria-hidden="true">→</span>
+    </a>
     <SiteHeader locale={locale} currentPage="home" />
+    <div class="v4-gauge" aria-hidden="true" data-gauge><span class="v4-gauge-over"></span><span class="v4-gauge-fill"></span></div>
     <main id="content">
       {/* 1 · One day, filled */}
       <section class="v4-hero" aria-labelledby="v4-title">
         <div class="shift-frame v4-hero-grid">
           <div class="v4-hero-copy">
             <p class="v4-badge"><span class="v4-badge-dot" aria-hidden="true"></span>{launch.badge}</p>
-            <h1 class="v4-display v4-hero-title" id="v4-title">{stripVersion(c.fill.heading)}</h1>
+            <h1 class="v4-display v4-hero-title" id="v4-title"><Phrases locale={locale} text={stripVersion(c.fill.heading)} /></h1>
             <p class="v4-lede">{c.fill.body}</p>
             <div class="v4-actions">
               <a class="btn btn-primary" href={download} data-track="download_page_open">{t(locale, "downloadCta")}</a>
@@ -83,12 +100,12 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       <section class="v4-levels" id="levels" aria-labelledby="levels-title">
         <div class="shift-frame">
           <div class="v4-section-head">
-            <h2 class="v4-display v4-h2" id="levels-title">{c.heroTitle}</h2>
+            <h2 class="v4-display v4-h2" id="levels-title"><Phrases locale={locale} text={c.heroTitle} /></h2>
             <p class="v4-lede">{c.heroSub} {c.work.items[1]}</p>
           </div>
           <ol class="v4-level-row" data-reveal>
             {levels.map((level, index) => (
-              <li class:list={["v4-level", `is-${level.state}`]} style={`--level:${level.fill};--over:${level.over};--i:${index}`}>
+              <li class:list={["v4-level", `is-${level.state}`, level.onPaper && "is-on-paper"]} style={`--level:${level.fill};--over:${level.over};--top:${level.top};--i:${index}`}>
                 <div class="v4-cell v4-cell-small">
                   <div class="v4-water"><svg class="v4-wave" viewBox="0 0 2400 24" preserveAspectRatio="none"><path d="M0 12 Q 75 0 150 12 T 300 12 T 450 12 T 600 12 T 750 12 T 900 12 T 1050 12 T 1200 12 T 1350 12 T 1500 12 T 1650 12 T 1800 12 T 1950 12 T 2100 12 T 2250 12 T 2400 12 V 24 H 0 Z" /></svg></div>
                   {level.state === "paused" && <div class="v4-pause" aria-hidden="true"></div>}
@@ -124,7 +141,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
               <li class="v4-tab-card" id={`tab-${tab.id}`}>
                 <V4Phone locale={locale} shot={tab.shot} alt={`${tab.label}: ${tab.title} ${tab.sub}`} sizes="(min-width: 1921px) 14vw, (min-width: 1100px) 16rem, (min-width: 640px) 40vw, 72vw" />
                 <p class="v4-tab-label">{tab.label}{tab.plus && <span class="v4-plus">Plus</span>}</p>
-                <h3 class="v4-h3">{tab.title}</h3>
+                <h3 class="v4-h3"><Phrases locale={locale} text={tab.title} /></h3>
                 <p class="v4-small">{tab.sub}</p>
               </li>
             ))}
@@ -136,21 +153,26 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       <section class="v4-work" id="work" aria-labelledby="work-title">
         <div class="shift-frame">
           <div class="v4-section-head">
-            <h2 class="v4-display v4-h2" id="work-title">{c.work.heading}</h2>
+            <h2 class="v4-display v4-h2" id="work-title"><Phrases locale={locale} text={c.work.heading} /></h2>
           </div>
           <ul class="v4-more-grid">
             {more.map((item) => (
               <li class="v4-more-card">
                 <div class="v4-more-copy">
-                  <h3 class="v4-h3">{item.title}{item.plus && <span class="v4-plus">Plus</span>}</h3>
+                  <h3 class="v4-h3"><Phrases locale={locale} text={item.title} />{item.plus && <span class="v4-plus">Plus</span>}</h3>
                   <p class="v4-small">{item.sub}</p>
                 </div>
                 <V4Phone locale={locale} shot={item.shot} alt={`${item.title} ${item.sub}`} sizes="(min-width: 1921px) 14vw, (min-width: 1100px) 15rem, 60vw" />
               </li>
             ))}
           </ul>
-          <ul class="v4-work-list">
-            {c.work.items.map((item) => <li>{item}</li>)}
+          <ul class="v4-point-grid">
+            {cards.map((card) => (
+              <li class="v4-point" style={`--level:${(card.index + 1) / cards.length}`}>
+                <span class:list={["v4-point-cell", card.index === 1 && "is-paused", card.index === 2 && "is-over"]} aria-hidden="true"><span></span></span>
+                <p><strong class="v4-point-lead">{card.lead}</strong>{card.rest}</p>
+              </li>
+            ))}
           </ul>
         </div>
       </section>
@@ -159,15 +181,15 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       <section class="v4-devices" id="devices" aria-labelledby="devices-title">
         <div class="shift-frame">
           <div class="v4-section-head">
-            <h2 class="v4-display v4-h2" id="devices-title">{c.surfacesTitle}</h2>
-            <p class="v4-lede">{c.glance.body}</p>
+            <h2 class="v4-display v4-h2" id="devices-title"><Phrases locale={locale} text={c.surfacesTitle} /></h2>
+            <p class="v4-lede">{c.surfacesSub}</p>
           </div>
           <div class="v4-bento">
             <figure class="v4-tile v4-tile-ipad">
               <div class="v4-ipad">
-                <Picture src={v4Image("ipad", locale, "now")} alt={`iPad: ${c.heroTitle}`} formats={["webp"]} fallbackFormat="webp" widths={[560, 1100]} sizes="(min-width: 1100px) 34rem, 86vw" loading="lazy" decoding="async" />
+                <Picture src={v4Image("ipad", locale, "now")} alt={`iPad: ${c.heroTitle}`} formats={["webp"]} fallbackFormat="webp" widths={[560, 1100]} sizes="(min-width: 1921px) 30vw, (min-width: 1100px) 38rem, 90vw" loading="lazy" decoding="async" />
               </div>
-              <figcaption><h3 class="v4-h3">iPad</h3><p class="v4-small">{c.surfacesSubIpad}</p></figcaption>
+              <figcaption><h3 class="v4-h3">iPad</h3><p class="v4-small">{glance.layouts}</p></figcaption>
             </figure>
             <figure class="v4-tile v4-tile-watch">
               <div class="v4-watch-row">
@@ -177,19 +199,19 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
                 </div>
                 <ul class="v4-watch-states" aria-hidden="true">
                   {watchShots.map((shot) => (
-                    <li><Picture src={v4Image("watch", locale, shot)} alt="" formats={["webp"]} fallbackFormat="webp" widths={[208]} sizes="6rem" loading="lazy" /></li>
+                    <li><Picture src={v4Image("watch", locale, shot)} alt="" formats={["webp"]} fallbackFormat="webp" widths={[208, 416]} sizes="8rem" loading="lazy" /></li>
                   ))}
                 </ul>
               </div>
-              <figcaption><h3 class="v4-h3">{c.watch.heading}</h3><p class="v4-small">{c.watch.body}</p></figcaption>
+              <figcaption><h3 class="v4-h3"><Phrases locale={locale} text={c.watch.heading} /></h3><p class="v4-small">{c.watch.body}</p></figcaption>
             </figure>
             <figure class="v4-tile v4-tile-widgets">
               <div class="v4-widgets" role="img" aria-label={widgetAlt}>
-                <Picture pictureAttributes={{ class: "v4-widget-medium" }} src={v4Image("widgets", locale, "medium")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[655]} sizes="30rem" loading="lazy" />
-                <Picture pictureAttributes={{ class: "v4-widget-small" }} src={v4Image("widgets", locale, "small")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[306]} sizes="14rem" loading="lazy" />
-                <Picture pictureAttributes={{ class: "v4-widget-small" }} src={v4Image("widgets", locale, "week")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[306]} sizes="14rem" loading="lazy" />
+                <Picture pictureAttributes={{ class: "v4-widget-medium" }} src={v4Image("widgets", locale, "medium")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[655]} sizes="(min-width: 1100px) 26rem, 90vw" loading="lazy" />
+                <Picture pictureAttributes={{ class: "v4-widget-small" }} src={v4Image("widgets", locale, "small")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[306]} sizes="(min-width: 1100px) 12rem, 40vw" loading="lazy" />
+                <Picture pictureAttributes={{ class: "v4-widget-small" }} src={v4Image("widgets", locale, "week")} alt="" formats={["webp"]} fallbackFormat="webp" widths={[306]} sizes="(min-width: 1100px) 12rem, 40vw" loading="lazy" />
               </div>
-              <figcaption><h3 class="v4-h3">{c.glance.heading}</h3><p class="v4-small">{c.surfacesSub}</p></figcaption>
+              <figcaption><h3 class="v4-h3"><Phrases locale={locale} text={c.glance.heading} /></h3><p class="v4-small">{glance.widgets}</p></figcaption>
             </figure>
           </div>
         </div>
@@ -202,13 +224,12 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
           <div class="v4-plan-grid">
             <article class="v4-plan v4-plan-free">
               <p class="v4-plan-tag">DoneAt</p>
-              <h3 class="v4-display v4-plan-title">{c.free.heading}</h3>
-              <p class="v4-plan-body">{c.free.body}</p>
-              <p class="v4-plan-body v4-plan-intro">{c.question}</p>
+              <h3 class="v4-display v4-plan-title"><Phrases locale={locale} text={c.free.heading} /></h3>
+              <ul class="v4-plan-list">{free.map((item) => <li>{item}</li>)}</ul>
             </article>
             <article class="v4-plan v4-plan-plus">
               <p class="v4-plan-tag">Plus</p>
-              <h3 class="v4-display v4-plan-title">{stripColon(c.plus.heading)}</h3>
+              <h3 class="v4-display v4-plan-title"><Phrases locale={locale} text={stripColon(c.plus.heading)} /></h3>
               <ul class="v4-plan-list">{c.plus.items.map((item) => <li>{item}</li>)}</ul>
               <p class="v4-plan-billing">{c.billing}</p>
             </article>
@@ -219,7 +240,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       {/* 7 · Your data, your call */}
       <section class="v4-privacy" id="privacy" aria-labelledby="privacy-title">
         <div class="shift-frame v4-privacy-grid">
-          <h2 class="v4-display v4-h2" id="privacy-title">{c.privacy.heading}</h2>
+          <h2 class="v4-display v4-h2" id="privacy-title"><Phrases locale={locale} text={c.privacy.heading} /></h2>
           <div>
             {c.privacy.items.map((line) => <p class="v4-privacy-line">{line}</p>)}
             <a class="v4-text-link" href={privacy}>{t(locale, "privacy")}<span aria-hidden="true">↗</span></a>
@@ -233,7 +254,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
         <div class="shift-frame v4-finale-inner">
           <div class="v4-finale-mark"><BrandMark locale={locale} /></div>
           <p class="v4-badge v4-badge-on-fill"><span class="v4-badge-dot" aria-hidden="true"></span>{launch.badge}</p>
-          <h2 class="v4-display v4-finale-title" id="get-title">{c.tagline}</h2>
+          <h2 class="v4-display v4-finale-title" id="get-title"><Phrases locale={locale} text={c.tagline} /></h2>
           <StoreEntries locale={locale} variant="download" tone="dark" />
           <p class="v4-finale-note">{launch.note}</p>
           <a class="v4-text-link" href={web} target="_blank" rel="noopener noreferrer" data-track="web_timer_open">{t(locale, "webCta")}<span aria-hidden="true">↗</span></a>
@@ -256,5 +277,26 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       io.disconnect();
     }, { threshold: 0.35 });
     io.observe(row);
+  }
+
+  // The level gauge at the page edge: it fills as you scroll and, once the
+  // orange finale is on screen, overtime presses down from the top. With
+  // reduced motion (or no script) it stays at the hero's 71 %.
+  const gauge = document.querySelector<HTMLElement>("[data-gauge]");
+  const finale = document.getElementById("get-doneat");
+  if (gauge && finale && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let queued = false;
+    const update = () => {
+      queued = false;
+      const start = finale.getBoundingClientRect().top + scrollY - innerHeight;
+      const fill = start > 0 ? Math.min(1, Math.max(0, scrollY / start)) : 1;
+      const over = Math.min(1, Math.max(0, (scrollY - start) / Math.max(1, finale.offsetHeight))) * 0.35;
+      gauge.style.setProperty("--p", fill.toFixed(4));
+      gauge.style.setProperty("--o", over.toFixed(4));
+      gauge.classList.toggle("is-over", over > 0);
+    };
+    addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener("resize", update);
+    update();
   }
 </script>

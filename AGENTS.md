@@ -31,7 +31,7 @@ Astro 门厅、英中长文、下载页都已上线。接着改现有工程，�
 
 官网优先把人送到**客户端**，不是网页计时。
 
-- 首页主按钮是「详细了解客户端」（en：Learn more about the apps）→ `/{lang}/download`。该语言已有下载页就进自己的页；还没有文件时链接直接指向 `/en/download`，不 302。不要写成「看电脑版什么样」——下载页手机和电脑都有。
+- 首页主按钮是「看看各平台的 App」（zh-CN／zh-TW；zh-HK「睇吓各平台嘅 App」；en：See the apps）→ `/{lang}/download`。不要写回「详细了解客户端」（2026-12-05 审阅：不通）。该语言已有下载页就进自己的页；还没有文件时链接直接指向 `/en/download`，不 302。不要写成「看电脑版什么样」——下载页手机和电脑都有。
 - 「在浏览器里试试」用次要描边，仍去 `https://off.rainif.com/{lang}`。下载页不要再放这两颗按钮。
 - 商店徽章顺序是 **App Store → Google Play → Microsoft Store**（2026-10-19 Android 上架后加入 Google Play；国内站不显示 Google Play）。顶栏「打开网页版」仍去网页计时。
 - 首页整页（`.shift-page`）不可选中文字；下载 / FAQ / 关于等长文页照常可选。
@@ -76,7 +76,7 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 - 英文门厅：DoneAt + `Know when your time is yours` + Work Shift Countdown。
 - 中文门厅（zh-CN / zh-TW / zh-HK）：DoneAt + 原创品牌句 + 该语功能行。简中「几点下班，心里有数」，台湾「幾點下班，心裡有數」，香港「幾點放工，心裡有數」。不要英文字面直译。
 - 其他门厅：DoneAt + 各语品牌句 + `hall.json` 里的功能行。品牌句要像当地话，不要英文字面直译。功能行仍独立。
-- 首页首屏文字按钮：主按钮「详细了解客户端」进下载页；次按钮「在浏览器里试试」进 `https://off.rainif.com/{lang}`。商店徽章顺序是 **App Store → Google Play → Microsoft Store**。
+- 首页首屏文字按钮：主按钮「看看各平台的 App」进下载页；次按钮「在浏览器里试试」进 `https://off.rainif.com/{lang}`。商店徽章顺序是 **App Store → Google Play → Microsoft Store**。
   - App Store：仓内 `assets/badges/app-store/{black\|white}/{apple-locale}.svg`。浅色页用 black 标，深色页用 white 标。语言映射见 `hall.json`；`hi-IN`、`ar` 回退 `en-us`。链接用 id **`6802803318`**，storefront 跟语言走（简中 `/cn/`）。不要把 listing slug（`下班倒计时` / `off-work-countdown`）写死当品牌。若带 Apple 的 `itscg` / `itsct` / `mttnsubad` 就保留。
   - Google Play：仓内 `assets/badges/google-play/{locale}.png`（Google 官方 PNG，只有深色一版，明暗页通用；各语言透明边不一致，`scripts/fetch-badges.mjs` 只裁透明边，不改图形）。高 40px 与 App Store 标齐平。语言映射见 `hall.json` 的 `googlePlayBadgeLocale`。链接 `https://play.google.com/store/apps/details?id=com.rainif.doneat`，统计事件 `google_play_open`。国内站（`isChina`）不显示。
   - Microsoft Store：官方 badge 脚本 + 仓内 SVG 兜底，链到 `https://apps.microsoft.com/detail/9PM0HJ2PP2LJ`。脚本挂了 SVG 仍可点。不要在徽章下再叠一条重复文字链。
@@ -95,7 +95,7 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 
 - FAQ：保持现有问题骨架；改掉「网页工具、不用下载」；iOS / 桌面是正式用法；不写计时五态。2026-09-25 起（产品仓 `plans/Web/001` §7-3）可以写 3.2.0 已上架的小组件、实时活动 / 灵动岛、免费 Apple Watch、月历排班和节假日。
 - 隐私：品牌 DoneAt；联系邮箱只写 `hello@doneat.app`（已接通）。不要展示 `offwork@rainif.com`。
-- About / How it works / Download：DoneAt；无 GitHub 直装；无网页 vs 桌面对照表。下载页商店徽章 + 手机和电脑演示 + iPhone 功能区（当前为 3.2.0：小组件与实时活动、月历排班与节假日、免费 Apple Watch、倒计时）+ 手机/电脑对照（included / limited / absent）+ 「为何要用原生」。语气不贬网页版。下载页手机用 review clip，不要用首页那套 timer loop。
+- About / How it works / Download：DoneAt；无 GitHub 直装；无网页 vs 桌面对照表。下载页商店徽章 + 手机和电脑演示 + iPhone 功能区（当前为 3.2.0：小组件与实时活动、月历排班与节假日、免费 Apple Watch、倒计时）+ 手机/电脑对照（included / limited / absent）+ 「为何要用原生」。语气不贬网页版。下载页首屏手机自 2026-12-05 起两种状态都是 4.0「现在」画面（见文末 4.0 一节），review 录屏与 timer loop 不再上页。
 - Chrome 扩展（`site.json` 的 `chromeWebStoreUrl`）只在下载页系统要求下方和 GitHub Releases 并列一条文字链接，不做商店徽章、不进首页和平台行。它不是主要收入来源，不要抬高权重。
 - 「返回 / 打开计时」指向 `https://off.rainif.com`，不要在本域绕回。
 - 没有该页文件的语言：门厅链接直接指向已有正文（现为各语自己的页；缺文件时指向 `/en/{page}`），不 302 `/{lang}/{page}`。**不要** 301 到不存在的 URL。hreflang 和 sitemap 只列磁盘上有文件的语言，`x-default` 指向英文页。
@@ -153,10 +153,15 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 
 ## 2026-12-05 4.0 官网（用户批准：风格与 4.0 App 一致，可大改，先上线）
 
-- **开关只有一处**：`site.json` 的 `ios4Live`。`false` = 「4.0 即将到来」：首页与下载页标示即将到来，所有下载按钮仍指向现有商店页（同一个 App id，装的是现有 3.x，4.0 以更新送达）；下载页仍是 3.2 轮播与 review 录屏。`true` = 上架：徽章改为「DoneAt 4.0」，下载页 iPhone 轮播与机位换成 4.0 画面。页面上永远不写日期。逻辑在 `src/lib/v4.ts`。
+- **开关只有一处**：`site.json` 的 `ios4Live`。`false` = 「4.0 即将到来」：首页与下载页标示即将到来，所有下载按钮仍指向现有商店页（同一个 App id，装的是现有 3.x，4.0 以更新送达）；下载页首屏仍放 4.0「现在」画面并挂「4.0 即将到来」，下面的 3.2 轮播标「目前版本 3.2」（`v4CurrentVersion`）。`true` = 上架：徽章改为「DoneAt 4.0」，下载页 iPhone 轮播与机位换成 4.0 画面。页面上永远不写日期。逻辑在 `src/lib/v4.ts`。
 - **文案只取商店**：`src/lib/v4-copy.json` 由 `scripts/v4-copy.mjs` 从产品私有仓的 `app-store-connect/ios/4.0.json`（描述块）、`4.0/screenshot-copy.json` + `media-copy.json`（截图标题）和 `Localizable.xcstrings`（四个页签名）生成，19 语齐全；zh-HK 用 zh-Hant。不要手写功能描述；商店改了就重跑脚本。新增的铬层短句只有 `v4Soon`／`v4Live`／`v4SoonNote`（`locales/chrome.json`）。
 - **素材只用商店假数据截图**：`assets/v4/` 由 `scripts/v4-media.mjs` 从 4.0 商店截图原始拍摄（raw4）生成，19 语 iPhone／iPad／Watch／小组件。不要放任何真实薪资或真实纪录；Watch 截图角落时钟为暂定稿，重拍后重跑脚本。
 - **首页八段**：首屏（徽章 + 「一天，就是一格」+ 4.0 说明 + 两个入口；右侧一格装到 71% 的容器托着「现在」真机画面）→ 一天六种水位（固定示例时刻：空、上升、午休斜纹停住、71%、满格、加班从上方溢出）→ 四个页签（现在／专注／日子／我的）→ 不管你怎么上班（工作地点自动化、休假规划、一天时间线 + 商店条目）→ iPad／Apple Watch／小组件（深色段）→ 免费 vs Plus → 隐私承诺 → 整片橙色「满格，就下班」收尾与商店徽章。
 - **字体**：标题与数字用 Archivo 宽体特粗（`--font-display`，OFL，`public/fonts/archivo/`），对应 App 的 SF Pro Expanded Heavy；正文仍是 Geist；中日韩、阿拉伯、印地、泰文回落系统字体。
-- **动效**：水位加载时倒入、水面 4 秒一个起伏（`OWCWave`）、六格进入视口依次装满。`prefers-reduced-motion: reduce` 时全部静止，没有脚本时直接显示终态。
+- **动效**：水位加载时从约 40% 倒到 71%（不从 0 开始；手机图第一帧就在，只做位移），水面 4 秒一个起伏（`OWCWave`）、六格进入视口依次装满（等待时也已有约 45% 的水）。任何一帧停住都不能是空盒子。`prefers-reduced-motion: reduce` 时全部静止，没有脚本时直接显示终态。
+- **公告条与水位刻度**：页面最上方一条橘色公告条（即将到来：`v4Soon` + `v4SoonNote`；上架：`v4Live`），链到下载页。页面边缘一条直立刻度随捲动从 0 涨满，捲到收尾橘色段时加班色从上方压下；手机改为顶部细横条；减少动态效果或没有脚本时停在 71%。
+- **六格水位的数字**：放在较大那一块的正中（空的部分用 `--ink`，水里用 `--on-fill`，加班用 `--on-overflow`），不得压到午休斜纹或水面。
+- **中日韩大标**：标题经 `Phrases.astro` 在标点后切成不可断的片段，韩文 `keep-all`；桌面首屏中日文字级略小，保证最长片段不折行。新增大标一律用它。
+- **不管你怎么上班**：八条商店文案做成八张小卡，粗体是该条第一句的第一个分句（冒号优先、其次逗号），后面接同一句其余部分；不改写、不新增。免费卡条列的七项是商店「免费」段落的原文片段（`src/lib/v4.ts` `FREE`，构建时校验必须是子字符串）。
+- **装置区图说**：段落导读用 `surfacesSub`；iPad 卡用 glance 段落第二句（版面），小组件卡用第一句（小组件）。
 

@@ -23,6 +23,9 @@ for (const locale of hall.locales) {
   assert(existsSync(file), `${locale}: hall built`);
   const html = readFileSync(file, "utf8");
   const text = visibleText(html);
+  // Headlines are split into phrase spans; compare without whitespace too.
+  const flat = text.replace(/\s+/g, "");
+  const has = (value) => text.includes(value) || flat.includes(value.replace(/\s+/g, ""));
   const c = copy[locale];
   const ui = chrome.ui[locale];
   assert(c, `${locale}: 4.0 copy exists`);
@@ -37,9 +40,17 @@ for (const locale of hall.locales) {
   assert(text.includes(c.carryOver), `${locale}: carry-over line`);
 
   // Store copy, verbatim.
-  for (const value of [c.heroTitle, c.heroSub, c.tagline, c.free.heading, c.privacy.heading, c.work.heading, c.surfacesTitle, c.watch.heading, c.glance.heading, c.tabs.now, c.tabs.focus, c.tabs.days, c.tabs.me, ...c.plus.items, ...c.work.items]) {
-    assert(text.includes(value), `${locale}: store copy "${value.slice(0, 40)}"`);
+  for (const value of [c.heroTitle, c.heroSub, c.tagline, c.free.heading, c.privacy.heading, c.work.heading, c.surfacesTitle, c.watch.heading, c.glance.heading, c.tabs.now, c.tabs.focus, c.tabs.days, c.tabs.me, c.surfacesSub, ...c.plus.items]) {
+    assert(has(value), `${locale}: store copy "${value.slice(0, 40)}"`);
   }
+
+  // Every "however you work" point is a card that opens with the store's own words.
+  for (const item of c.work.items) {
+    const opening = item.slice(0, 8);
+    assert(has(opening), `${locale}: work card "${opening}"`);
+  }
+  // Announcement bar at the top of the page, before the header.
+  assert(html.indexOf('class="v4-announce"') > -1 && html.indexOf('class="v4-announce"') < html.indexOf("<header"), `${locale}: announcement bar first`);
 
   // No empty strings, key names or undefined leaking into the page.
   assert(!/\bundefined\b|\bnull\b|\[object Object\]/.test(text), `${locale}: no undefined/null`);

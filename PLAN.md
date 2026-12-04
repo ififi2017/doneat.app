@@ -420,6 +420,8 @@
 - [x] `site.json` `ios4Live` 一处切换「4.0 即将到来」与正式上架；两种状态都在浏览器实测。
 - [x] 首页文案全部取自 4.0 商店文案（`scripts/v4-copy.mjs`），素材取自 4.0 商店截图假数据（`scripts/v4-media.mjs`），19 语。
 - [x] 移除首屏实时卡片、滚动场景脚本与首页 Android 机位（`LiveShiftCard`、`home-scenes`、`home-story`、`AndroidHero`、`canvas-confetti`）。
+- [x] 2026-12-05 第一轮审阅修改：深色水位数字、午休斜纹、中日韩断行、主按钮文案、手机首屏、起始状态、收尾平台字色、装置区图说、手机语言短名、公告条、水位刻度、八张小卡、免费条列、iPad／Watch 放大、下载页 4.0 首屏、手机间距。
+- [ ] 「我的」页签配图：4.0 商店截图没有「我的」或人生页，暂用排班月曆；补拍后替换。
 - [ ] 4.0 上架当天把 `ios4Live` 改为 `true`；Watch 截图重拍后重跑 `scripts/v4-media.mjs`。
 - [ ] th、ar、hi-IN、mr-IN、vi 的 4.0 商店文案尚未经母语者审阅（随商店文案一起）。
 
