@@ -104,50 +104,58 @@
 
 /* ---------- Badge: 4.0 coming soon / new ---------- */
 .v4-badge {
+  --ball-ring: var(--ink);
+  --ball-water: var(--fill);
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.5rem;
   margin: 0 0 1.5rem;
-  padding: 0.55rem 1.15rem 0.55rem 0.85rem;
+  /* The icon sits as far from the pill's start edge as from its top and bottom. */
+  padding-block: 0.55rem;
+  padding-inline: 0.55rem 1.15rem;
   border: 2px solid var(--ink);
   border-radius: 999px;
   font-size: 1.08rem;
   font-weight: 750;
   line-height: 1.2;
 }
-.v4-badge-dot {
-  position: relative;
-  width: 0.85rem;
-  height: 0.85rem;
+/* A small water ball, like the app's Now ball: a clean ring, a gap, then water. */
+.v4-badge-ball {
+  display: block;
+  width: 1.2em;
+  height: 1.2em;
   flex: none;
-  border-radius: 999px;
-  background: var(--fill);
-  overflow: hidden;
-  box-shadow: inset 0 0 0 1.5px var(--ink);
+  overflow: visible;
 }
-/* Coming soon: the dot is a container still filling. */
-[data-launch="soon"] .v4-badge-dot::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--paper);
-  box-shadow: inset 0 0 0 1.5px var(--ink);
-  clip-path: inset(0 0 55% 0);
+.v4-badge-ring {
+  stroke: var(--ball-ring);
+}
+.v4-badge-water {
+  fill: var(--ball-water);
+}
+/* Coming soon: the surface drifts sideways one wavelength, end to start. */
+.v4-badge-wave {
+  animation: v4-badge-wave 6s linear infinite;
+}
+@keyframes v4-badge-wave {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 20px 0;
+  }
 }
 .v4-badge-on-fill {
+  --ball-ring: var(--color-plum);
+  --ball-water: var(--color-plum);
   border-color: var(--color-plum);
   color: var(--color-plum);
-}
-.v4-badge-on-fill .v4-badge-dot {
-  background: var(--color-plum);
-}
-[data-launch="soon"] .v4-badge-on-fill .v4-badge-dot::after {
-  background: transparent;
-  box-shadow: inset 0 0 0 1.5px var(--color-plum);
 }
 
 /* ---------- Announcement bar ---------- */
 .v4-announce {
+  --ball-ring: var(--on-fill);
+  --ball-water: var(--on-fill);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -160,14 +168,6 @@
   line-height: 1.35;
   text-align: center;
   text-decoration: none;
-}
-.v4-announce .v4-badge-dot {
-  box-shadow: inset 0 0 0 1.5px var(--on-fill);
-  background: var(--on-fill);
-}
-[data-launch="soon"] .v4-announce .v4-badge-dot::after {
-  background: var(--fill);
-  box-shadow: inset 0 0 0 1.5px var(--on-fill);
 }
 .v4-announce strong {
   font-weight: 800;

@@ -1,5 +1,6 @@
 ---
 import { Picture } from "astro:assets";
+import BadgeBall from "../../components/BadgeBall.astro";
 import BrandMark from "../../components/BrandMark.astro";
 import Phrases from "../../components/Phrases.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
@@ -65,7 +66,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
 <BaseLayout locale={locale} title={homeTitle(locale)} description={description} path={`/${locale}`} hreflangKind="hall" jsonLd={homeJsonLd({ locale, description })} trackPage="hall_view">
   <div class="v4-page" data-launch={ios4Live ? "live" : "soon"}>
     <a class="v4-announce" href={download} data-track="download_page_open">
-      <span class="v4-badge-dot" aria-hidden="true"></span>
+      <BadgeBall id="announce" />
       <strong>{launch.badge}</strong>{!ios4Live && <span class="v4-announce-note">{t(locale, "v4SoonNote")}</span>}
       <span class="v4-announce-arrow" aria-hidden="true">→</span>
     </a>
@@ -76,7 +77,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       <section class="v4-hero" aria-labelledby="v4-title">
         <div class="shift-frame v4-hero-grid">
           <div class="v4-hero-copy">
-            <p class="v4-badge"><span class="v4-badge-dot" aria-hidden="true"></span>{launch.badge}</p>
+            <p class="v4-badge"><BadgeBall id="hero" />{launch.badge}</p>
             <h1 class="v4-display v4-hero-title" id="v4-title"><Phrases locale={locale} text={stripVersion(c.fill.heading)} /></h1>
             <p class="v4-lede">{c.fill.body}</p>
             <div class="v4-actions">
@@ -253,7 +254,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
         <div class="v4-finale-wave" aria-hidden="true"><svg class="v4-wave" viewBox="0 0 2400 24" preserveAspectRatio="none"><path d="M0 12 Q 75 0 150 12 T 300 12 T 450 12 T 600 12 T 750 12 T 900 12 T 1050 12 T 1200 12 T 1350 12 T 1500 12 T 1650 12 T 1800 12 T 1950 12 T 2100 12 T 2250 12 T 2400 12 V 24 H 0 Z" /></svg></div>
         <div class="shift-frame v4-finale-inner">
           <div class="v4-finale-mark"><BrandMark locale={locale} /></div>
-          <p class="v4-badge v4-badge-on-fill"><span class="v4-badge-dot" aria-hidden="true"></span>{launch.badge}</p>
+          <p class="v4-badge v4-badge-on-fill"><BadgeBall id="finale" />{launch.badge}</p>
           <h2 class="v4-display v4-finale-title" id="get-title"><Phrases locale={locale} text={c.tagline} /></h2>
           <StoreEntries locale={locale} variant="download" tone="dark" />
           <p class="v4-finale-note">{launch.note}</p>
