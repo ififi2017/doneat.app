@@ -434,6 +434,38 @@
   letter-spacing: -0.03408em;
   white-space: nowrap;
 }
+/*
+ * On Apple devices the app's own face: the system font at 130 % width and
+ * 860 weight matches the capture glyph for glyph (round colon dots
+ * included). Sized and placed on its own ink: 0.0683em in, 0.157em down.
+ * The drop is a translate, not top: Chrome snaps a top offset to whole
+ * pixels, and the small remainder splits the difference between Chrome
+ * and Safari line boxes (under a pixel apart).
+ */
+.v4-live.is-sf .v4-live-time {
+  top: 0;
+  left: -0.0683em;
+  translate: 0 calc(-0.157em + var(--pw) * 0.0025);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: calc(var(--pw) * 0.17875);
+  font-stretch: 130%;
+  font-weight: 860;
+  /* Safari would swap in the raised time colon; the app uses the plain one. */
+  font-variant-ligatures: no-contextual;
+  letter-spacing: -0.027em;
+}
+/* The Arabic capture's digits run a little larger with a narrower colon. */
+.v4-live.is-sf:lang(ar) .v4-live-time {
+  font-size: calc(var(--pw) * 0.1809);
+  letter-spacing: -0.035em;
+}
+/* Measures whether the system face widens (see the hero script). */
+.v4-live-probe {
+  position: absolute;
+  visibility: hidden;
+  font: 860 100px system-ui, -apple-system, sans-serif;
+  white-space: nowrap;
+}
 /* Movement only: the phone is fully drawn from the first frame. */
 @keyframes v4-rise {
   from {

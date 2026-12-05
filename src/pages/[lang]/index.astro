@@ -360,7 +360,26 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
     for (const animation of document.getAnimations()) {
       if (animation instanceof CSSAnimation && animation.animationName === "v4-sea") animation.startTime = 0;
     }
-    const show = () => live.classList.add("is-ready");
+    // Apple devices set the digits in the system face at its expanded width,
+    // as the app does. Where that face does not widen (older systems), the
+    // digits stay in Archivo rather than fall back to narrow system text.
+    // Measured once the picture is up, so it stays off the first paint.
+    const face = () => {
+      if (!/Mac|iPhone|iPad|iPod/.test(navigator.platform)) return;
+      const probe = document.createElement("span");
+      probe.className = "v4-live-probe";
+      probe.textContent = "2:18:00";
+      live.append(probe);
+      const narrow = probe.offsetWidth;
+      probe.style.fontStretch = "130%";
+      const wide = probe.offsetWidth;
+      probe.remove();
+      if (wide > narrow * 1.12) live.classList.add("is-sf");
+    };
+    const show = () => {
+      face();
+      live.classList.add("is-ready");
+    };
     if (shot.complete && shot.naturalWidth) shot.decode().then(show, show);
     else shot.addEventListener("load", () => shot.decode().then(show, show), { once: true });
 
