@@ -1,0 +1,32 @@
+---
+// The 4.0 badge icon: a small water ball, like the app's Now ball. Coming
+// soon it is about six tenths full with a slow wave; live it is full.
+// Colours come from --ball-ring and --ball-water on the parent.
+import { ios4Live } from "../lib/v4";
+
+interface Props {
+  id: string;
+}
+
+const clip = `v4-ball-clip-${Astro.props.id}`;
+---
+
+<svg class="v4-badge-ball" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+  {
+    ios4Live ? (
+      <circle class="v4-badge-water" cx="10" cy="10" r="7" />
+    ) : (
+      <>
+        <defs>
+          <clipPath id={clip}>
+            <circle cx="10" cy="10" r="7" />
+          </clipPath>
+        </defs>
+        <g clip-path={`url(#${clip})`}>
+          <path class="v4-badge-water v4-badge-wave" d="M-20 9 Q-15 6.5 -10 9 T0 9 T10 9 T20 9 T30 9 T40 9 V20 H-20 Z" />
+        </g>
+      </>
+    )
+  }
+  <circle class="v4-badge-ring" cx="10" cy="10" r="8.5" fill="none" stroke-width="1.75" />
+</svg>

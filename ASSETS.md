@@ -9,7 +9,7 @@ is claimed. Code, documentation and ordinary layout/color code remain MIT.
 | --- | --- |
 | Open Day brand and app icon | SVG artwork in `assets/brand/` |
 | Favicon, app icons and social artwork | `assets/icons/`, `public/favicon.ico`, `public/favicon.svg` |
-| Product screenshots and recordings | image/video files in `assets/device/`, `assets/device/web/`, `assets/product/`, `assets/showcase/`, `assets/desktop-demo/` (excluding third-party frames) |
+| Product screenshots and recordings | image/video files in `assets/device/`, `assets/device/web/`, `assets/product/`, `assets/showcase/`, `assets/desktop-demo/`, `assets/v4/` (excluding third-party frames) |
 | Embedded Open Day logo | the logo SVG drawing data in `src/components/BrandMark.astro`; its interaction/animation code remains MIT |
 
 All rights reserved for this artwork except the permissions in

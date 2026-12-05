@@ -5,6 +5,7 @@
   "officialSiteUrl": "https://doneat.app",
   "chinaSiteUrl": "https://doneat.com.cn",
   "chinaSiteLive": true,
+  "ios4Live": false,
   "supportEmail": "hello@doneat.app",
   "githubUrl": "https://github.com/ififi2017/Off-Work-Countdown",
   "githubReleasesUrl": "https://github.com/ififi2017/Off-Work-Countdown/releases/latest",
@@ -24,14 +25,14 @@
   "microsoftStoreUrl": "https://apps.microsoft.com/detail/9PM0HJ2PP2LJ",
   "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/bepmkflijihfjodllcjogafffdcjabcf",
   "colors": {
-    "orange": "#F45A1E",
-    "orangeBright": "#FF9A45",
-    "orangeDeep": "#F05218",
+    "orange": "#F97316",
+    "orangeBright": "#FB923C",
+    "orangeDeep": "#EA580C",
     "orangeInk": "#C2410C",
     "cream": "#FFF1D8",
-    "plum": "#30202C",
-    "eveningStart": "#44313E",
-    "eveningEnd": "#171318",
-    "paper": "#FBF6EE"
+    "plum": "#2B1935",
+    "eveningStart": "#3A2546",
+    "eveningEnd": "#160D1C",
+    "paper": "#FFF1D8"
   }
 }

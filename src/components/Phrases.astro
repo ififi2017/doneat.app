@@ -1,0 +1,20 @@
+---
+/**
+ * A headline that only breaks between phrases in Chinese and Japanese
+ * (after its punctuation), so "一天，就是一格" never ends a line on "就".
+ * Each phrase is an inline block: it wraps inside only when it alone is
+ * wider than the line. Other scripts render the text unchanged.
+ */
+import type { HallLocale } from "../lib/config";
+import { phrases } from "../lib/v4";
+
+interface Props {
+  locale: HallLocale;
+  text: string;
+}
+
+const { locale, text } = Astro.props;
+const parts = phrases(locale, text);
+---
+
+{parts.length > 1 ? parts.map((part) => <span class="v4-phrase">{part}</span>) : text}

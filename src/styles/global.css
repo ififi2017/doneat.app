@@ -12,18 +12,26 @@
 }
 
 @theme {
-  --color-orange: #f45a1e;
-  --color-orange-bright: #ff9a45;
-  --color-orange-deep: #f05218;
+  /* DoneAt 4.0 "Fill" palette (product OWCPalette): cream is empty, orange
+     is filled, plum is ink and night. */
+  --color-orange: #f97316;
+  --color-orange-bright: #fb923c;
+  --color-orange-deep: #ea580c;
   --color-orange-ink: #c2410c;
   --color-cream: #fff1d8;
-  --color-plum: #30202c;
-  --color-evening-start: #44313e;
-  --color-evening-end: #171318;
+  --color-plum: #2b1935;
+  --color-evening-start: #3a2546;
+  --color-evening-end: #160d1c;
   --font-sans:
     "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC",
     "Hiragino Sans GB", "Noto Sans SC", "Noto Sans", "Noto Sans Arabic",
     "Helvetica Neue", Arial, sans-serif;
+  /* 4.0's numbers and headlines: an expanded heavy face, as SF Pro Expanded
+     Heavy in the app. Other scripts fall back to the system's heavy faces. */
+  --font-display:
+    "Archivo", "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Noto Sans",
+    "Noto Sans Arabic", "Helvetica Neue", Arial, sans-serif;
 }
 
 /* Geist is the product's Web/Desktop face; CJK, Arabic and Indic text fall
@@ -36,25 +44,60 @@
   font-display: swap;
 }
 
+/* Archivo (OFL, public/licenses/archivo-ofl.txt): width and weight axes,
+   so headlines can run at the app's expanded heavy setting. */
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo/archivo-latin-standard-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo/archivo-latin-ext-standard-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo/archivo-vietnamese-standard-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
 /* One palette and one outer grid for the hall, downloads, navigation and footer. */
 :root {
   --site-width: 94rem;
   --site-gutter: clamp(1.25rem, 5vw, 5rem);
-  /* Brand palette (plan 008): orange, cream and plum. Light pages sit on a
-     warm paper; evening scenes use a plum gradient rather than black. */
-  --paper: #fbf6ee;
-  --surface: #f5eadb;
+  /* DoneAt 4.0 roles (product OWCPalette): the page is cream, ink is plum,
+     orange is only ever a fill or a mark. Dark swaps cream and plum and
+     steps the orange down one. */
+  --paper: var(--color-cream);
+  --surface: #f8e4c2;
   --ink: var(--color-plum);
-  --muted: #6b5864;
-  --rule: #e3d5c6;
+  --muted: #5c4a57;
+  --rule: color-mix(in srgb, var(--color-plum) 22%, var(--color-cream));
   --accent: var(--color-orange-ink);
-  --evening: linear-gradient(180deg, #3d2a38 0%, #2d1f2a 55%, #231820 100%);
-  --night-surface: #231820;
+  --fill: var(--color-orange);
+  --on-fill: var(--color-plum);
+  --overflow: var(--color-plum);
+  --on-overflow: var(--color-cream);
+  --evening: linear-gradient(180deg, #2b1935 0%, #1e1226 55%, #160d1c 100%);
+  --night-surface: #21142a;
   --night-ink: var(--color-cream);
-  --night-muted: #d3bfc9;
-  --night-rule: #54404d;
-  --tile: #fffaf2;
+  --night-muted: #c9b9cc;
+  --night-rule: #4a3456;
+  --tile: #fff9ef;
   --font-product: var(--font-sans);
+  /* Card 22 pt, control 14 pt, capsule actions 52 pt high (OWCDesign). */
+  --radius-card: 1.375rem;
+  --radius-control: 0.875rem;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
@@ -88,12 +131,14 @@ body {
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: var(--color-evening-end);
-    --surface: #241b22;
+    --surface: #21142a;
     --ink: var(--color-cream);
-    --muted: #d3bfc9;
-    --rule: #4a3a45;
+    --muted: #c9b9cc;
+    --rule: color-mix(in srgb, var(--color-cream) 20%, var(--color-evening-end));
     --accent: var(--color-orange-bright);
-    --tile: #2c2128;
+    --fill: #ea6a12;
+    --overflow: #6e4a86;
+    --tile: #3a2546;
   }
 }
 :where(a, button, summary, [tabindex]):focus-visible {
@@ -101,7 +146,7 @@ body {
   outline-offset: 5px;
 }
 :where(button, a, summary) {
-  -webkit-tap-highlight-color: #f45a1e33;
+  -webkit-tap-highlight-color: #f9731633;
 }
 #content,
 [id] {
@@ -112,12 +157,12 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  min-height: 2.875rem;
-  padding: 0.7rem 1.4rem;
-  border: 1px solid transparent;
+  min-height: 3.25rem;
+  padding: 0.75rem 1.6rem;
+  border: 1.5px solid transparent;
   border-radius: 999px;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: 1rem;
+  font-weight: 600;
   line-height: 1.3;
   text-decoration: none;
   transition:
@@ -131,7 +176,7 @@ body {
   color: var(--paper);
 }
 .btn-secondary {
-  border-color: var(--rule);
+  border-color: var(--ink);
   color: var(--ink);
 }
 .btn-primary::after {
@@ -424,9 +469,11 @@ body {
 }
 .article-title {
   margin: 0;
-  font-size: clamp(2.4rem, 5vw, 4.5rem);
-  font-weight: 550;
-  letter-spacing: -0.045em;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.6vw, 4.2rem);
+  font-weight: 850;
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
   line-height: 1.15;
   text-wrap: balance;
   hyphens: auto;
@@ -449,8 +496,10 @@ body {
 }
 .article-block-title {
   margin: 0;
-  font-size: clamp(1.6rem, 3vw, 2.5rem);
-  font-weight: 550;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2.35rem);
+  font-weight: 800;
+  font-stretch: 112%;
   line-height: 1.22;
   letter-spacing: -0.035em;
   text-wrap: balance;
@@ -575,7 +624,7 @@ body {
 }
 .download-page .article-title {
   max-width: 9.5em;
-  font-size: clamp(3rem, 5.5vw, 5rem);
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
   line-height: 1.04;
 }
 :lang(zh) .download-page .article-title {
@@ -584,6 +633,28 @@ body {
 .download-stores {
   border-top: 1px solid var(--rule);
   padding-top: 1.5rem;
+}
+/* 4.0 launch line above the store badges (site.json ios4Live). */
+.download-launch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.download-launch-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--on-fill);
+  font-weight: 700;
+}
+.download-v4-phone {
+  width: min(100%, 17rem);
+  margin-inline: auto;
 }
 .download-device {
   width: 100%;
@@ -600,8 +671,36 @@ body {
   width: 17rem;
   max-width: 100%;
 }
-.download-device > .media-control {
+.download-device {
+  position: relative;
+}
+/* "4.0 coming soon" / "New: DoneAt 4.0" hung beside the 4.0 phone. */
+.download-device-tag {
+  position: absolute;
+  top: clamp(1rem, 2.5vw, 1.75rem);
+  inset-inline-start: clamp(1rem, 2.5vw, 1.75rem);
+  margin: 0;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--on-fill);
+  font-size: 0.9rem;
+  font-weight: 750;
+  line-height: 1.2;
+}
+.desktop-section > .media-control {
   margin-top: 1.2rem;
+}
+/* Before launch the 3.2 tour is labelled with its version. */
+.tour-version {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.2rem 0.7rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
 }
 .download-index {
   display: flex;
@@ -775,7 +874,7 @@ body {
     font-size: 0.78rem;
   }
   .download-page .article-title {
-    font-size: 3rem;
+    font-size: 2.5rem;
   }
   .native-perks {
     grid-template-columns: minmax(0, 1fr);

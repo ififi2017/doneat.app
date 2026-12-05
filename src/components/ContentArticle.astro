@@ -1,8 +1,8 @@
 ---
-import DeviceHero from "./DeviceHero.astro";
 import MainlandAndroidEntry from "./MainlandAndroidEntry.astro";
-import MediaControls from "./MediaControls.astro";
 import DownloadShowcase from "./DownloadShowcase.astro";
+import V4Phone from "./V4Phone.astro";
+import { ios4Live, launchCopy, v4Copy } from "../lib/v4";
 import SiteFooter from "./SiteFooter.astro";
 import SiteHeader from "./SiteHeader.astro";
 import StoreEntries from "./StoreEntries.astro";
@@ -84,6 +84,8 @@ const otherDownloads = [
 ].filter((item) => item !== null);
 
 const showcase = downloadShowcaseCopy(locale);
+const launch = launchCopy(locale);
+const v4 = v4Copy(locale);
 const jsonLd = isFaq
   ? faqGraphJsonLd(parseFaqMarkdown(entry.body ?? ""), {
       locale,
@@ -149,6 +151,10 @@ const jsonLd = isFaq
           {
             isDownload ? (
               <div class="download-stores" id="get-app">
+                <p class="download-launch" data-launch={ios4Live ? "live" : "soon"}>
+                  <span class="download-launch-badge">{launch.badge}</span>
+                  <span>{launch.note}</span>
+                </p>
                 <StoreEntries locale={locale} variant="download" />
               </div>
             ) : null
@@ -157,13 +163,9 @@ const jsonLd = isFaq
         {
           isDownload ? (
             <div class="download-device">
-              <DeviceHero
-                locale={locale}
-                clip="review"
-                priority
-                alt={showcase.reviewAlt}
-              />
-              <MediaControls locale={locale} />
+              {/* Both states show the 4.0 Now screen; before launch it carries the coming-soon tag. */}
+              <V4Phone locale={locale} shot="now" priority alt={`${v4.heroTitle} ${v4.heroSub}`} class="download-v4-phone" sizes="(min-width: 880px) 17rem, 70vw" />
+              <p class="download-device-tag" data-launch={ios4Live ? "live" : "soon"}>{launch.badge}</p>
             </div>
           ) : null
         }

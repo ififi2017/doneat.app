@@ -2,6 +2,7 @@
 import {
   HALL_LOCALES,
   localeNames,
+  localeShortNames,
   publishedLocalesFor,
   t,
   type ContentPage,
@@ -29,7 +30,7 @@ function hrefFor(code: string): string {
     class="locale-switch-summary"
     aria-label={t(locale, "language")}
   >
-    <span class="locale-switch-current" lang={locale}>{localeNames[locale]}</span>
+    <span class="locale-switch-current" lang={locale}><span class="locale-switch-full">{localeNames[locale]}</span><span class="locale-switch-short">{localeShortNames[locale]}</span></span>
     <svg
       class="locale-switch-chevron"
       width="12"
@@ -101,6 +102,19 @@ function hrefFor(code: string): string {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+  }
+
+  .locale-switch-short {
+    display: none;
+  }
+
+  @media (max-width: 639px) {
+    .locale-switch-full {
+      display: none;
+    }
+    .locale-switch-short {
+      display: inline;
+    }
   }
 
   .locale-switch-chevron {
