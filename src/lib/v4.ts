@@ -142,3 +142,34 @@ function splitWorkCard(locale: HallLocale, item: string): { lead: string; rest: 
   const end = second ? item.indexOf(second, first.length) + second.length : first.length;
   return { lead: first, rest: item.slice(first.length, end) };
 }
+
+/**
+ * Where the hero phone's live layer sits on each "now" capture (720 × 1565
+ * pixels, measured from assets/v4/iphone/{locale}/now.webp). The water line
+ * is the same in every capture; the countdown and the level marker sit a
+ * few pixels apart from one language to the next, and Arabic mirrors the
+ * marker to the left.
+ */
+export interface LiveNow {
+  /** Countdown ink box: start x, top y, end x, bottom y. */
+  digits: [number, number, number, number];
+  /** Level marker centre. */
+  mark: [number, number];
+}
+
+export const LIVE_NOW_SIZE = [720, 1565] as const;
+/** Mean of the water line in every capture. */
+export const LIVE_NOW_WATER = 450;
+
+const LIVE_MARK_Y: Record<HallLocale, number> = {
+  ar: 450, de: 451.5, en: 452.5, es: 452, fr: 452.5, "hi-IN": 447.5, id: 452.5, it: 450, ja: 449, ko: 452.5,
+  "mr-IN": 448, pt: 450.5, ru: 451.5, th: 452.5, tr: 447.5, vi: 448.5, "zh-CN": 450.5, "zh-HK": 447.5, "zh-TW": 447.5,
+};
+const LIVE_DIGIT_TOP: Partial<Record<HallLocale, number>> = { vi: 302, "hi-IN": 304, "mr-IN": 304, th: 304, ar: 303 };
+
+export function liveNow(locale: HallLocale): LiveNow {
+  const top = LIVE_DIGIT_TOP[locale] ?? 298;
+  const markY = LIVE_MARK_Y[locale];
+  if (locale === "ar") return { digits: [46.5, top, 680.5, top + 106], mark: [55.5, markY] };
+  return { digits: [46.5, top, 681.5, top + 104], mark: [664.5, markY] };
+}

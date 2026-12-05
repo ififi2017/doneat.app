@@ -301,8 +301,26 @@
   font-size: 0.9rem;
   line-height: 1.55;
 }
+/*
+ * One body of water: the container's surface and the phone's live surface are
+ * the same wave. The container's level is set from the phone's own water line
+ * (450 of the capture's 1565 rows), so the line runs through the phone, which
+ * only masks a short piece of it with its bezel.
+ *   --pw          phone width
+ *   --phone-top   phone top inside the stage
+ *   --cell-top    container top inside the stage
+ *   --surface     the water line inside the container, from its padding box top
+ */
 .v4-hero-stage {
+  --pw: min(68cqi, 21rem, 34vh);
+  --phone-top: 2rem;
+  --cell-top: calc(0.06 * (var(--pw) * 2.040816 + 4rem));
+  /* Frame top inset (2.2 % of its height) + 450 rows of the capture at screen width. */
+  --surface: calc(var(--phone-top) + var(--pw) * 0.606122 - var(--cell-top) - 2px);
+  --wave-len: 23cqi;
+  --wave-h: 0.75rem;
   position: relative;
+  container-type: inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   place-items: center;
@@ -311,16 +329,142 @@
 .v4-cell-hero {
   position: absolute;
   inset: 6% 4%;
+  /* A whole pixel: browsers round 2.5px differently, and the level above is measured past it. */
+  border-width: 2px;
   border-radius: 2.75rem;
 }
-.v4-cell-hero .v4-water {
+/* The capture's own orange in both schemes, so the water reads as one body through the phone. */
+.v4-hero-water {
+  background: #f87315;
+  height: calc(100% - var(--surface) - var(--wave-h) / 2 + 1px);
   animation: v4-pour 1.6s var(--ease-out) 0.15s both;
+}
+/* Twelve wavelengths from the stage's centre line, both ways; one wavelength a second. */
+.v4-sea {
+  position: absolute;
+  left: calc(50% - 6 * var(--wave-len));
+  width: calc(12 * var(--wave-len));
+  height: var(--wave-h);
+  fill: var(--fill);
+  animation: v4-sea 1s linear infinite;
+}
+.v4-hero-water .v4-sea {
+  bottom: calc(100% - 1px);
+  fill: #f87315;
+}
+@keyframes v4-sea {
+  to {
+    transform: translateX(calc(-1 * var(--wave-len)));
+  }
 }
 .v4-hero-phone {
   position: relative;
-  width: min(68%, 21rem, 34vh);
+  width: var(--pw);
   margin-block: 2rem;
   animation: v4-rise 1.1s var(--ease-out) 0.25s both;
+}
+
+/*
+ * The phone's live layer, over the "now" capture: its own water band (the
+ * capture's orange and paper, so it meets the picture without a seam), the
+ * level marker, and the countdown. Hidden until the script has the picture
+ * on screen; without scripts the capture shows as it is.
+ */
+.v4-live {
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 720 / 1565;
+  visibility: hidden;
+  pointer-events: none;
+}
+.v4-live.is-ready {
+  visibility: visible;
+}
+.v4-live-band {
+  position: absolute;
+  inset-inline: 0;
+  top: var(--live-band-top);
+  height: var(--live-band-height);
+  overflow: hidden;
+  /* Paper down to the wave's troughs, then the capture's orange. */
+  background: linear-gradient(to bottom, #fff1d8 calc(var(--live-water) + var(--wave-h) / 2 - 1px), #f87315 0);
+}
+.v4-live-sea {
+  top: calc(var(--live-water) - var(--wave-h) / 2);
+  fill: #f87315;
+}
+/* The level marker, in the capture's pixels: 39.5 across, a 5.5 ring. */
+.v4-live-mark {
+  position: absolute;
+  left: var(--live-mark-x);
+  top: var(--live-mark-y);
+  width: 5.4861%;
+  translate: -50% -50%;
+  overflow: visible;
+  fill: #f87315;
+  stroke: #2b1935;
+  stroke-width: 5.5;
+}
+.v4-live-digits {
+  position: absolute;
+  left: var(--live-digits-x);
+  top: var(--live-digits-y);
+  width: var(--live-digits-w);
+  height: var(--live-digits-h);
+  background: #fff1d8;
+  box-shadow: 0 0 0 calc(var(--pw) * 0.006) #fff1d8;
+}
+/*
+ * Archivo at 125 % width and 800 weight, sized so its ink matches the
+ * capture's 2:18:00 (105 of 720 px tall, 636 wide, about as dark): the ink
+ * starts 0.05em in and 0.135em down, and tighter tracking brings the width in.
+ */
+.v4-live-time {
+  position: absolute;
+  left: -0.05em;
+  /* Plus 2.5 capture pixels: where the glyphs land in a 1em line box. */
+  top: calc(-0.135em + var(--pw) * 0.00312);
+  color: #2b1935;
+  font-family: var(--font-display);
+  font-size: calc(var(--pw) * 0.18444);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.03408em;
+  white-space: nowrap;
+}
+/*
+ * On Apple devices the app's own face: the system font at 130 % width and
+ * 860 weight matches the capture glyph for glyph (round colon dots
+ * included). Sized and placed on its own ink: 0.0683em in, 0.157em down.
+ * The drop is a translate, not top: Chrome snaps a top offset to whole
+ * pixels, and the small remainder splits the difference between Chrome
+ * and Safari line boxes (under a pixel apart).
+ */
+.v4-live.is-sf .v4-live-time {
+  top: 0;
+  left: -0.0683em;
+  translate: 0 calc(-0.157em + var(--pw) * 0.0025);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: calc(var(--pw) * 0.17875);
+  font-stretch: 130%;
+  font-weight: 860;
+  /* Safari would swap in the raised time colon; the app uses the plain one. */
+  font-variant-ligatures: no-contextual;
+  letter-spacing: -0.027em;
+}
+/* The Arabic capture's digits run a little larger with a narrower colon. */
+.v4-live.is-sf:lang(ar) .v4-live-time {
+  font-size: calc(var(--pw) * 0.1809);
+  letter-spacing: -0.035em;
+}
+/* Measures whether the system face widens (see the hero script). */
+.v4-live-probe {
+  position: absolute;
+  visibility: hidden;
+  font: 860 100px system-ui, -apple-system, sans-serif;
+  white-space: nowrap;
 }
 /* Movement only: the phone is fully drawn from the first frame. */
 @keyframes v4-rise {
@@ -949,12 +1093,17 @@
     border-radius: 2rem;
     place-items: start center;
   }
+  .v4-hero-stage {
+    --pw: min(56vw, 15rem);
+    --phone-top: 1.25rem;
+    --cell-top: 0px;
+    --wave-len: 25cqi;
+  }
   .v4-cell-hero {
     inset: 0;
     border-radius: 2rem;
   }
   .v4-hero-phone {
-    width: min(56vw, 15rem);
     margin-block: 1.25rem 0;
   }
   .v4-hero .v4-actions {

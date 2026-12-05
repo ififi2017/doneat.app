@@ -5,7 +5,8 @@
 import { Picture } from "astro:assets";
 import frameOrange from "../../assets/device/frames/iphone-17-pro-max-cosmic-orange.png";
 import type { HallLocale } from "../lib/config";
-import { v4Image } from "../lib/v4";
+import { LIVE_NOW_SIZE, LIVE_NOW_WATER, liveNow, v4Image } from "../lib/v4";
+import WaveLine from "./WaveLine.astro";
 
 interface Props {
   locale: HallLocale;
@@ -14,16 +15,49 @@ interface Props {
   priority?: boolean;
   class?: string;
   sizes?: string;
+  /** Hero only: the countdown ticks and the water surface is drawn live. */
+  live?: boolean;
 }
 
-const { locale, shot, alt, priority = false, class: className, sizes = "(min-width: 1921px) 20vw, (min-width: 880px) 22rem, 70vw" } = Astro.props;
+const { locale, shot, alt, priority = false, class: className, sizes = "(min-width: 1921px) 20vw, (min-width: 880px) 22rem, 70vw", live = false } = Astro.props;
 const loading = priority ? "eager" : "lazy";
 const fetchpriority = priority ? "high" : "auto";
+
+// Live layer geometry, as fractions of the capture (see liveNow in lib/v4).
+const [w, h] = LIVE_NOW_SIZE;
+const spot = liveNow(locale);
+const [x0, y0, x1, y1] = spot.digits;
+const pct = (value: number, of: number) => `${((value / of) * 100).toFixed(4)}%`;
+const band = { top: 412, bottom: 492 };
+const liveStyle = [
+  `--live-band-top:${pct(band.top, h)}`,
+  `--live-band-height:${pct(band.bottom - band.top, h)}`,
+  `--live-water:${pct(LIVE_NOW_WATER - band.top, band.bottom - band.top)}`,
+  `--live-mark-x:${pct(spot.mark[0], w)}`,
+  `--live-mark-y:${pct(spot.mark[1], h)}`,
+  `--live-digits-x:${pct(x0, w)}`,
+  `--live-digits-y:${pct(y0, h)}`,
+  `--live-digits-w:${pct(x1 - x0 + 1, w)}`,
+  `--live-digits-h:${pct(y1 - y0 + 1, h)}`,
+].join(";");
 ---
 
 <div class:list={["v4-phone", className]}>
   <div class="v4-phone-screen">
     <Picture src={v4Image("iphone", locale, shot)} alt={alt} formats={["webp"]} fallbackFormat="webp" widths={[360, 720]} sizes={sizes} loading={loading} fetchpriority={fetchpriority} decoding="async" />
+    {
+      live && (
+        <div class="v4-live" style={liveStyle} data-live aria-hidden="true">
+          <div class="v4-live-band">
+            <WaveLine class="v4-live-sea" />
+          </div>
+          <svg class="v4-live-mark" viewBox="0 0 39.5 39.5"><circle cx="19.75" cy="19.75" r="17" /></svg>
+          <span class="v4-live-digits">
+            <span class="v4-live-time" dir="ltr" data-live-time>2:18:00</span>
+          </span>
+        </div>
+      )
+    }
   </div>
   <Picture src={frameOrange} alt="" formats={["webp"]} fallbackFormat="webp" widths={[400, 800, 1200]} sizes={sizes} pictureAttributes={{ class: "v4-phone-frame" }} loading={loading} fetchpriority={fetchpriority} aria-hidden="true" />
 </div>
