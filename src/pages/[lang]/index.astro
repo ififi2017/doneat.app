@@ -376,12 +376,21 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       probe.remove();
       if (wide > narrow * 1.12) live.classList.add("is-sf");
     };
+    let shown = false;
     const show = () => {
+      if (shown) return;
+      shown = true;
       face();
       live.classList.add("is-ready");
     };
-    if (shot.complete && shot.naturalWidth) shot.decode().then(show, show);
-    else shot.addEventListener("load", () => shot.decode().then(show, show), { once: true });
+    // Some embedded browsers never settle decode(); a loaded picture is on
+    // screen within a second anyway.
+    const ready = () => {
+      shot.decode().then(show, show);
+      window.setTimeout(show, 1000);
+    };
+    if (shot.complete && shot.naturalWidth) ready();
+    else shot.addEventListener("load", ready, { once: true });
 
     let left = 2 * 3600 + 18 * 60;
     let timer = 0;
