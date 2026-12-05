@@ -121,12 +121,12 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
       </section>
 
       {/* 3 · Four tabs */}
-      <section class="v4-tabs" id="tabs" aria-labelledby="tabs-title">
+      <section class="v4-tabs" id="tabs" aria-labelledby="tabs-title" data-tabs>
         <div class="shift-frame">
           <h2 class="sr-only" id="tabs-title">{tabs.map((tab) => tab.label).join(" · ")}</h2>
           <nav class="v4-tabbar" aria-labelledby="tabs-title">
             {tabs.map((tab) => (
-              <a href={`#tab-${tab.id}`} class="v4-tabbar-item">
+              <a href={`#tab-${tab.id}`} class="v4-tabbar-item" data-tab={tab.id}>
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   {tab.id === "now" && <><circle cx="12" cy="12" r="9.5" fill="currentColor" /><path d="M12 6.5V12h-4.5" fill="none" stroke="var(--paper)" stroke-width="2.2" stroke-linecap="round" /></>}
                   {tab.id === "focus" && <><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 2v5M12 17v5M2 12h5M17 12h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></>}
@@ -139,7 +139,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
           </nav>
           <ul class="v4-tab-grid">
             {tabs.map((tab) => (
-              <li class="v4-tab-card" id={`tab-${tab.id}`}>
+              <li class="v4-tab-card" id={`tab-${tab.id}`} data-tab={tab.id}>
                 <V4Phone locale={locale} shot={tab.shot} alt={`${tab.label}: ${tab.title} ${tab.sub}`} sizes="(min-width: 1921px) 14vw, (min-width: 1100px) 16rem, (min-width: 640px) 40vw, 72vw" />
                 <p class="v4-tab-label">{tab.label}{tab.plus && <span class="v4-plus">Plus</span>}</p>
                 <h3 class="v4-h3"><Phrases locale={locale} text={tab.title} /></h3>
@@ -267,6 +267,86 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
 </BaseLayout>
 
 <script>
+  // The four-tab bar picks a card without moving the page. Wide screens show
+  // all four cards: the picked one leads, and hovering or focusing a card
+  // picks it. On phones the cards swipe sideways: a tab scrolls the row to its
+  // card, and the card in the middle is the picked one. Without scripts every
+  // card stays lit and the tabs are plain links to the cards.
+  const tabsSection = document.querySelector<HTMLElement>("[data-tabs]");
+  if (tabsSection) {
+    const items = [...tabsSection.querySelectorAll<HTMLAnchorElement>(".v4-tabbar-item[data-tab]")];
+    const cards = [...tabsSection.querySelectorAll<HTMLElement>(".v4-tab-card[data-tab]")];
+    const row = tabsSection.querySelector<HTMLElement>(".v4-tab-grid");
+    const swipes = () => !!row && getComputedStyle(row).overflowX !== "visible";
+    let target: string | null = null;
+    let settle = 0;
+    const pick = (id: string) => {
+      for (const item of items) {
+        if (item.dataset.tab === id) item.setAttribute("aria-current", "true");
+        else item.removeAttribute("aria-current");
+      }
+      for (const card of cards) card.classList.toggle("is-picked", card.dataset.tab === id);
+    };
+    const bring = (id: string) => {
+      const card = cards.find((c) => c.dataset.tab === id);
+      if (!row || !card || !swipes()) return;
+      const r = row.getBoundingClientRect();
+      const c = card.getBoundingClientRect();
+      target = id;
+      clearTimeout(settle);
+      settle = window.setTimeout(() => (target = null), 900);
+      const smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+      row.scrollBy({ left: c.left + c.width / 2 - (r.left + r.width / 2), behavior: smooth ? "smooth" : "auto" });
+    };
+    const choose = (id: string) => {
+      pick(id);
+      bring(id);
+    };
+    for (const item of items) {
+      item.addEventListener("click", (event) => {
+        event.preventDefault();
+        choose(item.dataset.tab!);
+      });
+      item.addEventListener("keydown", (event) => {
+        if (event.key !== " ") return;
+        event.preventDefault();
+        choose(item.dataset.tab!);
+      });
+    }
+    for (const card of cards) {
+      card.addEventListener("pointerenter", (event) => {
+        if (event.pointerType === "mouse" && !swipes()) pick(card.dataset.tab!);
+      });
+      card.addEventListener("focusin", () => {
+        if (!swipes()) pick(card.dataset.tab!);
+      });
+    }
+    // Swiping: the card nearest the middle of the row is the picked one.
+    let queued = false;
+    row?.addEventListener("scroll", () => {
+      if (queued || !swipes()) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        if (target) return;
+        const r = row.getBoundingClientRect();
+        const middle = r.left + r.width / 2;
+        let best = cards[0];
+        for (const card of cards) {
+          const c = card.getBoundingClientRect();
+          const b = best.getBoundingClientRect();
+          if (Math.abs(c.left + c.width / 2 - middle) < Math.abs(b.left + b.width / 2 - middle)) best = card;
+        }
+        pick(best.dataset.tab!);
+      });
+    }, { passive: true });
+    row?.addEventListener("scrollend", () => {
+      target = null;
+    });
+    tabsSection.classList.add("is-live");
+    pick(items[0]?.dataset.tab ?? "now");
+  }
+
   // Levels fill in order once the row is on screen. Without scripts, or with
   // reduced motion, they simply show their levels.
   const row = document.querySelector<HTMLElement>("[data-reveal]");

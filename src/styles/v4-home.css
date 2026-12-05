@@ -446,9 +446,16 @@
   width: 1.6rem;
   height: 1.6rem;
 }
-.v4-tabbar-item:first-child,
+/* Hover only hints; the picked tab (set by the script) is the solid one. */
 .v4-tabbar-item:hover {
+  background: color-mix(in srgb, var(--fill) 68%, var(--paper));
+}
+.v4-tabbar-item[aria-current="true"] {
   background: color-mix(in srgb, var(--fill) 80%, var(--ink) 6%);
+}
+.v4-tabbar-item:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
 }
 .v4-tab-grid {
   display: grid;
@@ -461,6 +468,20 @@
 .v4-tab-card .v4-phone {
   width: min(100%, 16rem);
   margin-inline: auto;
+  transition: opacity 200ms ease, translate 200ms var(--ease-out);
+}
+/* With the script, the picked card leads: its phone lifts, the others' phones
+   step back. Only the phones fade, so the text keeps its contrast. */
+.v4-tabs.is-live .v4-tab-card:not(.is-picked) .v4-phone {
+  opacity: 0.55;
+}
+.v4-tabs.is-live .v4-tab-card.is-picked .v4-phone {
+  translate: 0 -0.45rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .v4-tabs.is-live .v4-tab-card.is-picked .v4-phone {
+    translate: none;
+  }
 }
 .v4-tab-label {
   margin: 1.75rem 0 0.6rem;
@@ -1002,19 +1023,27 @@
     display: none;
   }
   /* The four tabs swipe sideways on a phone, like the app's own pages. */
+  /* One card at a time in the middle, a sliver of each neighbour showing. */
   .v4-tab-grid {
     display: flex;
-    gap: 1.25rem;
+    gap: 4vw;
     margin-inline: calc(var(--site-gutter) * -1);
-    padding-inline: var(--site-gutter);
+    padding-inline: 13vw;
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
-    scroll-padding-inline: var(--site-gutter);
     scrollbar-width: none;
   }
+  .v4-tab-grid::-webkit-scrollbar {
+    display: none;
+  }
   .v4-tab-card {
-    flex: 0 0 78%;
-    scroll-snap-align: start;
+    flex: 0 0 74vw;
+    scroll-snap-align: center;
+  }
+  /* The row clips upward, so the picked phone does not lift here. */
+  .v4-tabs.is-live .v4-tab-card.is-picked .v4-phone {
+    translate: none;
   }
   .v4-tab-card .v4-phone {
     width: min(78%, 15rem);
