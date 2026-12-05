@@ -1,0 +1,12 @@
+---
+// The hero's water surface: twelve wavelengths of the .v4-wave curve, laid
+// out from the hero stage's centre line. The background container and the
+// phone's live layer both draw it, so their surfaces line up into one wave
+// (same length, same phase, same clock; see .v4-sea in v4-home.css).
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<svg class:list={["v4-sea", className]} viewBox="0 0 3600 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 12 Q 75 0 150 12 T 300 12 T 450 12 T 600 12 T 750 12 T 900 12 T 1050 12 T 1200 12 T 1350 12 T 1500 12 T 1650 12 T 1800 12 T 1950 12 T 2100 12 T 2250 12 T 2400 12 T 2550 12 T 2700 12 T 2850 12 T 3000 12 T 3150 12 T 3300 12 T 3450 12 T 3600 12 V 24 H 0 Z" /></svg>

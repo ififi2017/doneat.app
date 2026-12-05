@@ -7,6 +7,7 @@ import SiteFooter from "../../components/SiteFooter.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import StoreEntries from "../../components/StoreEntries.astro";
 import V4Phone from "../../components/V4Phone.astro";
+import WaveLine from "../../components/WaveLine.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { contentLocaleFor, HALL_LOCALES, homeTitle, isHallLocale, t, webAppUrl } from "../../lib/config";
 import { homeJsonLd } from "../../lib/jsonld";
@@ -88,11 +89,11 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
           </div>
           <div class="v4-hero-stage">
             <div class="v4-cell v4-cell-hero" aria-hidden="true">
-              <div class="v4-water" style="--level: 0.71">
-                <svg class="v4-wave" viewBox="0 0 2400 24" preserveAspectRatio="none"><path d="M0 12 Q 75 0 150 12 T 300 12 T 450 12 T 600 12 T 750 12 T 900 12 T 1050 12 T 1200 12 T 1350 12 T 1500 12 T 1650 12 T 1800 12 T 1950 12 T 2100 12 T 2250 12 T 2400 12 V 24 H 0 Z" /></svg>
+              <div class="v4-water v4-hero-water">
+                <WaveLine />
               </div>
             </div>
-            <V4Phone locale={locale} shot="now" priority alt={`${c.heroTitle} ${c.heroSub}`} class="v4-hero-phone" />
+            <V4Phone locale={locale} shot="now" priority live alt={`${c.heroTitle} ${c.heroSub}`} class="v4-hero-phone" />
           </div>
         </div>
       </section>
@@ -345,6 +346,46 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
     });
     tabsSection.classList.add("is-live");
     pick(items[0]?.dataset.tab ?? "now");
+  }
+
+  // The hero phone comes alive: its live layer shows once the capture is on
+  // screen, its wave keeps time with the container's wave, and the countdown
+  // ticks down from 2:18:00 on whole seconds. A tab in the background pauses
+  // the countdown; it carries on from there when it comes back.
+  const live = document.querySelector<HTMLElement>("[data-live]");
+  const time = live?.querySelector<HTMLElement>("[data-live-time]");
+  const shot = live?.parentElement?.querySelector("img");
+  if (live && time && shot) {
+    // One clock for both surfaces.
+    for (const animation of document.getAnimations()) {
+      if (animation instanceof CSSAnimation && animation.animationName === "v4-sea") animation.startTime = 0;
+    }
+    const show = () => live.classList.add("is-ready");
+    if (shot.complete && shot.naturalWidth) shot.decode().then(show, show);
+    else shot.addEventListener("load", () => shot.decode().then(show, show), { once: true });
+
+    let left = 2 * 3600 + 18 * 60;
+    let timer = 0;
+    const draw = () => {
+      const pad = (n: number) => String(n).padStart(2, "0");
+      time.textContent = `${Math.floor(left / 3600)}:${pad(Math.floor(left / 60) % 60)}:${pad(left % 60)}`;
+    };
+    // The next whole second at least half a second away.
+    const schedule = () => {
+      const wait = 1000 - (Date.now() % 1000);
+      timer = window.setTimeout(tick, wait < 500 ? wait + 1000 : wait);
+    };
+    const tick = () => {
+      left -= 1;
+      draw();
+      if (left > 0) schedule();
+    };
+    const run = () => {
+      clearTimeout(timer);
+      if (!document.hidden && left > 0) schedule();
+    };
+    document.addEventListener("visibilitychange", run);
+    run();
   }
 
   // Levels fill in order once the row is on screen. Without scripts, or with
