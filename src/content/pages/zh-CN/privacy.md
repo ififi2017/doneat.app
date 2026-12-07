@@ -1,6 +1,6 @@
 ---
 title: "隐私政策 — DoneAt"
-description: "DoneAt 如何默认在本地保存数据、在 iPhone 和 iPad 上提供可选的私人 iCloud 同步、从 4.0 版开始，把工作地点自动化的位置留在 iPhone 上并读取 Apple 健康的睡眠，以及如何处理统计和第三方服务。"
+description: "DoneAt 如何默认在本地保存数据、在 iPhone 和 iPad 上提供可选的私人 iCloud 同步，以及如何处理统计和第三方服务。从 4.0 版开始，把工作地点自动化的位置留在 iPhone 上并读取 Apple 健康的睡眠。"
 heading: "隐私政策"
 intro: "本页说明 DoneAt 如何存储和处理信息，包括官网、网页计时，以及 iPhone、iPad、Android、Mac 和 Windows 上的应用。"
 updatedLabel: "最后更新"
