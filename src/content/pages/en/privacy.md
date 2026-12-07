@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy — DoneAt"
-description: "How DoneAt stores data locally by default, offers optional private iCloud sync on iPhone and iPad, keeps Workplace Automation locations on the iPhone, reads sleep from Apple Health, and handles analytics and third-party services."
+description: "How DoneAt stores data locally by default, offers optional private iCloud sync on iPhone and iPad, from version 4.0, keeps Workplace Automation locations on the iPhone and reads sleep from Apple Health, and handles analytics and third-party services."
 heading: "Privacy Policy"
 intro: "This page explains how DoneAt stores and processes information: the official site, the web timer, and the apps on iPhone, iPad, Android, Mac and Windows."
 updatedLabel: "Last updated"

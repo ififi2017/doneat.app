@@ -1,5 +1,6 @@
 import site from "../../site.json";
 import copy from "./v4-copy.json";
+import plusNote from "./v4-plus-note.json";
 import { t, type HallLocale } from "./config";
 
 /**
@@ -116,6 +117,27 @@ export function freeItems(locale: HallLocale): string[] {
   for (const item of items) if (!body.includes(item)) throw new Error(`${locale}: "${item}" is not in the free paragraph`);
   return items;
 }
+
+type PlusNote = { from: string; sep: string; mark: string };
+const PLUS_NOTE = plusNote as Record<string, PlusNote>;
+
+/**
+ * Plus bullets from the 4.0 store listing. Workplace Automation starts in 4.0,
+ * so that bullet keeps the store sentence and gains the privacy policy's
+ * version qualifier in front ("From version 4.0" / "从 4.0 版开始"). The store
+ * sentence stays a substring, which is what the homepage check requires.
+ * The qualifier stays after launch too: it says when the feature starts.
+ */
+export function plusItems(locale: HallLocale): string[] {
+  const note = PLUS_NOTE[locale];
+  const items = v4Copy(locale).plus.items;
+  if (!note?.from || !note.sep || !note.mark) throw new Error(`${locale}: missing Plus 4.0 note`);
+  const matches = items.filter((item) => item.includes(note.mark));
+  if (matches.length !== 1) throw new Error(`${locale}: expected one Plus bullet containing "${note.mark}"`);
+  return items.map((item) => (item.includes(note.mark) ? `${note.from}${note.sep}${item}` : item));
+}
+
+for (const locale of Object.keys(copy) as HallLocale[]) plusItems(locale);
 
 /**
  * One "however you work" point as a card: the lead clause of its first

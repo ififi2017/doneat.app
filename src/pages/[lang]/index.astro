@@ -11,7 +11,7 @@ import WaveLine from "../../components/WaveLine.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { contentLocaleFor, HALL_LOCALES, homeTitle, isHallLocale, t, webAppUrl } from "../../lib/config";
 import { homeJsonLd } from "../../lib/jsonld";
-import { freeItems, glanceParts, ios4Live, launchCopy, stripColon, stripVersion, v4Copy, v4Image, workCard } from "../../lib/v4";
+import { freeItems, glanceParts, ios4Live, launchCopy, plusItems, stripColon, stripVersion, v4Copy, v4Image, workCard } from "../../lib/v4";
 import watchFrame from "../../../assets/product/watch-frame.png";
 import "../../styles/v4-home.css";
 
@@ -61,6 +61,7 @@ const glance = glanceParts(locale);
 const widgetAlt = `${c.glance.heading}. ${glance.widgets}`;
 const cards = c.work.items.map((item, index) => ({ ...workCard(locale, item), index }));
 const free = freeItems(locale);
+const plus = plusItems(locale);
 const watchShots = ["lunch", "overtime", "finished"] as const;
 ---
 
@@ -232,7 +233,7 @@ const watchShots = ["lunch", "overtime", "finished"] as const;
             <article class="v4-plan v4-plan-plus">
               <p class="v4-plan-tag">Plus</p>
               <h3 class="v4-display v4-plan-title"><Phrases locale={locale} text={stripColon(c.plus.heading)} /></h3>
-              <ul class="v4-plan-list">{c.plus.items.map((item) => <li>{item}</li>)}</ul>
+              <ul class="v4-plan-list">{plus.map((item) => <li>{item}</li>)}</ul>
               <p class="v4-plan-billing">{c.billing}</p>
             </article>
           </div>

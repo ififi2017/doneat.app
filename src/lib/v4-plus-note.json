@@ -1,0 +1,21 @@
+{
+  "en": { "from": "From version 4.0", "sep": ", ", "mark": "Workplace Automation" },
+  "zh-CN": { "from": "从 4.0 版开始", "sep": "，", "mark": "工作地点自动化" },
+  "zh-TW": { "from": "從 4.0 版開始", "sep": "，", "mark": "工作地點自動化" },
+  "zh-HK": { "from": "由 4.0 版開始", "sep": "，", "mark": "工作地點自動化" },
+  "ja": { "from": "バージョン 4.0 から", "sep": "、", "mark": "勤務先の自動記録" },
+  "ko": { "from": "버전 4.0부터", "sep": ", ", "mark": "근무지 자동화" },
+  "fr": { "from": "À partir de la version 4.0", "sep": ", ", "mark": "Automatisation du lieu de travail" },
+  "de": { "from": "Ab Version 4.0", "sep": ", ", "mark": "Arbeitsort-Automatik" },
+  "es": { "from": "A partir de la versión 4.0", "sep": ", ", "mark": "Automatización del lugar de trabajo" },
+  "it": { "from": "Dalla versione 4.0", "sep": ", ", "mark": "Automazione del luogo di lavoro" },
+  "pt": { "from": "A partir da versão 4.0", "sep": ", ", "mark": "Automação do local de trabalho" },
+  "ru": { "from": "С версии 4.0", "sep": ", ", "mark": "Автоматизация рабочих мест" },
+  "hi-IN": { "from": "वर्शन 4.0 से", "sep": ", ", "mark": "कार्यस्थल ऑटोमेशन" },
+  "mr-IN": { "from": "आवृत्ती 4.0 पासून", "sep": ", ", "mark": "कामाच्या ठिकाणांचे ऑटोमेशन" },
+  "tr": { "from": "4.0 sürümünden itibaren", "sep": ", ", "mark": "İş Yeri Otomasyonu" },
+  "ar": { "from": "بدءًا من الإصدار 4.0", "sep": "، ", "mark": "أتمتة مكان العمل" },
+  "th": { "from": "ตั้งแต่เวอร์ชัน 4.0", "sep": " ", "mark": "ระบบอัตโนมัติสถานที่ทำงาน" },
+  "id": { "from": "Mulai versi 4.0", "sep": ", ", "mark": "Otomatisasi Tempat Kerja" },
+  "vi": { "from": "Từ phiên bản 4.0", "sep": ", ", "mark": "Tự động hóa nơi làm việc" }
+}

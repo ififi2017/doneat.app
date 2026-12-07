@@ -12,6 +12,7 @@ const site = JSON.parse(readFileSync(join(repo, "site.json"), "utf8"));
 const hall = JSON.parse(readFileSync(join(repo, "locales/hall.json"), "utf8"));
 const chrome = JSON.parse(readFileSync(join(repo, "locales/chrome.json"), "utf8"));
 const copy = JSON.parse(readFileSync(join(repo, "src/lib/v4-copy.json"), "utf8"));
+const plusNote = JSON.parse(readFileSync(join(repo, "src/lib/v4-plus-note.json"), "utf8"));
 const live = site.ios4Live;
 
 const decode = (html) => html.replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
@@ -39,10 +40,18 @@ for (const locale of hall.locales) {
   if (!live) assert(text.includes(ui.v4SoonNote), `${locale}: coming-soon note`);
   assert(text.includes(c.carryOver), `${locale}: carry-over line`);
 
-  // Store copy, verbatim.
+  // Store copy, verbatim. The workplace Plus bullet also carries a version
+  // qualifier in front; the store sentence itself must still appear whole.
   for (const value of [c.heroTitle, c.heroSub, c.tagline, c.free.heading, c.privacy.heading, c.work.heading, c.surfacesTitle, c.watch.heading, c.glance.heading, c.tabs.now, c.tabs.focus, c.tabs.days, c.tabs.me, c.surfacesSub, ...c.plus.items]) {
     assert(has(value), `${locale}: store copy "${value.slice(0, 40)}"`);
   }
+  const note = plusNote[locale];
+  assert(note, `${locale}: Plus 4.0 note`);
+  const workplace = c.plus.items.find((item) => item.includes(note.mark));
+  assert(workplace, `${locale}: workplace Plus bullet`);
+  const qualified = `${note.from}${note.sep}${workplace}`;
+  assert(qualified.includes(workplace), `${locale}: qualifier keeps the store sentence`);
+  assert(text.includes(qualified), `${locale}: workplace bullet says "${note.from}"`);
 
   // Every "however you work" point is a card that opens with the store's own words.
   for (const item of c.work.items) {
