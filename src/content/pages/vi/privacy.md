@@ -1,10 +1,10 @@
 ---
 title: "Chính sách quyền riêng tư — DoneAt"
-description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng bộ iCloud riêng tùy chọn trên iPhone và iPad, và xử lý phân tích cùng dịch vụ bên thứ ba thế nào."
+description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng bộ iCloud riêng tùy chọn trên iPhone và iPad, và xử lý phân tích cùng dịch vụ bên thứ ba thế nào. Từ phiên bản 4.0, ứng dụng giữ vị trí của Tự động hóa nơi làm việc trên iPhone và đọc giấc ngủ từ Apple Sức khỏe."
 heading: "Chính sách quyền riêng tư"
 intro: "Trang này giải thích DoneAt lưu và xử lý thông tin thế nào: trang chính thức, bộ đếm web, và ứng dụng trên iPhone, iPad, Android, Mac và Windows."
 updatedLabel: "Cập nhật lần cuối"
-updated: "12 tháng 11 năm 2026"
+updated: "9 tháng 12 năm 2026"
 ---
 
 ## Dữ liệu DoneAt lưu
@@ -23,12 +23,41 @@ Thường gồm:
 - Tiêu đề việc Tập trung, kế hoạch, phiên và cài đặt nghỉ
 - Tùy chọn thông báo và nhắc
 - Ngôn ngữ và giao diện
+- Tự động hóa nơi làm việc (iPhone, từ phiên bản 4.0, tùy chọn): nơi làm việc đã lưu, sự kiện đến và rời, cùng chi tiết nguồn của giờ làm bạn đã chấp nhận — xem bên dưới
+- Giấc ngủ từ Apple Sức khỏe (iPhone và iPad, từ phiên bản 4.0, tùy chọn): chỉ đọc để hiện giấc ngủ của bạn trong ứng dụng — xem bên dưới
 
 ## Đồng bộ iCloud tùy chọn
 
 Đồng bộ tắt theo mặc định. Khi bạn bật trên iPhone hoặc iPad, dịch vụ CloudKit của Apple lưu dữ liệu mô tả ở trên trong cơ sở dữ liệu riêng gắn với Tài khoản Apple của bạn. DoneAt không nhận một bản sao trên máy chủ của mình. Thiết bị dùng cùng Tài khoản Apple có thể khôi phục và đồng bộ dữ liệu đó; việc này cần tài khoản iCloud dùng được và kết nối mạng.
 
 Bật đồng bộ cần DoneAt Plus. Đồng bộ đã bật tiếp tục sau khi đăng ký hết hạn. Tắt đồng bộ sẽ dừng đồng bộ trên thiết bị đó và giữ cả bản cục bộ hiện tại lẫn bản iCloud đang có. Tắt không xóa bản nào trong hai bản.
+
+## Tự động hóa nơi làm việc trên iPhone
+
+Từ phiên bản 4.0, trên iPhone bạn có thể bật Tự động hóa nơi làm việc. Tính năng này là tùy chọn, tắt theo mặc định và thuộc DoneAt Plus. Khi bạn bật và cho phép truy cập vị trí, iOS theo dõi khu vực quanh tối đa năm nơi làm việc bạn lưu và báo cho DoneAt khi bạn đến hoặc rời một nơi, kể cả khi DoneAt không mở. DoneAt không ghi lại lộ trình hay vị trí của bạn theo thời gian; nó chỉ nhận những lần đến và rời này. Vị trí của bạn do Dịch vụ định vị của Apple xác định theo chính sách của Apple. DoneAt không gửi thông tin vị trí tới máy chủ DoneAt hay bất kỳ dịch vụ nào khác.
+
+Những thông tin sau chỉ ở trên iPhone đó và không có trong đồng bộ iCloud, bản xuất sao lưu và bản sao lưu thiết bị: tên, tọa độ và phạm vi của từng nơi làm việc; sự kiện đến và rời; việc hiện bạn có đang ở trong một nơi làm việc hay không; những ngày bạn đánh dấu là làm việc ngoài văn phòng; và các giờ phát hiện đang chờ bạn xem lại. Giờ phát hiện mà bạn không chấp nhận, cùng các sự kiện đứng sau chúng, sẽ bị xóa sau 90 ngày.
+
+Để quyết định có gợi ý Tự động hóa nơi làm việc hay không, DoneAt cũng giữ một bản ghi nhỏ trên thiết bị: các ngày bạn tự tay đổi giờ bắt đầu hoặc giờ kết thúc, trong 14 ngày tính đến lần thay đổi như vậy gần nhất; các ngày gợi ý được hiện, tối đa năm ngày; việc bạn đã mở hay đóng gợi ý; và việc bạn đã từng thiết lập Tự động hóa nơi làm việc hay chưa. Bản ghi này không bao giờ chứa giờ hay bất kỳ vị trí nào. Bản ghi này ở trên thiết bị: nó không được đồng bộ, không được đưa vào bản xuất sao lưu và không có trong bản sao lưu thiết bị. Gỡ cài đặt DoneAt sẽ xóa nó.
+
+Giờ phát hiện chỉ thay đổi giờ làm của bạn khi bạn chấp nhận nó, hoặc khi bạn bật tự động áp dụng. Giờ đã chấp nhận trở thành một phần bản ghi công việc như mọi chỉnh sửa khác. DoneAt cũng lưu một tóm tắt ngắn về nguồn gốc của nó: đó là giờ bắt đầu hay kết thúc; nó đến từ vị trí, một mục tự động hóa Phím tắt hay xác nhận của chính bạn; thời điểm nó được ghi nhận, nhận được và chấp nhận; cách nó được chấp nhận; và phiên bản quy tắc cùng lý do đã dùng. Tóm tắt này không bao giờ chứa tọa độ, tên nơi làm việc, địa chỉ hay tên Wi-Fi. Nó đồng bộ cùng bản ghi của bạn khi bật đồng bộ iCloud và có trong bản xuất sao lưu. Bạn có thể xóa chi tiết nguồn của một ngày ngay tại ngày đó trong tab Ngày; giờ làm vẫn giữ nguyên.
+
+“Vị trí đã xác minh” nghĩa là vị trí của thiết bị bạn củng cố giờ bắt đầu hoặc giờ kết thúc bạn đã chấp nhận. Đó không phải là sự phê duyệt của chủ lao động, giờ vào chính xác hay bằng chứng rằng bạn đã làm việc cả ngày.
+
+Các tác vụ Phím tắt cho việc đến và rời nơi làm việc không dùng quyền truy cập vị trí của DoneAt; mục tự động hóa Phím tắt bạn thiết lập sẽ quyết định khi nào chạy chúng. Thông báo về việc đến, rời và các câu hỏi không bao giờ chứa tên nơi làm việc, địa chỉ hay tiền lương.
+
+## Giấc ngủ từ Apple Sức khỏe
+
+Từ phiên bản 4.0, trên iPhone và iPad bạn có thể chọn kết nối Apple Sức khỏe trong Hồ sơ cuộc đời › Ngủ mỗi đêm. Tính năng này là tùy chọn và tắt theo mặc định; khi bạn kết nối, màn hình cấp quyền Sức khỏe của hệ thống sẽ hỏi sự đồng ý của bạn.
+
+- DoneAt chỉ đọc giấc ngủ, không đọc dữ liệu Sức khỏe nào khác, và không bao giờ ghi vào Apple Sức khỏe.
+- Giấc ngủ được đọc chỉ được tính trên thiết bị đó, trong lúc một trang đang hiện nó: tab Ngày cho thấy bạn ngủ bao lâu mỗi đêm, và trung bình 30 đêm gần nhất đặt thời gian thức của bạn trong trang Đời. Dữ liệu bị bỏ đi khi ứng dụng chuyển xuống nền và được đọc lại vào lần hiện tiếp theo.
+- Các số liệu này không được tải lên, không được lưu trong bản ghi của bạn, không thuộc đồng bộ iCloud, và không xuất hiện trong bản sao lưu, tệp bản ghi đã xuất, báo cáo tuần hoặc tháng, ảnh chia sẻ, tiện ích hay Apple Watch. Không máy chủ DoneAt nào nhận chúng, và chúng không được cung cấp cho bất kỳ bên thứ ba nào.
+- Chỉ hai thứ được đồng bộ và sao lưu cùng cài đặt của bạn: nguồn giấc ngủ bạn chọn (Apple Sức khỏe hoặc số liệu của riêng bạn), và số giờ mỗi đêm bạn tự nhập. Nếu bạn chọn dùng trung bình 30 đêm làm số liệu của riêng mình, nó được làm tròn đến nửa giờ và trở thành số liệu bạn đã nhập; sau đó nó được xử lý như mọi cài đặt khác và không tự cập nhật.
+- Mỗi thiết bị tự xin quyền và tự đọc. Thiết bị không đọc được giấc ngủ từ Apple Sức khỏe sẽ dùng số liệu bạn đã nhập và ghi rõ đó là ước tính. Trên Mac, DoneAt không đọc Apple Sức khỏe.
+- DoneAt không dùng giấc ngủ của bạn cho quảng cáo và không đưa ra lời khuyên sức khỏe.
+
+Bạn có thể tắt quyền truy cập của DoneAt bất cứ lúc nào trong ứng dụng Sức khỏe hoặc trong cài đặt hệ thống, hoặc chuyển nguồn giấc ngủ về lại số liệu của riêng bạn trong DoneAt.
 
 ## Android
 
@@ -99,7 +128,7 @@ Lời nhắc được hệ điều hành lên lịch và hiển thị tại ch�
 
 ## Tiện ích, Hoạt động trực tiếp và bảo vệ thiết bị
 
-Tiện ích và Hoạt động trực tiếp dùng thông tin cần để hiện bộ đếm và tiến độ, gồm thông tin Tập trung khi áp dụng. Chúng không gồm lương. Thông báo cục bộ cũng bỏ lương. Các bề mặt này có thể hiện trên Màn hình chính hoặc Màn hình khóa; bạn quản lý khả năng hiện và quyền thông báo trong ứng dụng và cài đặt hệ thống.
+Tiện ích và Hoạt động trực tiếp dùng thông tin cần để hiện bộ đếm và tiến độ, gồm thông tin Tập trung khi áp dụng. Chúng không gồm lương. Thông báo cục bộ cũng bỏ lương, và thông báo Tự động hóa nơi làm việc cũng bỏ tên và địa chỉ nơi làm việc. Giấc ngủ từ Apple Sức khỏe không bao giờ xuất hiện trong tiện ích, Hoạt động trực tiếp hay trên Apple Watch. Các bề mặt này có thể hiện trên Màn hình chính hoặc Màn hình khóa; bạn quản lý khả năng hiện và quyền thông báo trong ứng dụng và cài đặt hệ thống.
 
 Khi DoneAt yêu cầu bạn xác thực để bảo vệ thu nhập hoặc bản ghi, việc xác thực do thiết bị xử lý qua Face ID, Touch ID hoặc mật mã. DoneAt nhận kết quả xác thực, không nhận dữ liệu sinh trắc hoặc mật mã của bạn. Bảo vệ này được cấu hình riêng trên từng thiết bị.
 
@@ -110,7 +139,7 @@ DoneAt dùng các dịch vụ sau để lưu trữ trang, đo trang chính thứ
 - Vercel — lưu trữ trang chính thức và bộ đếm web; đo lượt xem trang và hiệu năng trên cả hai
 - Upstash — lưu số đếm sự kiện tổng hợp theo ngày cho trang chính thức và bộ đếm web
 - GitHub — mã nguồn, thông tin phát hành, và kiểm tra cập nhật cho bản dựng máy tính phân phối qua GitHub
-- Apple — phân phối ứng dụng, thanh toán Plus và xác minh mua qua App Store và StoreKit, cùng đồng bộ iCloud riêng khi bạn chọn bật trên iPhone hoặc iPad
+- Apple — phân phối ứng dụng, thanh toán Plus và xác minh mua qua App Store và StoreKit, đồng bộ iCloud riêng khi bạn chọn bật trên iPhone hoặc iPad, Dịch vụ định vị cho Tự động hóa nơi làm việc khi bạn bật nó, và Apple Sức khỏe khi bạn cho phép DoneAt đọc giấc ngủ của bạn
 - Microsoft — phân phối và cập nhật cho trang Microsoft Store mà bạn mở
 - Một máy nhân bản tải xuống bên thứ ba, chỉ dùng khi bạn chọn nó từ bản dựng máy tính phân phối qua GitHub
 - Dịch vụ xã hội bên thứ ba mà bạn chọn khi chia sẻ bộ đếm ngược
@@ -120,6 +149,10 @@ DoneAt dùng các dịch vụ sau để lưu trữ trang, đo trang chính thứ
 Trên bộ đếm web, hãy xóa dữ liệu trang này trong trình duyệt, gồm bộ nhớ cục bộ và cookie ngôn ngữ. Trên Mac hoặc Windows, gỡ ứng dụng và xóa dữ liệu của nó.
 
 Trên iPhone và iPad, gỡ cài đặt sẽ bỏ dữ liệu lưu trên thiết bị đó. Nếu bạn đã bật đồng bộ iCloud, bản iCloud riêng vẫn còn cho các thiết bị khác của bạn. Xóa khỏi iCloud trong cài đặt Bản ghi & Dữ liệu của DoneAt sẽ xóa bản iCloud và xóa các bản ghi đã đồng bộ liên quan trên thiết bị đăng nhập Tài khoản Apple đó khi chúng đồng bộ lần tới. Chỉ xóa bản ghi khỏi thiết bị này sẽ để lại bản iCloud để khôi phục. Tệp sao lưu bạn đã xuất trước đó phải xóa riêng ở nơi bạn đã lưu hoặc chia sẻ chúng.
+
+Trên iPhone, xóa một nơi làm việc sẽ bỏ vị trí của nó khỏi DoneAt. Xóa dữ liệu tự động hóa, ở cuối trang Tự động hóa nơi làm việc, sẽ xóa nơi làm việc đã lưu, sự kiện, giờ đang chờ và những ngày đánh dấu là làm việc ngoài văn phòng khỏi thiết bị, và tắt tự động hóa. Tắt Phát hiện vị trí sẽ dừng việc theo dõi. Giờ làm đã chấp nhận và chi tiết nguồn của chúng vẫn ở trong bản ghi của bạn cho đến khi bạn đổi hoặc xóa chúng. Gỡ cài đặt sẽ xóa mọi thứ lưu trên thiết bị.
+
+DoneAt không giữ bất cứ thứ gì đọc từ Apple Sức khỏe, nên không có dữ liệu giấc ngủ nào trong DoneAt để xóa. Giấc ngủ của bạn vẫn ở trong ứng dụng Sức khỏe, nơi bạn quản lý nó.
 
 DoneAt không truy cập được Tài khoản Apple của bạn hoặc xóa dữ liệu iCloud riêng thay bạn. DoneAt cũng không truy cập hoặc xóa dữ liệu trên máy của bạn từ một máy chủ.
 
