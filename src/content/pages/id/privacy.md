@@ -1,10 +1,10 @@
 ---
 title: "Kebijakan privasi — DoneAt"
-description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawarkan sinkronisasi iCloud pribadi opsional di iPhone dan iPad, serta menangani analitik dan layanan pihak ketiga."
+description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawarkan sinkronisasi iCloud pribadi opsional di iPhone dan iPad, serta menangani analitik dan layanan pihak ketiga. Mulai versi 4.0, DoneAt menyimpan lokasi Otomatisasi Tempat Kerja di iPhone dan membaca tidur dari Apple Kesehatan."
 heading: "Kebijakan privasi"
 intro: "Halaman ini menjelaskan bagaimana DoneAt menyimpan dan memproses informasi: situs resmi, timer web, dan aplikasi di iPhone, iPad, Android, Mac, dan Windows."
 updatedLabel: "Terakhir diperbarui"
-updated: "12 November 2026"
+updated: "9 Desember 2026"
 ---
 
 ## Data yang disimpan DoneAt
@@ -23,12 +23,41 @@ Biasanya mencakup:
 - Judul tugas Fokus, rencana, sesi, dan pengaturan istirahat
 - Preferensi notifikasi dan pengingat
 - Bahasa dan tampilan
+- Otomatisasi Tempat Kerja (iPhone, mulai versi 4.0, opsional): tempat kerja yang disimpan, peristiwa tiba dan pergi, serta detail sumber jam kerja yang kamu terapkan — lihat di bawah
+- Tidur dari Apple Kesehatan (iPhone dan iPad, mulai versi 4.0, opsional): hanya dibaca untuk menampilkan tidurmu di aplikasi — lihat di bawah
 
 ## Sinkronisasi iCloud opsional
 
 Sinkronisasi mati secara bawaan. Saat kamu mengaktifkannya di iPhone atau iPad, layanan CloudKit milik Apple menyimpan data yang dijelaskan di atas di basis data pribadi yang terkait dengan Akun Apple-mu. DoneAt tidak menerima salinan di servernya sendiri. Perangkat yang memakai Akun Apple yang sama bisa memulihkan dan menyinkronkan data itu; ini membutuhkan akun iCloud yang tersedia dan koneksi jaringan.
 
 Mengaktifkan sinkronisasi membutuhkan DoneAt Plus. Sinkronisasi yang sudah aktif berlanjut setelah langganan berakhir. Mematikannya menghentikan sinkronisasi di perangkat itu dan mempertahankan baik salinan lokal saat ini maupun salinan iCloud yang ada. Mematikannya tidak menghapus salah satu salinan.
+
+## Otomatisasi Tempat Kerja di iPhone
+
+Mulai versi 4.0, di iPhone kamu bisa menyalakan Otomatisasi Tempat Kerja. Fitur ini opsional, mati secara bawaan, dan merupakan bagian dari DoneAt Plus. Saat kamu menyalakannya dan mengizinkan akses lokasi, iOS memantau area di sekitar hingga lima tempat kerja yang kamu simpan dan memberi tahu DoneAt saat kamu tiba di atau meninggalkan salah satunya, termasuk saat DoneAt tidak sedang dibuka. DoneAt tidak merekam rute atau posisimu dari waktu ke waktu; DoneAt hanya menerima kedatangan dan kepergian ini. Posisimu ditentukan oleh Layanan Lokasi Apple sesuai kebijakan Apple. DoneAt tidak mengirim informasi lokasi ke server DoneAt atau ke layanan lain mana pun.
+
+Hal-hal berikut hanya tetap di iPhone itu dan dikecualikan dari sinkronisasi iCloud, ekspor cadangan, dan cadangan perangkat: nama, koordinat, dan jangkauan setiap tempat kerja; peristiwa tiba dan pergi; apakah kamu sedang berada di dalam tempat kerja; hari yang kamu tandai sebagai bekerja di luar kantor; serta waktu terdeteksi yang menunggu peninjauanmu. Waktu terdeteksi yang tidak kamu terapkan, beserta peristiwa di baliknya, dihapus setelah 90 hari.
+
+Untuk memutuskan apakah perlu menyarankan Otomatisasi Tempat Kerja, DoneAt juga menyimpan catatan kecil di perangkat: tanggal-tanggal, dalam 14 hari hingga perubahan semacam itu yang paling baru, saat kamu mengubah jam mulai atau jam selesai secara manual; tanggal saran itu ditampilkan, paling banyak lima; apakah kamu membuka atau menutup saran itu; dan apakah kamu pernah menyiapkan Otomatisasi Tempat Kerja. Catatan ini tidak pernah berisi jam atau lokasi apa pun. Catatan ini tetap di perangkat: tidak disinkronkan, tidak dimasukkan ke ekspor cadangan, dan tidak disertakan dalam cadangan perangkat. Mencopot pemasangan DoneAt menghapusnya.
+
+Waktu terdeteksi hanya mengubah jam kerjamu saat kamu menerapkannya, atau saat kamu menyalakan penerapan otomatis. Waktu yang diterapkan menjadi bagian dari catatan kerjamu seperti suntingan lainnya. DoneAt juga menyimpan ringkasan singkat tentang asalnya: apakah itu waktu mulai atau selesai, apakah berasal dari lokasi, otomatisasi Pintasan, atau konfirmasimu sendiri, kapan diamati, diterima, dan diterapkan, bagaimana cara diterapkannya, serta versi aturan dan alasan yang dipakai. Ringkasan ini tidak pernah berisi koordinat, nama tempat kerja, alamat, atau nama Wi-Fi. Ringkasan ini disinkronkan bersama catatanmu saat sinkronisasi iCloud aktif dan disertakan dalam ekspor cadangan. Kamu bisa menghapus detail sumber suatu hari dari hari itu di halaman Hari; jam kerjanya tetap ada.
+
+“Lokasi terverifikasi” berarti lokasi perangkatmu mendukung jam mulai atau jam selesai yang kamu terapkan. Ini bukan persetujuan dari pemberi kerja, bukan jam masuk yang tepat, dan bukan bukti bahwa kamu bekerja sepanjang hari.
+
+Tindakan Pintasan untuk tiba di dan meninggalkan tempat kerja tidak memakai akses lokasi DoneAt; otomatisasi Pintasan yang kamu siapkan yang menentukan kapan tindakan itu dijalankan. Notifikasi tentang kedatangan, kepergian, dan pertanyaan tidak pernah memuat nama tempat kerja, alamat, atau gaji.
+
+## Tidur dari Apple Kesehatan
+
+Mulai versi 4.0, di iPhone dan iPad kamu bisa memilih menghubungkan Apple Kesehatan di Profil hidup › Tidur per malam. Ini opsional dan mati secara bawaan; saat kamu menghubungkannya, layar izin Kesehatan milik sistem meminta persetujuanmu.
+
+- DoneAt membaca tidur dan tidak membaca data Kesehatan lain, serta tidak pernah menulis ke Apple Kesehatan.
+- Tidur yang dibaca diolah hanya di perangkat itu, selama sebuah halaman menampilkannya: halaman Hari menampilkan berapa lama kamu tidur setiap malam, dan rata-rata 30 malam terakhirmu menentukan jam bangunmu di halaman Hidup. Data itu dibuang saat aplikasi masuk ke latar belakang dan dibaca lagi saat berikutnya ditampilkan.
+- Angka-angka ini tidak diunggah, tidak disimpan di catatanmu, bukan bagian dari sinkronisasi iCloud, dan tidak muncul di cadangan, berkas catatan yang diekspor, laporan mingguan atau bulanan, gambar berbagi, widget, atau Apple Watch. Tidak ada server DoneAt yang menerimanya, dan angka itu tidak diberikan kepada pihak ketiga mana pun.
+- Hanya dua hal yang disinkronkan dan dicadangkan bersama pengaturanmu: sumber tidur yang kamu pilih (Apple Kesehatan atau angkamu sendiri), dan jam per malam yang kamu masukkan sendiri. Jika kamu memilih memakai rata-rata 30 malam sebagai angkamu sendiri, angka itu dibulatkan ke setengah jam dan menjadi angka yang kamu masukkan; setelah itu ia diperlakukan seperti pengaturan lain dan tidak diperbarui dengan sendirinya.
+- Setiap perangkat meminta izin dan membaca secara mandiri. Perangkat yang tidak bisa membaca tidur dari Apple Kesehatan memakai angka yang kamu masukkan dan menandainya sebagai perkiraan. Di Mac, DoneAt tidak membaca Apple Kesehatan.
+- DoneAt tidak memakai data tidurmu untuk iklan dan tidak memberi saran kesehatan.
+
+Kamu bisa mematikan akses DoneAt kapan saja di aplikasi Kesehatan atau di pengaturan sistem, atau mengembalikan sumber tidur ke angkamu sendiri di DoneAt.
 
 ## Android
 
@@ -99,7 +128,7 @@ Pengingat dijadwalkan dan ditampilkan secara lokal oleh sistem operasi. Aplikasi
 
 ## Widget, Live Activity, dan perlindungan perangkat
 
-Widget dan Live Activity memakai informasi yang dibutuhkan untuk menampilkan timer dan kemajuan, termasuk informasi Fokus bila berlaku. Mereka tidak mencakup gaji. Notifikasi lokal juga tidak memuat gaji. Permukaan ini mungkin terlihat di Layar Utama atau Layar Terkunci; kamu bisa mengatur visibilitas dan izin notifikasi di aplikasi dan pengaturan sistem.
+Widget dan Live Activity memakai informasi yang dibutuhkan untuk menampilkan timer dan kemajuan, termasuk informasi Fokus bila berlaku. Mereka tidak mencakup gaji. Notifikasi lokal juga tidak memuat gaji, dan notifikasi Otomatisasi Tempat Kerja juga tidak memuat nama dan alamat tempat kerja. Tidur dari Apple Kesehatan tidak pernah muncul di widget, Live Activity, atau Apple Watch. Permukaan ini mungkin terlihat di Layar Utama atau Layar Terkunci; kamu bisa mengatur visibilitas dan izin notifikasi di aplikasi dan pengaturan sistem.
 
 Saat DoneAt meminta kamu mengautentikasi untuk melindungi penghasilan atau catatan, autentikasi ditangani perangkat lewat Face ID, Touch ID, atau kode sandinya. DoneAt menerima hasil autentikasi, bukan data biometrik atau kode sandimu. Perlindungan ini diatur terpisah di setiap perangkat.
 
@@ -110,7 +139,7 @@ DoneAt memakai layanan berikut untuk meng-host halaman, mengukur situs resmi dan
 - Vercel — hosting situs resmi dan timer web; pengukuran tampilan halaman dan kinerja di keduanya
 - Upstash — penyimpanan jumlah peristiwa agregat harian untuk situs resmi dan timer web
 - GitHub — kode sumber, informasi rilis, dan pemeriksaan pembaruan untuk build desktop yang didistribusikan lewat GitHub
-- Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, serta sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone atau iPad
+- Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone atau iPad, Layanan Lokasi untuk Otomatisasi Tempat Kerja saat kamu menyalakannya, serta Apple Kesehatan saat kamu mengizinkan DoneAt membaca tidurmu
 - Microsoft — distribusi dan pembaruan untuk cantuman Microsoft Store yang kamu buka
 - Cermin unduhan pihak ketiga, dipakai hanya saat kamu memilihnya dari build desktop yang didistribusikan lewat GitHub
 - Layanan sosial pihak ketiga yang kamu pilih saat berbagi hitung mundur
@@ -120,6 +149,10 @@ DoneAt memakai layanan berikut untuk meng-host halaman, mengukur situs resmi dan
 Di timer web, hapus data situs ini di browser, termasuk penyimpanan lokal dan cookie bahasa. Di Mac atau Windows, copot pemasangan aplikasi dan hapus datanya.
 
 Di iPhone dan iPad, mencopot pemasangan menghapus data yang tersimpan di perangkat itu. Jika kamu mengaktifkan sinkronisasi iCloud, salinan iCloud pribadi tetap tersedia bagi perangkat lainmu. Hapus dari iCloud di pengaturan Catatan & Data DoneAt menghapus salinan iCloud dan membersihkan catatan tersinkron yang terkait di perangkat yang masuk ke Akun Apple itu saat mereka menyinkron berikutnya. Menghapus catatan hanya dari perangkat ini meninggalkan salinan iCloud yang bisa dipulihkan. Berkas cadangan yang pernah kamu ekspor harus dihapus terpisah dari tempat kamu menyimpan atau membagikannya.
+
+Di iPhone, menghapus tempat kerja akan menghapus lokasinya dari DoneAt. Hapus Data Otomatisasi, di bagian bawah halaman Otomatisasi Tempat Kerja, menghapus tempat kerja tersimpan, peristiwa, waktu yang tertunda, dan hari yang ditandai sebagai bekerja di luar kantor dari perangkat, lalu mematikan otomatisasi. Mematikan Deteksi lokasi menghentikan pemantauan. Jam kerja yang diterapkan beserta detail sumbernya tetap ada di catatanmu sampai kamu mengubah atau menghapusnya. Mencopot pemasangan menghapus semua yang tersimpan di perangkat.
+
+DoneAt tidak menyimpan apa pun yang dibaca dari Apple Kesehatan, jadi tidak ada data tidur di DoneAt yang perlu dihapus. Tidurmu tetap ada di aplikasi Kesehatan, tempat kamu mengelolanya.
 
 DoneAt tidak bisa mengakses Akun Apple-mu atau menghapus data iCloud pribadinya atas namamu. DoneAt juga tidak bisa mengakses atau menghapus data lokalmu dari sebuah server.
 

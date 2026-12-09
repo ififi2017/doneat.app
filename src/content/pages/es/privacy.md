@@ -1,10 +1,10 @@
 ---
 title: "Política de privacidad — DoneAt"
-description: "Cómo DoneAt almacena datos localmente por defecto, ofrece sincronización privada opcional con iCloud en iPhone y iPad, y maneja analíticas y servicios de terceros."
+description: "Cómo DoneAt almacena datos localmente por defecto, ofrece sincronización privada opcional con iCloud en iPhone y iPad, y maneja analíticas y servicios de terceros. A partir de la versión 4.0, guarda en el iPhone las ubicaciones de Automatización del lugar de trabajo y lee el sueño de Apple Salud."
 heading: "Política de privacidad"
 intro: "Esta página explica cómo DoneAt almacena y procesa información: el sitio oficial, el temporizador web y las apps en iPhone, iPad, Android, Mac y Windows."
 updatedLabel: "Última actualización"
-updated: "12 de noviembre de 2026"
+updated: "9 de diciembre de 2026"
 ---
 
 ## Datos almacenados por DoneAt
@@ -23,12 +23,41 @@ Esto típicamente incluye:
 - Títulos de tareas de enfoque, planes, sesiones y ajustes de descanso
 - Preferencias de notificación y recordatorio
 - Idioma y apariencia
+- Automatización del lugar de trabajo (iPhone, a partir de la versión 4.0, opcional): lugares de trabajo guardados, eventos de llegada y salida, y los detalles de origen de los horarios de trabajo que aceptes — consulta más abajo
+- Sueño de Apple Salud (iPhone y iPad, a partir de la versión 4.0, opcional): se lee solo para mostrar tu sueño en la app — consulta más abajo
 
 ## Sincronización opcional con iCloud
 
 La sincronización está desactivada por defecto. Cuando la activas en iPhone o iPad, el servicio CloudKit de Apple almacena los datos descritos arriba en la base de datos privada asociada con tu cuenta de Apple. DoneAt no recibe una copia en sus propios servidores. Los dispositivos que usan la misma cuenta de Apple pueden recuperar y sincronizar esos datos; esto requiere una cuenta de iCloud disponible y conexión a la red.
 
 Activar la sincronización requiere DoneAt Plus. La sincronización que ya está activada continúa después de que expire una suscripción. Desactivar la sincronización detiene la sincronización en ese dispositivo y mantiene tanto su copia local actual como la copia existente de iCloud. Desactivarla no elimina ninguna de las dos copias.
+
+## Automatización del lugar de trabajo en iPhone
+
+A partir de la versión 4.0, en iPhone puedes activar la Automatización del lugar de trabajo. Es opcional, está desactivada por defecto y forma parte de DoneAt Plus. Cuando la activas y permites el acceso a la ubicación, iOS vigila las zonas alrededor de hasta cinco lugares de trabajo que guardes y avisa a DoneAt cuando llegas a uno o sales de él, incluso cuando DoneAt no está abierto. DoneAt no registra tu ruta ni tu posición a lo largo del tiempo; solo recibe estas llegadas y salidas. Tu posición la determinan los servicios de Localización de Apple según las políticas de Apple. DoneAt no envía información de ubicación a los servidores de DoneAt ni a ningún otro servicio.
+
+Lo siguiente se queda solo en ese iPhone y queda excluido de la sincronización con iCloud, las exportaciones de respaldo y las copias de seguridad del dispositivo: el nombre, las coordenadas y el radio de cada lugar de trabajo; los eventos de llegada y salida; si te encuentras ahora mismo dentro de un lugar de trabajo; los días que marcaste como trabajados fuera de la oficina; y los horarios detectados pendientes de tu revisión. Los horarios detectados que no aceptes, y los eventos en que se basan, se eliminan después de 90 días.
+
+Para decidir si sugerir la Automatización del lugar de trabajo, DoneAt también guarda un pequeño registro en el dispositivo: las fechas, dentro de los 14 días que terminan en tu cambio más reciente de este tipo, en que cambiaste a mano una hora de inicio o fin; las fechas en que se mostró la sugerencia, como máximo cinco; si abriste o cerraste la sugerencia; y si alguna vez configuraste la Automatización del lugar de trabajo. Nunca contiene horas ni ninguna ubicación. Este registro se queda en el dispositivo: no se sincroniza, no se incluye en las exportaciones de respaldo ni en las copias de seguridad del dispositivo. Desinstalar DoneAt lo elimina.
+
+Un horario detectado solo cambia tus horas cuando lo aceptas, o cuando activas la aplicación automática. Un horario aceptado pasa a formar parte de tus registros de trabajo como cualquier otra edición. DoneAt también guarda un breve resumen de su origen: si fue un inicio o un fin, si provino de la ubicación, de una automatización de Atajos o de tu propia confirmación, cuándo se observó, recibió y aceptó, cómo se aceptó, y la versión de la regla y los motivos usados. Este resumen nunca contiene coordenadas, nombres de lugares de trabajo, direcciones ni nombres de redes Wi-Fi. Se sincroniza con tus registros cuando la sincronización con iCloud está activada y se incluye en las exportaciones de respaldo. Puedes quitar los detalles de origen de un día desde ese día en Días; los horarios de trabajo se mantienen.
+
+«Ubicación verificada» significa que la ubicación de tu dispositivo respalda la hora de inicio o fin que aceptaste. No es una aprobación de un empleador, ni una hora exacta de entrada, ni una prueba de que trabajaste todo el día.
+
+Las acciones de Atajos para llegar al trabajo y salir del trabajo no usan el acceso a la ubicación de DoneAt; la automatización de Atajos que configures decide cuándo ejecutarlas. Las notificaciones sobre llegadas, salidas y preguntas nunca incluyen el nombre de un lugar de trabajo, una dirección ni el salario.
+
+## Sueño de Apple Salud
+
+A partir de la versión 4.0, en iPhone y iPad puedes elegir conectar Apple Salud en Perfil de vida › Sueño por noche. Es opcional y está desactivado por defecto; cuando lo conectas, la pantalla de permisos de Salud del sistema te pide tu consentimiento.
+
+- DoneAt lee el sueño y ningún otro dato de Salud, y nunca escribe en Apple Salud.
+- El sueño que lee se calcula solo en ese dispositivo, mientras una página lo muestra: Días muestra cuánto dormiste cada noche, y el promedio de tus últimas 30 noches establece tu tiempo de vigilia en Vida. Se descarta cuando la app pasa a segundo plano y se vuelve a leer la próxima vez que se muestra.
+- Estas cifras no se suben, no se guardan en tus registros, no forman parte de la sincronización con iCloud y no aparecen en copias de seguridad, archivos de registros exportados, informes semanales o mensuales, imágenes para compartir, widgets ni en el Apple Watch. Ningún servidor de DoneAt las recibe, y no se entregan a ningún tercero.
+- Solo dos cosas se sincronizan y se respaldan con tus ajustes: la fuente de sueño que elegiste (Apple Salud o tu propia cifra) y las horas por noche que introdujiste tú. Si eliges usar el promedio de 30 noches como tu propia cifra, se redondea a la media hora y pasa a ser la cifra que introdujiste; a partir de entonces se trata como cualquier otro ajuste y no se actualiza por sí sola.
+- Cada dispositivo pide permiso y lee por su cuenta. Un dispositivo que no puede leer el sueño de Apple Salud usa la cifra que introdujiste y la marca como estimación. En un Mac, DoneAt no lee Apple Salud.
+- DoneAt no usa tu sueño para publicidad ni da consejos de salud.
+
+Puedes desactivar el acceso de DoneAt en cualquier momento en la app Salud o en los ajustes del sistema, o volver a usar tu propia cifra como fuente de sueño en DoneAt.
 
 ## Android
 
@@ -99,7 +128,7 @@ Los recordatorios los programa y muestra localmente el sistema operativo. Las ap
 
 ## Widgets, Actividades en vivo y protección del dispositivo
 
-Los widgets y las Actividades en vivo usan la información necesaria para mostrar tu temporizador y progreso, incluida la información de Enfoque cuando corresponda. No incluyen salario. Las notificaciones locales también omiten el salario. Estas superficies pueden ser visibles en tu pantalla de inicio o de bloqueo; puedes gestionar su visibilidad y permisos de notificación en los ajustes de la app y del sistema.
+Los widgets y las Actividades en vivo usan la información necesaria para mostrar tu temporizador y progreso, incluida la información de Enfoque cuando corresponda. No incluyen salario. Las notificaciones locales también omiten el salario, y las notificaciones de Automatización del lugar de trabajo también omiten los nombres y las direcciones de los lugares de trabajo. El sueño de Apple Salud nunca aparece en widgets, Actividades en vivo ni en el Apple Watch. Estas superficies pueden ser visibles en tu pantalla de inicio o de bloqueo; puedes gestionar su visibilidad y permisos de notificación en los ajustes de la app y del sistema.
 
 Cuando DoneAt te pide que te autentiques para proteger ganancias o registros, la autenticación la maneja el dispositivo a través de Face ID, Touch ID o su código de acceso. DoneAt recibe el resultado de la autenticación, no tus datos biométricos o código de acceso. Esta protección se configura por separado en cada dispositivo.
 
@@ -110,7 +139,7 @@ DoneAt usa los siguientes servicios para alojar páginas, medir el sitio oficial
 - Vercel — alojamiento del sitio oficial y el temporizador web; medición de vistas de página y rendimiento en ambos
 - Upstash — almacenamiento de conteos de eventos agregados diarios para el sitio oficial y el temporizador web
 - GitHub — código fuente, información de versiones y comprobaciones de actualización para builds de escritorio distribuidas por GitHub
-- Apple — distribución de apps, pagos de Plus y verificación de compras a través de App Store y StoreKit, y sincronización privada con iCloud cuando eliges activarla en iPhone o iPad
+- Apple — distribución de apps, pagos de Plus y verificación de compras a través de App Store y StoreKit, sincronización privada con iCloud cuando eliges activarla en iPhone o iPad, Localización para la Automatización del lugar de trabajo cuando la activas, y Apple Salud cuando permites que DoneAt lea tu sueño
 - Microsoft — distribución y actualizaciones para el listado de Microsoft Store que abras
 - Un mirror de descarga de terceros, usado solo cuando lo eliges desde una build de escritorio distribuida por GitHub
 - El servicio social de terceros que elijas al compartir una cuenta regresiva
@@ -120,6 +149,10 @@ DoneAt usa los siguientes servicios para alojar páginas, medir el sitio oficial
 En el temporizador web, borra los datos de este sitio en tu navegador, incluyendo almacenamiento local y la cookie de idioma. En Mac o Windows, desinstala la app y elimina sus datos.
 
 En iPhone y iPad, desinstalar elimina los datos almacenados en ese dispositivo. Si activaste la sincronización con iCloud, la copia privada de iCloud sigue disponible para tus otros dispositivos. Eliminar de iCloud en los ajustes de Registros y datos de DoneAt elimina la copia de iCloud y borra los registros sincronizados asociados en dispositivos conectados a esa cuenta de Apple cuando sincronicen. Eliminar registros solo de este dispositivo deja la copia de iCloud disponible para restaurar. Los archivos de respaldo que exportaste previamente deben eliminarse por separado de los lugares donde los guardaste o compartiste.
+
+En iPhone, eliminar un lugar de trabajo quita su ubicación de DoneAt. Eliminar datos de automatización, al final de la página Automatización del lugar de trabajo, elimina del dispositivo los lugares de trabajo guardados, los eventos, los horarios pendientes y los días marcados como trabajados fuera de la oficina, y desactiva la automatización. Desactivar Detección de ubicación detiene la vigilancia. Los horarios de trabajo aceptados y sus detalles de origen permanecen en tus registros hasta que los cambies o elimines. Desinstalar elimina todo lo almacenado en el dispositivo.
+
+DoneAt no conserva nada de lo que lee en Apple Salud, así que no hay datos de sueño en DoneAt que eliminar. Tu sueño se queda en la app Salud, donde lo gestionas.
 
 DoneAt no puede acceder a tu cuenta de Apple ni eliminar sus datos privados de iCloud en tu nombre. DoneAt tampoco puede acceder ni eliminar tus datos locales desde un servidor.
 
