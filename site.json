@@ -5,7 +5,7 @@
   "officialSiteUrl": "https://doneat.app",
   "chinaSiteUrl": "https://doneat.com.cn",
   "chinaSiteLive": true,
-  "ios4Live": false,
+  "ios4Live": true,
   "supportEmail": "hello@doneat.app",
   "githubUrl": "https://github.com/ififi2017/Off-Work-Countdown",
   "githubReleasesUrl": "https://github.com/ififi2017/Off-Work-Countdown/releases/latest",
