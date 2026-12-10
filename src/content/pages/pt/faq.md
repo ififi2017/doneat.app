@@ -57,6 +57,14 @@ No iPhone, iPad e Android, sim. Planeje seu horário em um calendário mensal co
 
 O temporizador web é gratuito. Não há contas DoneAt ou níveis pagos no site. O código fonte está publicado no [GitHub](https://github.com/ififi2017/Off-Work-Countdown) sob a licença [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md). Os preços e termos das lojas seguem as condições de cada loja.
 
+## O que é web.doneat.app?
+
+[web.doneat.app](https://web.doneat.app) é o DoneAt 4.0 no navegador, com a mesma aparência do app de iPhone: a contagem regressiva, as horas extras, a estimativa de ganhos e o compartilhamento. Não há conta nem anúncios. Seus horários e salário ficam nesse navegador e não são sincronizados com os apps. O temporizador do navegador anterior, em off.rainif.com, continua funcionando e mantém suas próprias configurações; os novos recursos vão para web.doneat.app e para os apps.
+
+## Os links compartilhados que recebi antes ainda abrem?
+
+Sim. Os links compartilhados agora abrem em web.doneat.app, e um link criado antes em off.rainif.com leva você à mesma página. Um link compartilhado contém apenas os horários de início e fim, nunca o salário.
+
 ## Quais idiomas são suportados?
 
 Dezenove, incluindo inglês, chinês simplificado e tradicional, japonês, coreano, francês, alemão, espanhol, italiano, português, russo, hindi, marati, turco, árabe, tailandês, indonésio e vietnamita. A primeira visita segue o idioma do seu navegador; você pode alterá-lo no seletor de idioma.

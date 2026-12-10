@@ -4,7 +4,7 @@ description: "How DoneAt stores data locally by default, offers optional private
 heading: "Privacy Policy"
 intro: "This page explains how DoneAt stores and processes information: the official site, the web timer, and the apps on iPhone, iPad, Android, Mac and Windows."
 updatedLabel: "Last updated"
-updated: "3 December 2026"
+updated: "10 December 2026"
 ---
 
 ## Data stored by DoneAt
@@ -115,6 +115,14 @@ Product events come from another fixed, public list, such as `share_open` or `co
 
 The complete product event list is available in the product’s open-source repository. Hosting and analytics providers may process standard connection information under their respective privacy policies. This project does not separately store that information or use it to create user profiles.
 
+## DoneAt on the web (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app) is DoneAt 4.0 in the browser. Your hours, overtime, salary and preferences are kept in that browser’s local storage and are not sent to a server. There are no accounts, and nothing syncs with the apps.
+
+It sets no cookies, shows no ads and uses no analytics. The pages are static files hosted on Cloudflare. A small piece of server code only sends you to the page in your language, prepares the link preview for a share link, and answers Apple’s check that lets the iPhone app open share links. That code stores nothing, and its logging is turned off. Cloudflare may process ordinary connection information such as an IP address under its own privacy policy.
+
+To delete your data, clear this site’s data in your browser.
+
 ## Cookies
 
 The web timer uses a cookie named `i18nextLng` to store a language code so that later visits can open in the language you chose. It is set on the first visit from the language currently displayed, updates when you change languages, expires after one year, and can be removed in your browser.
@@ -124,6 +132,8 @@ Neither the official site nor the apps use advertising or cross-site tracking co
 ## Sharing a countdown
 
 The URL of a share link contains only the start and end times. It does not contain salary information. A person who opens the link can view only the shift times. Countdown share images also omit salary. A backup export is different: it can contain salary and the other personal data listed above.
+
+Share links open on web.doneat.app. The preview image shown for a link is drawn from the start and end times in the link and nothing else. Share links made earlier on off.rainif.com are sent on to the same page.
 
 If you choose to share through a third-party social service, that service’s privacy policy applies.
 
@@ -159,6 +169,7 @@ DoneAt uses the following services to host pages, measure the official site and 
 - Apple — app distribution, Plus payments and purchase verification through the App Store and StoreKit, private iCloud sync when you choose to enable it on iPhone or iPad, Location Services for Workplace Automation when you turn it on, and Apple Health when you allow DoneAt to read your sleep
 - Google — Android distribution and updates, Plus purchases and purchase verification through Google Play, purchase-state notifications through Cloud Pub/Sub, optional ratings and reviews, system backups where provided by Google, and ads on the web timer in a browser tab through Google AdSense
 - Cloudflare — hosting Android purchase verification, optional review-access authentication and their databases
+- Cloudflare — hosting of DoneAt on the web (web.doneat.app)
 - Microsoft — distribution and updates for the Microsoft Store listing you open
 - A third-party download mirror, used only when you choose it from a GitHub-distributed desktop build
 - The third-party social service you choose when sharing a countdown

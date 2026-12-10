@@ -4,7 +4,7 @@ description: "Comment DoneAt stocke les données localement par défaut, propose
 heading: "Politique de confidentialité"
 intro: "Cette page explique comment DoneAt stocke et traite les informations : le site officiel, le minuteur web, et les apps sur iPhone, iPad, Android, Mac et Windows."
 updatedLabel: "Dernière mise à jour"
-updated: "9 décembre 2026"
+updated: "10 décembre 2026"
 ---
 
 ## Données stockées par DoneAt
@@ -98,6 +98,14 @@ Le minuteur web sur [off.rainif.com](https://off.rainif.com) utilise également 
 
 Les événements produit proviennent d'une autre liste fixe et publique, comme `share_open` ou `countdown_start`. Ils ne contiennent pas d'identifiants utilisateur, d'informations de session, d'horaires ou de données salariales.
 
+## DoneAt sur le web (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app) est DoneAt 4.0 dans le navigateur. Vos horaires, vos heures supplémentaires, votre salaire et vos préférences sont conservés dans le stockage local de ce navigateur et ne sont pas envoyés à un serveur. Il n'y a pas de comptes, et rien n'est synchronisé avec les apps.
+
+Il ne définit aucun cookie, n'affiche aucune publicité et n'utilise aucune analyse. Les pages sont des fichiers statiques hébergés sur Cloudflare. Un petit morceau de code serveur se limite à vous diriger vers la page dans votre langue, à préparer l'aperçu d'un lien de partage et à répondre à la vérification d'Apple qui permet à l'app iPhone d'ouvrir les liens de partage. Ce code ne stocke rien, et sa journalisation est désactivée. Cloudflare peut traiter des informations de connexion ordinaires, comme une adresse IP, selon sa propre politique de confidentialité.
+
+Pour supprimer vos données, effacez les données de ce site dans votre navigateur.
+
 ## Cookies
 
 Le minuteur web utilise un cookie nommé `i18nextLng` pour stocker un code de langue afin que les visites ultérieures s'ouvrent dans la langue que vous avez choisie. Il est défini lors de la première visite, mis à jour lorsque vous changez de langue, expire après un an et peut être supprimé dans votre navigateur.
@@ -107,6 +115,8 @@ Ni le site officiel ni les applications n'utilisent de cookies publicitaires ou 
 ## Partage d'un compte à rebours
 
 L'URL d'un lien de partage ne contient que les heures de début et de fin. Elle ne contient pas d'informations salariales. Les images de partage de compte à rebours omettent également le salaire. Une exportation de sauvegarde est différente : elle peut contenir le salaire et les autres données personnelles listées ci-dessus.
+
+Les liens de partage s'ouvrent sur web.doneat.app. L'image d'aperçu affichée pour un lien est dessinée à partir des heures de début et de fin contenues dans le lien, et de rien d'autre. Les liens de partage créés auparavant sur off.rainif.com sont redirigés vers la même page.
 
 Si vous choisissez de partager via un service social tiers, la politique de confidentialité de ce service s'applique.
 
@@ -134,6 +144,7 @@ DoneAt utilise les services suivants pour héberger les pages, mesurer le site o
 - Upstash — stockage des compteurs d'événements agrégés quotidiens
 - GitHub — code source, informations de version, vérifications de mise à jour pour les versions de bureau distribuées par GitHub
 - Apple — distribution d'apps, paiements Plus et vérification d'achat via l'App Store et StoreKit, synchronisation iCloud privée optionnelle, Service de localisation pour l'Automatisation du lieu de travail lorsque vous l'activez, et Apple Santé lorsque vous autorisez DoneAt à lire votre sommeil
+- Cloudflare — hébergement de DoneAt sur le web (web.doneat.app)
 - Microsoft — distribution et mises à jour pour la liste Microsoft Store que vous ouvrez
 - Un miroir de téléchargement tiers, utilisé uniquement lorsque vous le choisissez
 - Le service social tiers que vous choisissez lors du partage d'un compte à rebours

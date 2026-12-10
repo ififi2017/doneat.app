@@ -61,6 +61,14 @@ Plus 係喺裝置所屬嘅商店購買：iPhone 同 iPad 喺 App Store，Android
 
 網頁計時可以免費用，冇 DoneAt 帳號或付費檔位。原始碼以 [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md) 協議公開喺 [GitHub](https://github.com/ififi2017/Off-Work-Countdown)。各商店嘅價錢同條款以商店為準。
 
+## web.doneat.app 是甚麼？
+
+[web.doneat.app](https://web.doneat.app) 是瀏覽器裡的 DoneAt 4.0，外觀和 iPhone App 相同：倒數計時、加班、收入估算和分享。它沒有帳戶，也沒有廣告。你的工時和薪金留在該瀏覽器裡，不會和各個 App 同步。原本在 off.rainif.com 的網頁計時仍然可以使用，設定各自獨立；新功能會加在 web.doneat.app 和各個 App。
+
+## 以前收到的分享連結還能開啟嗎？
+
+可以。分享連結現在會在 web.doneat.app 開啟，先前在 off.rainif.com 產生的連結也會帶你到同一個頁面。分享連結只包含上下班時間，不包含薪金。
+
 ## 支援咩語言？
 
 共十九種，包括繁體中文（台灣／香港）、簡體中文、英語、日語、韓語、法語、德語、西班牙語、意大利語、葡萄牙語、俄語、印地語、馬拉地語、土耳其語、阿拉伯語、泰語、印尼語同越南語。第一次打開會按瀏覽器語言匹配，之後可以喺語言選擇器入面切換。

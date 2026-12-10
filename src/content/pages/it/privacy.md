@@ -4,7 +4,7 @@ description: "Come DoneAt memorizza i dati localmente di default, offre sincroni
 heading: "Informativa sulla privacy"
 intro: "Questa pagina spiega come DoneAt memorizza ed elabora le informazioni: il sito ufficiale, il timer web e le app su iPhone, iPad, Android, Mac e Windows."
 updatedLabel: "Ultimo aggiornamento"
-updated: "9 dicembre 2026"
+updated: "10 dicembre 2026"
 ---
 
 ## Dati memorizzati da DoneAt
@@ -104,6 +104,14 @@ Gli eventi di prodotto provengono da un'altra lista fissa e pubblica, come `shar
 
 La lista completa degli eventi di prodotto è disponibile nel repository open source del prodotto. I provider di hosting e analisi possono elaborare informazioni di connessione standard secondo le rispettive informative sulla privacy. Questo progetto non memorizza separatamente quelle informazioni né le usa per creare profili utente.
 
+## DoneAt sul web (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app) è DoneAt 4.0 nel browser. I tuoi orari, lo straordinario, lo stipendio e le preferenze sono conservati nel local storage di quel browser e non vengono inviati a un server. Non ci sono account, e nulla si sincronizza con le app.
+
+Non imposta cookie, non mostra annunci e non usa analisi. Le pagine sono file statici ospitati su Cloudflare. Una piccola porzione di codice lato server si limita a inviarti alla pagina nella tua lingua, a preparare l'anteprima del link per un link condiviso e a rispondere al controllo di Apple che permette all'app iPhone di aprire i link condivisi. Quel codice non memorizza nulla, e la sua registrazione dei log è disattivata. Cloudflare può trattare informazioni di connessione ordinarie, come un indirizzo IP, secondo la propria informativa sulla privacy.
+
+Per eliminare i tuoi dati, cancella i dati di questo sito nel tuo browser.
+
 ## Cookie
 
 Il timer web usa un cookie chiamato `i18nextLng` per memorizzare un codice lingua così che le visite successive possano aprirsi nella lingua che hai scelto. Viene impostato alla prima visita dalla lingua attualmente visualizzata, si aggiorna quando cambi lingua, scade dopo un anno e può essere rimosso nel tuo browser.
@@ -113,6 +121,8 @@ Né il sito ufficiale né le app usano cookie pubblicitari o di tracciamento cro
 ## Condividere un conto alla rovescia
 
 L'URL di un link di condivisione contiene solo gli orari di inizio e fine. Non contiene informazioni sullo stipendio. Una persona che apre il link può vedere solo gli orari del turno. Le immagini del conto alla rovescia condivise omettono anch'esse lo stipendio. Un'esportazione di backup è diversa: può contenere stipendio e gli altri dati personali elencati sopra.
+
+I link condivisi si aprono su web.doneat.app. L'immagine di anteprima mostrata per un link viene disegnata a partire dagli orari di inizio e fine contenuti nel link e da nient'altro. I link condivisi creati in precedenza su off.rainif.com vengono reindirizzati alla stessa pagina.
 
 Se scegli di condividere tramite un servizio social di terze parti, si applica l'informativa sulla privacy di quel servizio.
 
@@ -140,6 +150,7 @@ DoneAt usa i seguenti servizi per ospitare pagine, misurare il sito ufficiale e 
 - Upstash — archiviazione dei conteggi di eventi aggregati giornalieri per il sito ufficiale e il timer web
 - GitHub — codice sorgente, informazioni sui rilasci e controlli di aggiornamento per build desktop distribuite da GitHub
 - Apple — distribuzione app, pagamenti Plus e verifica acquisti tramite App Store e StoreKit, sincronizzazione privata iCloud quando scegli di attivarla su iPhone o iPad, Localizzazione per l'Automazione del luogo di lavoro quando la attivi, e Apple Salute quando consenti a DoneAt di leggere il tuo sonno
+- Cloudflare — hosting di DoneAt sul web (web.doneat.app)
 - Microsoft — distribuzione e aggiornamenti per l'inserzione Microsoft Store che apri
 - Un mirror di download di terze parti, usato solo quando lo scegli da una build desktop distribuita da GitHub
 - Il servizio social di terze parti che scegli quando condividi un conto alla rovescia

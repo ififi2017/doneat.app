@@ -4,7 +4,7 @@ description: "DoneAt veriyi varsayılan olarak yerelde tutar, iPhone ve iPad’d
 heading: "Gizlilik ilkesi"
 intro: "Bu sayfa DoneAt’in bilgiyi nasıl sakladığını ve işlediğini açıklar: resmî site, web zamanlayıcı ve iPhone, iPad, Android, Mac ile Windows uygulamaları."
 updatedLabel: "Son güncelleme"
-updated: "9 Aralık 2026"
+updated: "10 Aralık 2026"
 ---
 
 ## DoneAt’in sakladığı veri
@@ -104,6 +104,14 @@ Olay listesinin tamamı bu depoda [`src/lib/analytics-events.ts`](https://github
 
 Ürün olay listesinin tamamı ürünün açık kaynak deposunda bulunur. Barındırma ve analiz sağlayıcıları standart bağlantı bilgisini kendi gizlilik ilkelerine göre işleyebilir. Bu proje bu bilgiyi ayrıca saklamaz veya kullanıcı profili oluşturmak için kullanmaz.
 
+## Web’de DoneAt (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app), tarayıcıdaki DoneAt 4.0’dır. Saatlerin, fazla mesain, maaşın ve tercihlerin o tarayıcının yerel depolamasında tutulur ve bir sunucuya gönderilmez. Hesap yoktur ve uygulamalarla hiçbir şey eşitlenmez.
+
+Çerez koymaz, reklam göstermez ve analiz kullanmaz. Sayfalar Cloudflare’da barındırılan statik dosyalardır. Küçük bir sunucu kodu yalnızca seni kendi dilindeki sayfaya gönderir, bir paylaşım bağlantısı için bağlantı önizlemesini hazırlar ve iPhone uygulamasının paylaşım bağlantılarını açmasını sağlayan Apple denetimini yanıtlar. Bu kod hiçbir şey saklamaz ve günlük kaydı tutması kapalıdır. Cloudflare, kendi gizlilik ilkesine göre IP adresi gibi olağan bağlantı bilgisini işleyebilir.
+
+Verini silmek için tarayıcıdan bu sitenin verisini temizle.
+
 ## Çerezler
 
 Web zamanlayıcı, sonraki ziyaretlerin seçtiğin dilde açılması için `i18nextLng` adlı bir çerezde dil kodu saklar. İlk ziyarette o an görünen dilden konur, dili değiştirdiğinde güncellenir, bir yıl sonra sona erer ve tarayıcıdan kaldırılabilir.
@@ -113,6 +121,8 @@ Ne resmî site ne de uygulamalar reklam veya siteler arası izleme çerezi kulla
 ## Bir geri sayım paylaşmak
 
 Paylaşım bağlantısının URL’si yalnızca başlangıç ve bitiş saatlerini içerir. Maaş bilgisi içermez. Bağlantıyı açan kişi yalnızca vardiya saatlerini görebilir. Geri sayım paylaşım görselleri de maaşı çıkarır. Yedek dışa aktarma farklıdır: maaş ve yukarıda listelenen diğer kişisel veriyi içerebilir.
+
+Paylaşım bağlantıları web.doneat.app üzerinde açılır. Bir bağlantı için gösterilen önizleme görseli yalnızca bağlantıdaki başlangıç ve bitiş saatlerinden çizilir, başka hiçbir şeyden değil. Daha önce off.rainif.com üzerinde oluşturulan paylaşım bağlantıları aynı sayfaya yönlendirilir.
 
 Üçüncü taraf bir sosyal hizmetle paylaşmayı seçersen o hizmetin gizlilik ilkesi geçerlidir.
 
@@ -140,6 +150,7 @@ DoneAt sayfaları barındırmak, resmî siteyi ve web zamanlayıcıyı ölçmek,
 - Upstash — resmî site ve web zamanlayıcı için günlük toplu olay sayılarının saklanması
 - GitHub — kaynak kodu, sürüm bilgisi ve GitHub üzerinden dağıtılan masaüstü derlemelerin güncelleme denetimleri
 - Apple — uygulama dağıtımı, App Store ve StoreKit üzerinden Plus ödemeleri ve satın alma doğrulaması, iPhone veya iPad’de açmayı seçtiğinde özel iCloud eşitlemesi, açtığında İş Yeri Otomasyonu için Konum Servisleri ve DoneAt’in uykunu okumasına izin verdiğinde Apple Sağlık
+- Cloudflare — Web’de DoneAt’in (web.doneat.app) barındırılması
 - Microsoft — açtığın Microsoft Store listesinin dağıtımı ve güncellemeleri
 - Yalnızca GitHub üzerinden dağıtılan bir masaüstü derlemeden seçtiğinde kullanılan üçüncü taraf bir indirme yansısı
 - Bir geri sayım paylaşırken seçtiğin üçüncü taraf sosyal hizmet

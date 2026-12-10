@@ -4,7 +4,7 @@ description: "Wie DoneAt Daten standardmäßig lokal speichert, optionale privat
 heading: "Datenschutzrichtlinie"
 intro: "Diese Seite erklärt, wie DoneAt Informationen speichert und verarbeitet: die offizielle Website, den Web-Timer und die Apps auf iPhone, iPad, Android, Mac und Windows."
 updatedLabel: "Letzte Aktualisierung"
-updated: "9. Dezember 2026"
+updated: "10. Dezember 2026"
 ---
 
 ## Von DoneAt gespeicherte Daten
@@ -104,6 +104,14 @@ Produkt-Ereignisse stammen aus einer anderen festen, öffentlichen Liste, z. B. 
 
 Die vollständige Produkt-Ereignisliste ist im Open-Source-Repository des Produkts verfügbar. Hosting- und Analyseanbieter können Standard-Verbindungsinformationen nach eigenen Datenschutzrichtlinien verarbeiten. Dieses Projekt speichert diese Informationen nicht separat und erstellt daraus keine Nutzerprofile.
 
+## DoneAt im Web (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app) ist DoneAt 4.0 im Browser. Deine Arbeitszeiten, Überstunden, dein Gehalt und deine Einstellungen werden im Local Storage dieses Browsers gespeichert und nicht an einen Server gesendet. Es gibt keine Konten, und nichts wird mit den Apps synchronisiert.
+
+Die Seite setzt keine Cookies, zeigt keine Werbung und nutzt keine Analyse. Die Seiten sind statische Dateien, die bei Cloudflare gehostet werden. Ein kleines Stück Servercode leitet dich nur zur Seite in deiner Sprache, bereitet die Linkvorschau für einen Teilen-Link vor und beantwortet die Prüfung von Apple, durch die die iPhone-App Teilen-Links öffnen kann. Dieser Code speichert nichts, und seine Protokollierung ist ausgeschaltet. Cloudflare kann gewöhnliche Verbindungsinformationen wie eine IP-Adresse nach seiner eigenen Datenschutzrichtlinie verarbeiten.
+
+Um deine Daten zu löschen, lösche die Daten dieser Website in deinem Browser.
+
 ## Cookies
 
 Der Web-Timer verwendet ein Cookie namens `i18nextLng`, um einen Sprachcode zu speichern, damit spätere Besuche in der gewählten Sprache öffnen. Es wird beim ersten Besuch mit der angezeigten Sprache gesetzt, aktualisiert sich beim Sprachwechsel, läuft nach einem Jahr ab und kann im Browser gelöscht werden.
@@ -113,6 +121,8 @@ Weder die offizielle Website noch die Apps verwenden Werbe- oder Cross-Site-Trac
 ## Einen Countdown teilen
 
 Die URL eines Teilen-Links enthält nur Start- und Endzeit. Sie enthält keine Gehaltsinformationen. Wer den Link öffnet, sieht nur die Schichtzeiten. Countdown-Teilbilder zeigen ebenfalls kein Gehalt. Ein Backup-Export ist anders: Er kann Gehalt und die anderen oben aufgeführten personenbezogenen Daten enthalten.
+
+Teilen-Links öffnen sich auf web.doneat.app. Das Vorschaubild eines Links wird nur aus der Start- und Endzeit im Link erzeugt, aus nichts anderem. Teilen-Links, die früher auf off.rainif.com erstellt wurden, werden auf dieselbe Seite weitergeleitet.
 
 Wenn du dich entscheidest, über einen Drittanbieter-Social-Dienst zu teilen, gilt dessen Datenschutzrichtlinie.
 
@@ -140,6 +150,7 @@ DoneAt nutzt folgende Dienste zum Hosten von Seiten, zur Messung der offiziellen
 - Upstash – Speicherung täglicher aggregierter Ereigniszähler für die offizielle Website und den Web-Timer
 - GitHub – Quellcode, Release-Informationen und Update-Prüfungen für GitHub-verteilte Desktop-Builds
 - Apple – App-Verteilung, Plus-Zahlungen und Kaufverifizierung über App Store und StoreKit, private iCloud-Synchronisierung, wenn du sie auf iPhone oder iPad aktivierst, Ortungsdienste für die Arbeitsort-Automatik, wenn du sie aktivierst, sowie Apple Health, wenn du DoneAt erlaubst, deinen Schlaf zu lesen
+- Cloudflare – Hosting von DoneAt im Web (web.doneat.app)
 - Microsoft – Verteilung und Updates für den Microsoft-Store-Eintrag, den du öffnest
 - Ein Drittanbieter-Download-Mirror, nur verwendet, wenn du ihn aus einem GitHub-verteilten Desktop-Build wählst
 - Der Drittanbieter-Social-Dienst, den du beim Teilen eines Countdowns wählst

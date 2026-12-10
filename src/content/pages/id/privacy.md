@@ -4,7 +4,7 @@ description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawa
 heading: "Kebijakan privasi"
 intro: "Halaman ini menjelaskan bagaimana DoneAt menyimpan dan memproses informasi: situs resmi, timer web, dan aplikasi di iPhone, iPad, Android, Mac, dan Windows."
 updatedLabel: "Terakhir diperbarui"
-updated: "9 Desember 2026"
+updated: "10 Desember 2026"
 ---
 
 ## Data yang disimpan DoneAt
@@ -104,6 +104,14 @@ Peristiwa produk berasal dari daftar tetap publik yang lain, seperti `share_open
 
 Daftar peristiwa produk lengkap tersedia di repositori sumber terbuka produk. Penyedia hosting dan analitik dapat memproses informasi koneksi standar menurut kebijakan privasi masing-masing. Proyek ini tidak menyimpan informasi itu secara terpisah atau memakainya untuk membuat profil pengguna.
 
+## DoneAt di web (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app) adalah DoneAt 4.0 di browser. Jam kerja, lembur, gaji, dan preferensimu disimpan di penyimpanan lokal browser itu dan tidak dikirim ke server. Tidak ada akun, dan tidak ada yang disinkronkan dengan aplikasi.
+
+Ia tidak memasang cookie, tidak menampilkan iklan, dan tidak memakai analitik. Halamannya berupa file statis yang di-host di Cloudflare. Sepotong kecil kode server hanya mengarahkanmu ke halaman dalam bahasamu, menyiapkan pratinjau tautan untuk tautan berbagi, dan menjawab pemeriksaan Apple yang memungkinkan aplikasi iPhone membuka tautan berbagi. Kode itu tidak menyimpan apa pun, dan pencatatan log-nya dimatikan. Cloudflare dapat memproses informasi koneksi biasa seperti alamat IP menurut kebijakan privasinya sendiri.
+
+Untuk menghapus datamu, hapus data situs ini di browser.
+
 ## Cookie
 
 Timer web memakai cookie bernama `i18nextLng` untuk menyimpan kode bahasa agar kunjungan berikutnya bisa terbuka dalam bahasa yang kamu pilih. Cookie itu dipasang pada kunjungan pertama dari bahasa yang sedang ditampilkan, diperbarui saat kamu mengganti bahasa, kedaluwarsa setelah satu tahun, dan bisa dihapus di browser.
@@ -113,6 +121,8 @@ Baik situs resmi maupun aplikasi tidak memakai cookie iklan atau pelacakan linta
 ## Berbagi hitung mundur
 
 URL tautan berbagi hanya berisi jam mulai dan jam selesai. Ia tidak berisi informasi gaji. Orang yang membuka tautan hanya bisa melihat jam sif. Gambar berbagi hitung mundur juga tidak memuat gaji. Ekspor cadangan berbeda: ia bisa berisi gaji dan data pribadi lain yang tercantum di atas.
+
+Tautan berbagi terbuka di web.doneat.app. Gambar pratinjau yang ditampilkan untuk sebuah tautan digambar dari jam mulai dan jam selesai di dalam tautan itu, tidak dari data lain. Tautan berbagi yang dibuat sebelumnya di off.rainif.com diteruskan ke halaman yang sama.
 
 Jika kamu memilih berbagi lewat layanan sosial pihak ketiga, kebijakan privasi layanan itu yang berlaku.
 
@@ -140,6 +150,7 @@ DoneAt memakai layanan berikut untuk meng-host halaman, mengukur situs resmi dan
 - Upstash — penyimpanan jumlah peristiwa agregat harian untuk situs resmi dan timer web
 - GitHub — kode sumber, informasi rilis, dan pemeriksaan pembaruan untuk build desktop yang didistribusikan lewat GitHub
 - Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone atau iPad, Layanan Lokasi untuk Otomatisasi Tempat Kerja saat kamu menyalakannya, serta Apple Kesehatan saat kamu mengizinkan DoneAt membaca tidurmu
+- Cloudflare — hosting DoneAt di web (web.doneat.app)
 - Microsoft — distribusi dan pembaruan untuk cantuman Microsoft Store yang kamu buka
 - Cermin unduhan pihak ketiga, dipakai hanya saat kamu memilihnya dari build desktop yang didistribusikan lewat GitHub
 - Layanan sosial pihak ketiga yang kamu pilih saat berbagi hitung mundur

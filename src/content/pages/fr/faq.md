@@ -57,6 +57,14 @@ Sur iPhone, iPad et Android, oui. Planifiez votre emploi du temps sur un calendr
 
 Le minuteur web est gratuit. Il n'y a pas de compte DoneAt ni de niveaux payants sur le site web. Le code source est publié sous licence [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md) sur [GitHub](https://github.com/ififi2017/Off-Work-Countdown). Les prix et conditions des stores s'appliquent à leurs versions.
 
+## Qu'est-ce que web.doneat.app ?
+
+[web.doneat.app](https://web.doneat.app) est DoneAt 4.0 dans le navigateur, avec la même apparence que l'app iPhone : le compte à rebours, les heures supplémentaires, l'estimation des gains et le partage. Il n'y a pas de compte ni de publicité. Vos horaires et votre salaire restent dans ce navigateur et ne sont pas synchronisés avec les apps. L'ancien minuteur navigateur sur off.rainif.com fonctionne toujours et garde ses propres réglages ; les nouvelles fonctionnalités arrivent sur web.doneat.app et dans les apps.
+
+## Les liens de partage que j'ai reçus auparavant s'ouvrent-ils encore ?
+
+Oui. Les liens de partage s'ouvrent désormais sur web.doneat.app, et un lien créé auparavant sur off.rainif.com vous mène à la même page. Un lien de partage ne contient que les heures de début et de fin, jamais le salaire.
+
 ## Quelles langues sont prises en charge ?
 
 Dix-neuf, dont l'anglais, le chinois simplifié et traditionnel, le japonais, le coréen, le français, l'allemand, l'espagnol, l'italien, le portugais, le russe, l'hindi, le marathi, le turc, l'arabe, le thaï, l'indonésien et le vietnamien. La première visite suit la langue du navigateur ; vous pouvez la changer via le sélecteur de langue.

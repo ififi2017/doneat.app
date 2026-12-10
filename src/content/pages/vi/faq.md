@@ -57,6 +57,14 @@ Trên iPhone, iPad và Android thì có. Lập lịch trên một lịch tháng,
 
 Bộ đếm web dùng miễn phí. Trang web không có tài khoản DoneAt hay hạng trả phí. Mã nguồn được công bố trên [GitHub](https://github.com/ififi2017/Off-Work-Countdown) theo giấy phép [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md). Trang cửa hàng theo giá và điều khoản của từng cửa hàng.
 
+## web.doneat.app là gì?
+
+[web.doneat.app](https://web.doneat.app) là DoneAt 4.0 trên trình duyệt, có giao diện giống ứng dụng iPhone: bộ đếm ngược, tăng ca, ước tính thu nhập và chia sẻ. Không có tài khoản và không có quảng cáo. Giờ làm và lương của bạn ở lại trong trình duyệt đó và không đồng bộ với các ứng dụng. Bộ đếm web trước đây tại off.rainif.com vẫn hoạt động và giữ cài đặt riêng của nó; tính năng mới được đưa vào web.doneat.app và các ứng dụng.
+
+## Liên kết chia sẻ tôi nhận trước đây còn mở được không?
+
+Có. Liên kết chia sẻ giờ mở trên web.doneat.app, và liên kết tạo trước đây trên off.rainif.com đưa bạn tới cùng trang đó. Liên kết chia sẻ chỉ chứa giờ bắt đầu và giờ kết thúc, không bao giờ chứa lương.
+
 ## Hỗ trợ những ngôn ngữ nào?
 
 Mười chín, gồm tiếng Anh, tiếng Trung giản thể và phồn thể, tiếng Nhật, tiếng Hàn, tiếng Pháp, tiếng Đức, tiếng Tây Ban Nha, tiếng Ý, tiếng Bồ Đào Nha, tiếng Nga, tiếng Hindi, tiếng Marathi, tiếng Thổ Nhĩ Kỳ, tiếng Ả Rập, tiếng Thái, tiếng Indonesia và tiếng Việt. Lần vào đầu tiên theo ngôn ngữ trình duyệt; bạn đổi được từ bộ chọn ngôn ngữ.
