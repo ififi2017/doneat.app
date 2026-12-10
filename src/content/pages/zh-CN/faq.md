@@ -61,6 +61,14 @@ Plus 通过设备所在的商店购买：iPhone 和 iPad 在 App Store，Android
 
 网页计时可以免费使用，没有 DoneAt 账号或付费档位。浏览器里的网页计时会展示 Google 广告。想要没有广告的倒计时，可以安装手机或电脑上的 App：已安装的网页应用、原生 App 和官网都没有广告。源代码以 [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md) 协议公开在 [GitHub](https://github.com/ififi2017/Off-Work-Countdown)。各商店的价格和条款以商店为准。
 
+## web.doneat.app 是什么？
+
+[web.doneat.app](https://web.doneat.app) 是浏览器里的 DoneAt 4.0，外观和 iPhone App 相同：倒计时、加班、收入估算和分享。它没有账号，也没有广告。你的工时和薪资留在该浏览器里，不会和各个 App 同步。原来在 off.rainif.com 的网页计时仍然可以使用，设置各自独立；新功能会加在 web.doneat.app 和各个 App。
+
+## 以前收到的分享链接还能打开吗？
+
+可以。分享链接现在会在 web.doneat.app 打开，之前在 off.rainif.com 生成的链接也会带你到同一个页面。分享链接只包含上下班时间，不包含薪资。
+
 ## 支持哪些语言？
 
 共十九种，包括简体中文、繁体中文（台湾／香港）、英语、日语、韩语、法语、德语、西班牙语、意大利语、葡萄牙语、俄语、印地语、马拉地语、土耳其语、阿拉伯语、泰语、印尼语和越南语。第一次打开会按浏览器语言匹配，之后可以在语言选择器里切换。

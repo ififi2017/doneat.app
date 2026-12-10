@@ -57,6 +57,14 @@ Auf iPhone, iPad und Android ja. Plane deinen Monat in einem Kalender mit festen
 
 Der Web-Timer ist kostenlos. Es gibt keine DoneAt-Konten oder Bezahlstufen auf der Website. Der Quellcode ist unter der [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md)-Lizenz auf [GitHub](https://github.com/ififi2017/Off-Work-Countdown) veröffentlicht. Store-Preise und -Bedingungen richten sich nach dem jeweiligen Store.
 
+## Was ist web.doneat.app?
+
+[web.doneat.app](https://web.doneat.app) ist DoneAt 4.0 im Browser und sieht aus wie die iPhone-App: Countdown, Überstunden, Verdienstschätzung und Teilen. Es gibt kein Konto und keine Werbung. Deine Arbeitszeiten und dein Gehalt bleiben in diesem Browser und werden nicht mit den Apps synchronisiert. Der frühere Browser-Timer unter off.rainif.com funktioniert weiterhin und behält seine eigenen Einstellungen; neue Funktionen kommen zu web.doneat.app und in die Apps.
+
+## Lassen sich Teilen-Links, die ich früher erhalten habe, noch öffnen?
+
+Ja. Teilen-Links öffnen sich jetzt auf web.doneat.app, und ein Link, der früher auf off.rainif.com erstellt wurde, führt dich auf dieselbe Seite. Ein Teilen-Link enthält nur Start- und Endzeit, nie das Gehalt.
+
 ## Welche Sprachen werden unterstützt?
 
 Neunzehn, darunter Englisch, vereinfachtes und traditionelles Chinesisch, Japanisch, Koreanisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Russisch, Hindi, Marathi, Türkisch, Arabisch, Thai, Indonesisch und Vietnamesisch. Beim ersten Besuch richtet sich die Sprache nach dem Browser; du kannst sie jederzeit im Sprachmenü ändern.

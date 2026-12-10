@@ -61,6 +61,14 @@ On iPhone, iPad and Android, yes. Plan your schedule on one monthly calendar wit
 
 The web timer is free to use. There are no DoneAt accounts or paid tiers on the website. The browser timer shows Google ads. For an ad-free countdown, install the app for your phone or computer: the installed web app, the native apps and the official site show none. Source code is published on [GitHub](https://github.com/ififi2017/Off-Work-Countdown) under the [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md) licence. Store listings follow each store’s own price and terms.
 
+## What is web.doneat.app?
+
+[web.doneat.app](https://web.doneat.app) is DoneAt 4.0 in the browser, with the same look as the iPhone app: the countdown, overtime, the earnings estimate and sharing. There is no account and there are no ads. Your hours and salary stay in that browser and do not sync with the apps. The earlier browser timer at off.rainif.com still works and keeps its own settings; new features go to web.doneat.app and the apps.
+
+## Do share links I received earlier still open?
+
+Yes. Share links now open on web.doneat.app, and a link made earlier on off.rainif.com takes you to the same page. A share link carries only the start and end times, never salary.
+
 ## Which languages are supported?
 
 Nineteen, including English, Simplified and Traditional Chinese, Japanese, Korean, French, German, Spanish, Italian, Portuguese, Russian, Hindi, Marathi, Turkish, Arabic, Thai, Indonesian and Vietnamese. The first visit follows your browser language; you can change it from the language selector.

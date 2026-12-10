@@ -57,6 +57,14 @@ iPhone, iPad ve Android’de evet. Aylık bir takvimde sabit hafta günleri, dö
 
 Web zamanlayıcı ücretsizdir. Sitede DoneAt hesabı veya ücretli katman yoktur. Kaynak kodu [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md) lisansı altında [GitHub](https://github.com/ififi2017/Off-Work-Countdown)’da yayımlanır. Mağaza listeleri her mağazanın kendi fiyat ve koşullarını izler.
 
+## web.doneat.app nedir?
+
+[web.doneat.app](https://web.doneat.app), tarayıcıdaki DoneAt 4.0’dır ve iPhone uygulamasıyla aynı görünüme sahiptir: geri sayım, fazla mesai, kazanç tahmini ve paylaşım. Hesap yoktur, reklam da yoktur. Saatlerin ve maaşın o tarayıcıda kalır ve uygulamalarla eşitlenmez. off.rainif.com adresindeki önceki tarayıcı zamanlayıcı hâlâ çalışır ve kendi ayarlarını korur; yeni özellikler web.doneat.app’e ve uygulamalara gelir.
+
+## Daha önce aldığım paylaşım bağlantıları hâlâ açılıyor mu?
+
+Evet. Paylaşım bağlantıları artık web.doneat.app üzerinde açılır ve daha önce off.rainif.com üzerinde oluşturulan bir bağlantı seni aynı sayfaya götürür. Paylaşım bağlantısı yalnızca başlangıç ve bitiş saatlerini taşır, maaşı asla.
+
 ## Hangi diller destekleniyor?
 
 On dokuz: İngilizce, Basitleştirilmiş ve Geleneksel Çince, Japonca, Korece, Fransızca, Almanca, İspanyolca, İtalyanca, Portekizce, Rusça, Hintçe, Marathi, Türkçe, Arapça, Tayca, Endonezce ve Vietnamca. İlk ziyaret tarayıcı dilini izler; dil seçiciden değiştirebilirsin.

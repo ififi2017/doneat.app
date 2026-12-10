@@ -4,7 +4,7 @@ description: "DoneAt 如何默认在本地保存数据、在 iPhone 和 iPad 上
 heading: "隐私政策"
 intro: "本页说明 DoneAt 如何存储和处理信息，包括官网、网页计时，以及 iPhone、iPad、Android、Mac 和 Windows 上的应用。"
 updatedLabel: "最后更新"
-updated: "2026 年 12 月 3 日"
+updated: "2026 年 12 月 10 日"
 ---
 
 ## DoneAt 保存的数据
@@ -115,6 +115,14 @@ DoneAt 使用 Cloudflare 托管的 `api.doneat.app` 核验 Android 购买。启�
 
 完整的产品事件清单可在产品开源仓库中查看。托管与统计服务商可能依据各自的隐私政策处理常规连接信息。本项目不会另行保存这些信息，也不会用它们建立用户画像。
 
+## 网页版 DoneAt（web.doneat.app）
+
+[web.doneat.app](https://web.doneat.app) 是浏览器里的 DoneAt 4.0。你的上下班时间、加班、薪资和偏好设置都保存在该浏览器的本地存储里，不会发送到服务器。它没有账号，也不会和各个 App 同步。
+
+它不设置 Cookie、不显示广告，也不使用分析。页面是托管在 Cloudflare 上的静态文件。服务器端只有一小段程序，用来把你带到你的语言的页面、为分享链接准备链接预览，以及回应 Apple 的检查，让 iPhone App 可以打开分享链接。这段程序不保存任何数据，日志功能也是关闭的。Cloudflare 可能会按其隐私政策处理一般的连接信息，例如 IP 地址。
+
+要删除你的数据，请在浏览器中清除这个网站的数据。
+
 ## Cookie
 
 网页计时使用名为 `i18nextLng` 的 Cookie 保存语言代码，以便下次打开时仍是你选的语言。它会在首次访问时根据当前显示语言写入，切换语言时更新，有效期一年，可以在浏览器里清除。
@@ -124,6 +132,8 @@ DoneAt 使用 Cloudflare 托管的 `api.doneat.app` 核验 Android 购买。启�
 ## 分享倒计时
 
 分享链接的网址只包含开始时间和结束时间，不含薪资。打开链接的人只能看到班次时间。倒计时分享图片同样不含薪资。备份导出则不同：它可能包含薪资及上文列出的其他个人数据。
+
+分享链接会在 web.doneat.app 打开。链接的预览图片只用链接里的上下班时间绘制，不使用其他数据。之前在 off.rainif.com 生成的分享链接会转到同一个页面。
 
 如果你选择通过第三方社交服务分享，相关信息按该服务的隐私政策处理。
 
@@ -159,6 +169,7 @@ DoneAt 在托管页面、统计官网和网页计时、分发应用以及打开�
 - Apple —— 应用分发；通过 App Store 和 StoreKit 处理的 Plus 付款与购买验证；你选择在 iPhone 或 iPad 上打开的私人 iCloud 同步；你开启工作地点自动化时使用的定位服务；以及你允许 DoneAt 读取睡眠时使用的 Apple 健康
 - Google —— Android 应用分发和更新、通过 Google Play 处理的 Plus 购买与验证、通过 Cloud Pub/Sub 传递的购买状态通知、可选的评分和评价，由 Google 提供的系统备份，以及通过 Google AdSense 在浏览器中的网页计时展示的广告
 - Cloudflare —— 托管 Android 购买验证、可选审核访问认证及其数据库
+- Cloudflare —— 托管网页版 DoneAt（web.doneat.app）
 - Microsoft —— 你打开的 Microsoft Store 页面的分发与更新
 - 第三方下载镜像 —— 仅在你从 GitHub 分发的桌面版本里主动选择时使用
 - 你选择用来分享倒计时的第三方社交服务

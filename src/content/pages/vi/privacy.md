@@ -4,7 +4,7 @@ description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng
 heading: "Chính sách quyền riêng tư"
 intro: "Trang này giải thích DoneAt lưu và xử lý thông tin thế nào: trang chính thức, bộ đếm web, và ứng dụng trên iPhone, iPad, Android, Mac và Windows."
 updatedLabel: "Cập nhật lần cuối"
-updated: "9 tháng 12 năm 2026"
+updated: "10 tháng 12 năm 2026"
 ---
 
 ## Dữ liệu DoneAt lưu
@@ -104,6 +104,14 @@ Sự kiện sản phẩm đến từ một danh sách cố định, công khai k
 
 Danh sách sự kiện sản phẩm đầy đủ có trong kho mã nguồn mở của sản phẩm. Nhà cung cấp lưu trữ và phân tích có thể xử lý thông tin kết nối chuẩn theo chính sách quyền riêng tư của họ. Dự án này không lưu riêng thông tin đó và không dùng nó để lập hồ sơ người dùng.
 
+## DoneAt trên web (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app) là DoneAt 4.0 trên trình duyệt. Giờ làm, tăng ca, lương và tùy chọn của bạn được lưu trong bộ nhớ cục bộ của trình duyệt đó và không được gửi tới máy chủ. Không có tài khoản, và không có gì đồng bộ với các ứng dụng.
+
+Nó không đặt cookie, không hiển thị quảng cáo và không dùng phân tích. Các trang là tệp tĩnh được lưu trữ trên Cloudflare. Một đoạn mã máy chủ nhỏ chỉ đưa bạn tới trang bằng ngôn ngữ của bạn, chuẩn bị bản xem trước liên kết cho liên kết chia sẻ, và trả lời bước kiểm tra của Apple cho phép ứng dụng iPhone mở liên kết chia sẻ. Đoạn mã đó không lưu gì, và việc ghi nhật ký của nó đã tắt. Cloudflare có thể xử lý thông tin kết nối thông thường như địa chỉ IP theo chính sách quyền riêng tư của riêng họ.
+
+Để xóa dữ liệu của bạn, hãy xóa dữ liệu trang này trong trình duyệt.
+
 ## Cookie
 
 Bộ đếm web dùng một cookie tên `i18nextLng` để lưu mã ngôn ngữ, để các lần vào sau mở bằng ngôn ngữ bạn đã chọn. Nó được đặt ở lần vào đầu tiên từ ngôn ngữ đang hiển thị, cập nhật khi bạn đổi ngôn ngữ, hết hạn sau một năm, và xóa được trong trình duyệt.
@@ -113,6 +121,8 @@ Cả trang chính thức lẫn các ứng dụng đều không dùng cookie qu�
 ## Chia sẻ bộ đếm ngược
 
 URL của liên kết chia sẻ chỉ chứa giờ bắt đầu và giờ kết thúc. Nó không chứa thông tin lương. Người mở liên kết chỉ xem được giờ ca. Ảnh chia sẻ bộ đếm cũng bỏ lương. Bản xuất sao lưu thì khác: nó có thể chứa lương và dữ liệu cá nhân khác liệt kê ở trên.
+
+Liên kết chia sẻ mở trên web.doneat.app. Ảnh xem trước hiển thị cho liên kết chỉ được vẽ từ giờ bắt đầu và giờ kết thúc trong liên kết, không dùng gì khác. Liên kết chia sẻ tạo trước đây trên off.rainif.com được chuyển tới cùng trang đó.
 
 Nếu bạn chọn chia sẻ qua một dịch vụ xã hội bên thứ ba, chính sách quyền riêng tư của dịch vụ đó được áp dụng.
 
@@ -140,6 +150,7 @@ DoneAt dùng các dịch vụ sau để lưu trữ trang, đo trang chính thứ
 - Upstash — lưu số đếm sự kiện tổng hợp theo ngày cho trang chính thức và bộ đếm web
 - GitHub — mã nguồn, thông tin phát hành, và kiểm tra cập nhật cho bản dựng máy tính phân phối qua GitHub
 - Apple — phân phối ứng dụng, thanh toán Plus và xác minh mua qua App Store và StoreKit, đồng bộ iCloud riêng khi bạn chọn bật trên iPhone hoặc iPad, Dịch vụ định vị cho Tự động hóa nơi làm việc khi bạn bật nó, và Apple Sức khỏe khi bạn cho phép DoneAt đọc giấc ngủ của bạn
+- Cloudflare — lưu trữ DoneAt trên web (web.doneat.app)
 - Microsoft — phân phối và cập nhật cho trang Microsoft Store mà bạn mở
 - Một máy nhân bản tải xuống bên thứ ba, chỉ dùng khi bạn chọn nó từ bản dựng máy tính phân phối qua GitHub
 - Dịch vụ xã hội bên thứ ba mà bạn chọn khi chia sẻ bộ đếm ngược

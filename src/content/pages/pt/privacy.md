@@ -4,7 +4,7 @@ description: "Como o DoneAt armazena dados localmente por padrão, oferece sincr
 heading: "Política de Privacidade"
 intro: "Esta página explica como o DoneAt armazena e processa informações: o site oficial, o temporizador web e os apps no iPhone, iPad, Android, Mac e Windows."
 updatedLabel: "Última atualização"
-updated: "9 de dezembro de 2026"
+updated: "10 de dezembro de 2026"
 ---
 
 ## Dados armazenados pelo DoneAt
@@ -104,6 +104,14 @@ Eventos de produto vêm de outra lista fixa e pública, como `share_open` ou `co
 
 A lista completa de eventos de produto está disponível no repositório de código aberto do produto. Provedores de hospedagem e análise podem processar informações de conexão padrão sob suas respectivas políticas de privacidade. Este projeto não armazena essas informações separadamente nem as usa para criar perfis de usuário.
 
+## DoneAt na web (web.doneat.app)
+
+[web.doneat.app](https://web.doneat.app) é o DoneAt 4.0 no navegador. Seus horários, horas extras, salário e preferências ficam no armazenamento local desse navegador e não são enviados a um servidor. Não há contas, e nada é sincronizado com os apps.
+
+Ele não define cookies, não mostra anúncios e não usa análises. As páginas são arquivos estáticos hospedados na Cloudflare. Um pequeno trecho de código de servidor apenas envia você para a página no seu idioma, prepara a prévia do link para um link compartilhado e responde à verificação da Apple que permite ao app de iPhone abrir links compartilhados. Esse código não armazena nada, e seu registro de logs está desativado. A Cloudflare pode processar informações de conexão comuns, como um endereço IP, sob sua própria política de privacidade.
+
+Para excluir seus dados, limpe os dados deste site no seu navegador.
+
 ## Cookies
 
 O temporizador web usa um cookie chamado `i18nextLng` para armazenar um código de idioma para que visitas posteriores possam abrir no idioma que você escolheu. Ele é definido na primeira visita a partir do idioma atualmente exibido, atualiza quando você muda de idioma, expira após um ano e pode ser removido no seu navegador.
@@ -113,6 +121,8 @@ Nem o site oficial nem os apps usam cookies de publicidade ou rastreamento entre
 ## Compartilhando uma contagem regressiva
 
 A URL de um link de compartilhamento contém apenas os horários de início e fim. Não contém informações salariais. Uma pessoa que abre o link pode ver apenas os horários do turno. As imagens de contagem regressiva compartilhadas também omitem o salário. Uma exportação de backup é diferente: pode conter salário e os outros dados pessoais listados acima.
+
+Os links compartilhados abrem em web.doneat.app. A imagem de prévia mostrada para um link é desenhada a partir dos horários de início e fim contidos no link e de nada mais. Links compartilhados criados antes em off.rainif.com são redirecionados para a mesma página.
 
 Se você escolher compartilhar por um serviço social de terceiros, a política de privacidade desse serviço se aplica.
 
@@ -140,6 +150,7 @@ O DoneAt usa os seguintes serviços para hospedar páginas, medir o site oficial
 - Upstash — armazenamento de contagens de eventos agregados diários para o site oficial e o temporizador web
 - GitHub — código fonte, informações de lançamento e verificações de atualização para versões desktop distribuídas pelo GitHub
 - Apple — distribuição de apps, pagamentos do Plus e verificação de compras através da App Store e StoreKit, sincronização privada do iCloud quando você escolhe ativá-la no iPhone ou iPad, Serviços de Localização para a Automação do local de trabalho quando você a ativa, e Apple Saúde quando você permite que o DoneAt leia seu sono
+- Cloudflare — hospedagem do DoneAt na web (web.doneat.app)
 - Microsoft — distribuição e atualizações para a listagem da Microsoft Store que você abre
 - Um mirror de download de terceiros, usado apenas quando você o escolhe de uma versão desktop distribuída pelo GitHub
 - O serviço social de terceiros que você escolhe ao compartilhar uma contagem regressiva

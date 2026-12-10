@@ -57,6 +57,14 @@ Di iPhone, iPad, dan Android, ya. Rencanakan jadwal di satu kalender bulanan den
 
 Timer web gratis dipakai. Tidak ada akun DoneAt atau tingkat berbayar di situs. Kode sumber diterbitkan di [GitHub](https://github.com/ififi2017/Off-Work-Countdown) di bawah lisensi [MPL-2.0](https://github.com/ififi2017/Off-Work-Countdown/blob/main/LICENSING.md). Cantuman toko mengikuti harga dan ketentuan masing-masing toko.
 
+## Apa itu web.doneat.app?
+
+[web.doneat.app](https://web.doneat.app) adalah DoneAt 4.0 di browser, dengan tampilan yang sama seperti aplikasi iPhone: hitung mundur, lembur, perkiraan penghasilan, dan berbagi. Tidak ada akun dan tidak ada iklan. Jam kerja dan gajimu tetap di browser itu dan tidak disinkronkan dengan aplikasi. Timer web sebelumnya di off.rainif.com masih berfungsi dan menyimpan pengaturannya sendiri; fitur baru masuk ke web.doneat.app dan aplikasi.
+
+## Apakah tautan berbagi yang saya terima sebelumnya masih bisa dibuka?
+
+Ya. Tautan berbagi kini terbuka di web.doneat.app, dan tautan yang dibuat sebelumnya di off.rainif.com membawamu ke halaman yang sama. Tautan berbagi hanya berisi jam mulai dan jam selesai, tidak pernah gaji.
+
 ## Bahasa apa yang didukung?
 
 Sembilan belas, termasuk Inggris, Tionghoa Sederhana dan Tradisional, Jepang, Korea, Prancis, Jerman, Spanyol, Italia, Portugis, Rusia, Hindi, Marathi, Turki, Arab, Thai, Indonesia, dan Vietnam. Kunjungan pertama mengikuti bahasa browser; kamu bisa mengubahnya dari pemilih bahasa.
