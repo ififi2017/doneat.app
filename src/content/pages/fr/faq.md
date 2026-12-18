@@ -35,7 +35,7 @@ Vos horaires et votre salaire restent sur l'appareil par défaut. Sur iPhone et 
 
 ## Existe-t-il une app pour téléphone ou ordinateur ?
 
-Oui. iPhone, iPad et Mac sont sur l'[App Store](https://apps.apple.com/fr/app/id6802803318), Android sur [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat), Windows sur le [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Le minuteur navigateur est sur [off.rainif.com](https://off.rainif.com/fr). Choisissez celui que vous garderez réellement ouvert.
+Oui. iPhone, iPad et Mac sont sur l'[App Store](https://apps.apple.com/fr/app/id6802803318), Android sur [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat), Windows sur le [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Le minuteur navigateur est sur [web.doneat.app](https://web.doneat.app/fr/). Choisissez celui que vous garderez réellement ouvert.
 
 ## Puis-je utiliser DoneAt Plus à la fois sur iPhone et sur Android ?
 

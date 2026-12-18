@@ -203,6 +203,7 @@ export type NotFoundCopy = {
 export function notFoundApplyInlineScript(
   copy: Record<string, NotFoundCopy>,
   webAppOrigin: string,
+  trailingSlash = false,
 ): string {
   const utm = new URLSearchParams({
     utm_source: WEB_TIMER_UTM.source,
@@ -215,6 +216,7 @@ export function notFoundApplyInlineScript(
   var copy=${JSON.stringify(copy)};
   var web=${JSON.stringify(webAppOrigin)};
   var utm=${JSON.stringify(utm)};
+  var slash=${JSON.stringify(trailingSlash ? "/" : "")};
   var locale=fromPath(location.pathname)||fromBrowser();
   var c=copy[locale]||copy[${JSON.stringify(defaultLocale)}];
   document.documentElement.lang=locale;
@@ -230,7 +232,7 @@ export function notFoundApplyInlineScript(
   if (home) { home.textContent=c.home; home.setAttribute("href","/"+locale); }
   if (timer) {
     timer.textContent=c.timer;
-    timer.setAttribute("href",web+"/"+locale+"?"+utm);
+    timer.setAttribute("href",web+"/"+locale+slash+"?"+utm);
     timer.setAttribute("target","_blank");
     timer.setAttribute("rel","noopener noreferrer");
   }

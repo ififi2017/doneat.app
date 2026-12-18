@@ -35,7 +35,7 @@ DoneAt عدّاد تنازلي لنهاية العمل. تضع وقت الحضو
 
 ## هل توجد تطبيق لهاتفي أو حاسوبي؟
 
-نعم. iPhone وiPad وMac على [App Store](https://apps.apple.com/sa/app/id6802803318). Android على [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows على [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). مؤقت المتصفح على [off.rainif.com](https://off.rainif.com/ar). اختر ما ستتركه مفتوحًا فعلًا.
+نعم. iPhone وiPad وMac على [App Store](https://apps.apple.com/sa/app/id6802803318). Android على [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows على [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). مؤقت المتصفح على [web.doneat.app](https://web.doneat.app/ar/). اختر ما ستتركه مفتوحًا فعلًا.
 
 ## هل يمكنني استخدام DoneAt Plus على iPhone وAndroid معًا؟
 

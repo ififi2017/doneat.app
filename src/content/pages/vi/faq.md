@@ -35,7 +35,7 @@ Giờ làm và lương ở trên thiết bị theo mặc định. Trên iPhone v
 
 ## Có ứng dụng cho điện thoại hoặc máy tính không?
 
-Có. iPhone, iPad và Mac có trên [App Store](https://apps.apple.com/vn/app/id6802803318). Android có trên [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows có trên [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Bộ đếm trình duyệt ở [off.rainif.com](https://off.rainif.com/vi). Chọn cái bạn thực sự sẽ để mở.
+Có. iPhone, iPad và Mac có trên [App Store](https://apps.apple.com/vn/app/id6802803318). Android có trên [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows có trên [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Bộ đếm trình duyệt ở [web.doneat.app](https://web.doneat.app/vi/). Chọn cái bạn thực sự sẽ để mở.
 
 ## Tôi có dùng DoneAt Plus trên cả iPhone và Android được không?
 

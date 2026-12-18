@@ -35,7 +35,7 @@ DoneAt काम से छुट्टी की उलटी गिनती �
 
 ## क्या फ़ोन या कंप्यूटर के लिए ऐप है?
 
-हाँ। iPhone, iPad और Mac [App Store](https://apps.apple.com/in/app/id6802803318) पर हैं। Android [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) पर है। Windows [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) पर है। ब्राउज़र टाइमर [off.rainif.com](https://off.rainif.com/hi-IN) पर है। वही चुनें जिसे आप सच में खुला छोड़ेंगे।
+हाँ। iPhone, iPad और Mac [App Store](https://apps.apple.com/in/app/id6802803318) पर हैं। Android [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) पर है। Windows [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) पर है। ब्राउज़र टाइमर [web.doneat.app](https://web.doneat.app/hi-IN/) पर है। वही चुनें जिसे आप सच में खुला छोड़ेंगे।
 
 ## क्या DoneAt Plus iPhone और Android दोनों पर चलता है?
 

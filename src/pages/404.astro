@@ -9,6 +9,8 @@ import {
   siteConfig,
   t,
   webAppUrl,
+  webTimerOrigin,
+  isChina,
   type HallLocale,
 } from "../lib/config";
 import { notFoundApplyInlineScript, type NotFoundCopy } from "../lib/locale";
@@ -27,7 +29,7 @@ const copy = Object.fromEntries(
 ) as Record<HallLocale, NotFoundCopy>;
 
 const fallback = copy[defaultLocale];
-const applyScript = notFoundApplyInlineScript(copy, siteConfig.webAppUrl);
+const applyScript = notFoundApplyInlineScript(copy, webTimerOrigin, !isChina);
 ---
 
 <BaseLayout

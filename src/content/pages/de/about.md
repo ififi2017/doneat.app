@@ -9,7 +9,7 @@ intro: "Ein lokaler Schicht-Timer, den du offen lassen kannst. Kein DoneAt-Konto
 
 Restzeit, Fortschritt und optionaler Verdienst lassen sich besser verfolgen, wenn sie an einem ruhigen Ort zu finden sind. DoneAt ist dieses Werkzeug.
 
-Du kannst [im Browser starten](https://off.rainif.com/de) oder die App auf Smartphone oder Computer von der [Download-Seite](/de/download) holen.
+Du kannst [im Browser starten](https://web.doneat.app/de/) oder die App auf Smartphone oder Computer von der [Download-Seite](/de/download) holen.
 
 Off Work Countdown heißt jetzt DoneAt. Der Countdown ist derselbe; nur der Name an der Tür ist kürzer.
 

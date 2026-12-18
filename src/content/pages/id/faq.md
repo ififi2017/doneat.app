@@ -35,7 +35,7 @@ Jam kerja dan gaji tetap di perangkat secara bawaan. Di iPhone dan iPad kamu bis
 
 ## Apakah ada aplikasi untuk ponsel atau komputer?
 
-Ya. iPhone, iPad, dan Mac ada di [App Store](https://apps.apple.com/id/app/id6802803318). Android ada di [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows ada di [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Timer browser ada di [off.rainif.com](https://off.rainif.com/id). Pilih yang benar-benar akan kamu biarkan terbuka.
+Ya. iPhone, iPad, dan Mac ada di [App Store](https://apps.apple.com/id/app/id6802803318). Android ada di [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows ada di [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Timer browser ada di [web.doneat.app](https://web.doneat.app/id/). Pilih yang benar-benar akan kamu biarkan terbuka.
 
 ## Apakah DoneAt Plus bisa dipakai di iPhone dan Android sekaligus?
 

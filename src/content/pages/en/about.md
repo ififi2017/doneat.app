@@ -9,7 +9,7 @@ intro: "A local-first shift timer you can leave open. No DoneAt account, no ads 
 
 Remaining time, progress, and optional earnings are easier to hold when they sit in one calm place. DoneAt is that utility.
 
-You can [start in the browser](https://off.rainif.com/en), or keep it on a phone or computer from the [download](/en/download) page.
+You can [start in the browser](https://web.doneat.app/en/), or keep it on a phone or computer from the [download](/en/download) page.
 
 Off Work Countdown is now DoneAt. The countdown is the same; only the name on the door is shorter.
 

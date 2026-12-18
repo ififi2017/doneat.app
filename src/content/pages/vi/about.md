@@ -9,7 +9,7 @@ intro: "Bộ đếm ca ưu tiên dữ liệu trên máy, để mở cũng đư�
 
 Thời gian còn lại, tiến độ và thu nhập tùy chọn dễ nắm hơn khi cùng nằm ở một chỗ yên. DoneAt là tiện ích đó.
 
-Bạn có thể [bắt đầu trên trình duyệt](https://off.rainif.com/vi), hoặc giữ trên điện thoại hay máy tính từ trang [tải về](/vi/download).
+Bạn có thể [bắt đầu trên trình duyệt](https://web.doneat.app/vi/), hoặc giữ trên điện thoại hay máy tính từ trang [tải về](/vi/download).
 
 Off Work Countdown nay là DoneAt. Bộ đếm vẫn vậy; chỉ tên trên cửa ngắn hơn.
 

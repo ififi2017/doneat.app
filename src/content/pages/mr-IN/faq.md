@@ -35,7 +35,7 @@ DoneAt ही कामावरून सुटण्याची उलट म
 
 ## फोन किंवा संगणकासाठी अॅप आहे का?
 
-होय. iPhone, iPad आणि Mac [App Store](https://apps.apple.com/in/app/id6802803318) वर आहेत. Android [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) वर आहे. Windows [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) वर आहे. ब्राउझर टायमर [off.rainif.com](https://off.rainif.com/mr-IN) वर आहे. जे तुम्ही खरोखर उघडे ठेवाल ते निवडा.
+होय. iPhone, iPad आणि Mac [App Store](https://apps.apple.com/in/app/id6802803318) वर आहेत. Android [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) वर आहे. Windows [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) वर आहे. ब्राउझर टायमर [web.doneat.app](https://web.doneat.app/mr-IN/) वर आहे. जे तुम्ही खरोखर उघडे ठेवाल ते निवडा.
 
 ## iPhone आणि Android दोन्हीवर DoneAt Plus वापरता येतो का?
 

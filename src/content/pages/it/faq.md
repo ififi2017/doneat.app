@@ -35,7 +35,7 @@ Orari e stipendio restano sul dispositivo di default. Su iPhone e iPad puoi sinc
 
 ## C'è un'app per telefono o computer?
 
-Sì. iPhone, iPad e Mac sono su [App Store](https://apps.apple.com/it/app/id6802803318). Android è su [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows è su [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Il timer del browser è su [off.rainif.com](https://off.rainif.com/it). Scegli quello che effettivamente terrai aperto.
+Sì. iPhone, iPad e Mac sono su [App Store](https://apps.apple.com/it/app/id6802803318). Android è su [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows è su [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Il timer del browser è su [web.doneat.app](https://web.doneat.app/it/). Scegli quello che effettivamente terrai aperto.
 
 ## Posso usare DoneAt Plus sia su iPhone sia su Android?
 

@@ -9,7 +9,7 @@ intro: "Açık bırakabileceğin yerel bir vardiya sayacı. DoneAt hesabı yok; 
 
 Kalan süre, ilerleme ve isteğe bağlı kazanç tek bir sakin yerde durunca daha kolay takip edilir. DoneAt o araçtır.
 
-[Tarayıcıda başlayabilir](https://off.rainif.com/tr) ya da [indirme](/tr/download) sayfasından telefonda veya bilgisayarda tutabilirsin.
+[Tarayıcıda başlayabilir](https://web.doneat.app/tr/) ya da [indirme](/tr/download) sayfasından telefonda veya bilgisayarda tutabilirsin.
 
 Off Work Countdown artık DoneAt. Geri sayım aynı; kapıdaki ad daha kısa.
 

@@ -9,7 +9,7 @@ intro: "Un temporizador de turno local que puedes dejar abierto. Sin cuenta de D
 
 El tiempo restante, el progreso y las ganancias opcionales son más fáciles de seguir cuando están en un lugar tranquilo. DoneAt es esa utilidad.
 
-Puedes [empezar en el navegador](https://off.rainif.com/es) o conseguirlo en un teléfono u ordenador desde la página de [descargas](/es/download).
+Puedes [empezar en el navegador](https://web.doneat.app/es/) o conseguirlo en un teléfono u ordenador desde la página de [descargas](/es/download).
 
 Off Work Countdown ahora es DoneAt. La cuenta regresiva es la misma; solo el nombre en la puerta es más corto.
 
