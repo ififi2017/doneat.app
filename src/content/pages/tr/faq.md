@@ -35,7 +35,7 @@ Saatlerin ve maaşın varsayılan olarak cihazda kalır. iPhone ve iPad’de cih
 
 ## Telefonum veya bilgisayarım için uygulama var mı?
 
-Evet. iPhone, iPad ve Mac [App Store](https://apps.apple.com/tr/app/id6802803318)’da. Android [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)’de. Windows [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)’da. Tarayıcı zamanlayıcı [off.rainif.com](https://off.rainif.com/tr) adresinde. Gerçekten açık bırakacağın yeri seç.
+Evet. iPhone, iPad ve Mac [App Store](https://apps.apple.com/tr/app/id6802803318)’da. Android [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)’de. Windows [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)’da. Tarayıcı zamanlayıcı [web.doneat.app](https://web.doneat.app/tr/) adresinde. Gerçekten açık bırakacağın yeri seç.
 
 ## DoneAt Plus’ı hem iPhone’da hem Android’de kullanabilir miyim?
 

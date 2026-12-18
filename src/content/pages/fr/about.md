@@ -9,7 +9,7 @@ intro: "Un minuteur de quart local-first que vous pouvez laisser ouvert. Pas de 
 
 Le temps restant, la progression et les gains optionnels sont plus faciles à suivre quand ils sont dans une interface calme. DoneAt est cet utilitaire.
 
-Vous pouvez [commencer dans le navigateur](https://off.rainif.com/fr), ou garder l'app sur un téléphone ou ordinateur depuis la page [téléchargement](/fr/download).
+Vous pouvez [commencer dans le navigateur](https://web.doneat.app/fr/), ou garder l'app sur un téléphone ou ordinateur depuis la page [téléchargement](/fr/download).
 
 Off Work Countdown s'appelle maintenant DoneAt. Le compte à rebours est le même ; seul le nom a changé.
 

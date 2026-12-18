@@ -54,7 +54,7 @@ Validate FAQ with [Rich Results Test](https://search.google.com/test/rich-result
 
 ## Dual domain (interim)
 
-Default: keep the timer on `off.rainif.com`. Official-site CTAs to the timer use
+Since 2026-12-18 the official site's "open in the browser" links go to DoneAt 4.0 for the web (`web.doneat.app/{locale}/`); the mainland build keeps `off.rainif.com`. Classic stays online and stays in the structured data and `llms.txt`. The links use
 
 `utm_source=doneat.app&utm_medium=referral&utm_campaign=official-site&utm_content={header\|hall\|notfound}`
 

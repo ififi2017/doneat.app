@@ -39,7 +39,7 @@ Only if you choose to connect it, and then only sleep from Apple Health. From ve
 
 ## Is there an app for my phone or computer?
 
-Yes. iPhone, iPad and Mac are on the [App Store](https://apps.apple.com/us/app/id6802803318). Android is on [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows is on the [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). The browser timer is at [off.rainif.com](https://off.rainif.com/en). Choose whichever you will actually leave open.
+Yes. iPhone, iPad and Mac are on the [App Store](https://apps.apple.com/us/app/id6802803318). Android is on [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows is on the [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). The browser timer is at [web.doneat.app](https://web.doneat.app/en/). Choose whichever you will actually leave open.
 
 ## Can I use DoneAt Plus on both iPhone and Android?
 

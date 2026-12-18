@@ -35,7 +35,7 @@ DoneAt は退勤カウントダウンアプリです。出勤時間と退勤時�
 
 ## スマートフォンやパソコン用のアプリはありますか？
 
-はい。iPhone、iPad、Mac は [App Store](https://apps.apple.com/jp/app/id6802803318) で、Android は [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) で、Windows は [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) で入手できます。ブラウザタイマーは [off.rainif.com](https://off.rainif.com/ja) にあります。実際に開いておくものを選んでください。
+はい。iPhone、iPad、Mac は [App Store](https://apps.apple.com/jp/app/id6802803318) で、Android は [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) で、Windows は [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) で入手できます。ブラウザタイマーは [web.doneat.app](https://web.doneat.app/ja/) にあります。実際に開いておくものを選んでください。
 
 ## DoneAt Plus は iPhone と Android の両方で使えますか？
 

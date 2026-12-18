@@ -39,7 +39,7 @@ DoneAt 係放工倒數計時。填好返工同放工時間，就會顯示仲有�
 
 ## 手機或電腦上有應用程式？
 
-有。iPhone、iPad 同 Mac 喺 [App Store](https://apps.apple.com/hk/app/id6802803318)，Android 喺 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)，Windows 喺 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)。瀏覽器計時喺 [off.rainif.com](https://off.rainif.com/zh-HK)。揀一個你會真正開住嘅就得。
+有。iPhone、iPad 同 Mac 喺 [App Store](https://apps.apple.com/hk/app/id6802803318)，Android 喺 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)，Windows 喺 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)。瀏覽器計時喺 [web.doneat.app](https://web.doneat.app/zh-HK/)。揀一個你會真正開住嘅就得。
 
 ## DoneAt Plus 喺 iPhone 同 Android 上通用？
 

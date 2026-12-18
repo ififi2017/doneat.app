@@ -9,7 +9,7 @@ intro: "一個可以一直開住嘅本地優先放工倒數計時。唔使註冊
 
 仲剩幾耐、走咗幾多、可選嘅今日賺咗幾多，放喺同一個安靜嘅介面入面，呢一日會好過啲。DoneAt 就係嗰個可以一直開住嘅小工具。
 
-你可以[由瀏覽器開始](https://off.rainif.com/zh-HK)，亦可以去[下載](/zh-HK/download)頁將佢留喺手機或電腦上。
+你可以[由瀏覽器開始](https://web.doneat.app/zh-HK/)，亦可以去[下載](/zh-HK/download)頁將佢留喺手機或電腦上。
 
 Off Work Countdown 而家叫 DoneAt。倒數計時仲係嗰個倒數計時，門口嘅名短咗。
 

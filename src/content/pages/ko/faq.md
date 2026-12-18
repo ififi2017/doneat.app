@@ -35,7 +35,7 @@ DoneAt은 퇴근 카운트다운 앱입니다. 출근 시간과 퇴근 시간을
 
 ## 스마트폰이나 컴퓨터용 앱이 있나요?
 
-네. iPhone, iPad, Mac은 [App Store](https://apps.apple.com/kr/app/id6802803318)에서, Android는 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)에서, Windows는 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)에서 받을 수 있습니다. 브라우저 타이머는 [off.rainif.com](https://off.rainif.com/ko)에 있습니다. 실제로 열어둘 것을 선택하세요.
+네. iPhone, iPad, Mac은 [App Store](https://apps.apple.com/kr/app/id6802803318)에서, Android는 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)에서, Windows는 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)에서 받을 수 있습니다. 브라우저 타이머는 [web.doneat.app](https://web.doneat.app/ko/)에 있습니다. 실제로 열어둘 것을 선택하세요.
 
 ## iPhone과 Android에서 DoneAt Plus를 함께 쓸 수 있나요?
 

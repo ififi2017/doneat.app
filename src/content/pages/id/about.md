@@ -9,7 +9,7 @@ intro: "Timer sif yang mengutamakan perangkat dan bisa dibiarkan terbuka. Tanpa 
 
 Sisa waktu, kemajuan, dan penghasilan opsional lebih mudah dipegang kalau semuanya duduk di satu tempat yang tenang. DoneAt adalah utilitas itu.
 
-Kamu bisa [mulai di browser](https://off.rainif.com/id), atau menyimpannya di ponsel atau komputer dari halaman [unduh](/id/download).
+Kamu bisa [mulai di browser](https://web.doneat.app/id/), atau menyimpannya di ponsel atau komputer dari halaman [unduh](/id/download).
 
 Off Work Countdown sekarang DoneAt. Hitung mundurnya sama; yang lebih pendek hanya nama di pintu.
 

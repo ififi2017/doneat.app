@@ -39,7 +39,7 @@ DoneAt 是下班倒數計時。填好上班和下班時間，就會顯示還剩�
 
 ## 手機或電腦上有應用程式嗎？
 
-有。iPhone、iPad 和 Mac 在 [App Store](https://apps.apple.com/tw/app/id6802803318)，Android 在 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)，Windows 在 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)。瀏覽器計時在 [off.rainif.com](https://off.rainif.com/zh-TW)。選一個你會真正開著的就行。
+有。iPhone、iPad 和 Mac 在 [App Store](https://apps.apple.com/tw/app/id6802803318)，Android 在 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat)，Windows 在 [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ)。瀏覽器計時在 [web.doneat.app](https://web.doneat.app/zh-TW/)。選一個你會真正開著的就行。
 
 ## DoneAt Plus 能在 iPhone 和 Android 上通用嗎？
 

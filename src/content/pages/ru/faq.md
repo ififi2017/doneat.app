@@ -35,7 +35,7 @@ DoneAt — это обратный отсчёт до конца рабочего
 
 ## Есть приложение для телефона или компьютера?
 
-Да. iPhone, iPad и Mac есть в [App Store](https://apps.apple.com/ru/app/id6802803318). Android есть в [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows есть в [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Браузерный таймер на [off.rainif.com](https://off.rainif.com/ru). Выбирайте то, что реально будете держать открытым.
+Да. iPhone, iPad и Mac есть в [App Store](https://apps.apple.com/ru/app/id6802803318). Android есть в [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows есть в [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Браузерный таймер на [web.doneat.app](https://web.doneat.app/ru/). Выбирайте то, что реально будете держать открытым.
 
 ## Можно ли использовать DoneAt Plus и на iPhone, и на Android?
 

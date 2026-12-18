@@ -184,12 +184,24 @@ export const WEB_TIMER_UTM = {
   campaign: "official-site",
 } as const;
 
-/** Browser timer on off.rainif.com, with a stable UTM set for dual-domain SEO. */
+/**
+ * Where "open the web app" goes: DoneAt 4.0 for the web. The mainland site
+ * keeps Classic (off.rainif.com), which is what it has linked to so far.
+ * Classic stays `siteConfig.webAppUrl` for structured data and llms.txt.
+ */
+export const webTimerOrigin = isChina ? site.webAppUrl : site.webFourUrl;
+
+/** One locale's page on that origin; 4.0 for the web serves `/{locale}/`. */
+export function webTimerPath(locale: string): string {
+  return isChina ? `/${locale}` : `/${locale}/`;
+}
+
+/** The browser timer, with a stable UTM set so the official site's referrals can be told apart. */
 export function webAppUrl(
   locale: HallLocale,
   placement: WebTimerPlacement = "header",
 ): string {
-  const url = new URL(`${site.webAppUrl}/${locale}`);
+  const url = new URL(`${webTimerOrigin}${webTimerPath(locale)}`);
   url.searchParams.set("utm_source", WEB_TIMER_UTM.source);
   url.searchParams.set("utm_medium", WEB_TIMER_UTM.medium);
   url.searchParams.set("utm_campaign", WEB_TIMER_UTM.campaign);

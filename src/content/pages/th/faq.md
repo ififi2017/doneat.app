@@ -35,7 +35,7 @@ DoneAt คือตัวนับถอยหลังเวลาเลิก�
 
 ## มีแอปสำหรับโทรศัพท์หรือคอมพิวเตอร์ไหม?
 
-มี iPhone, iPad และ Mac อยู่บน [App Store](https://apps.apple.com/th/app/id6802803318) Android อยู่บน [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) Windows อยู่บน [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) ตัวจับเวลาในเบราว์เซอร์อยู่ที่ [off.rainif.com](https://off.rainif.com/th) เลือกอันที่คุณจะเปิดทิ้งไว้จริงๆ
+มี iPhone, iPad และ Mac อยู่บน [App Store](https://apps.apple.com/th/app/id6802803318) Android อยู่บน [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) Windows อยู่บน [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ) ตัวจับเวลาในเบราว์เซอร์อยู่ที่ [web.doneat.app](https://web.doneat.app/th/) เลือกอันที่คุณจะเปิดทิ้งไว้จริงๆ
 
 ## ใช้ DoneAt Plus บนทั้ง iPhone และ Android ได้ไหม?
 

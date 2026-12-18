@@ -35,7 +35,7 @@ Arbeitszeiten und Gehalt bleiben standardmäßig auf dem Gerät. Auf iPhone und 
 
 ## Gibt es eine App für Smartphone oder Computer?
 
-Ja. iPhone, iPad und Mac gibt es im [App Store](https://apps.apple.com/de/app/id6802803318). Android gibt es bei [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows gibt es im [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Der Browser-Timer ist unter [off.rainif.com](https://off.rainif.com/de) erreichbar. Nutze das, was du tatsächlich offen lässt.
+Ja. iPhone, iPad und Mac gibt es im [App Store](https://apps.apple.com/de/app/id6802803318). Android gibt es bei [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat). Windows gibt es im [Microsoft Store](https://apps.microsoft.com/detail/9PM0HJ2PP2LJ). Der Browser-Timer ist unter [web.doneat.app](https://web.doneat.app/de/) erreichbar. Nutze das, was du tatsächlich offen lässt.
 
 ## Kann ich DoneAt Plus auf iPhone und Android nutzen?
 

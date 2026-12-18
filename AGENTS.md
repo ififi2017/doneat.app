@@ -6,7 +6,7 @@
 
 - **工作区**：`/Users/zhengyuxuan/doneat-site`（本机文件夹不能叫 `*.app`，否则 macOS / Cursor 会当成应用包。GitHub 仓库仍是 `ififi2017/doneat.app`）。
 - **产品仓**（只读对照，不要改，除非用户明确要求）：`/Users/zhengyuxuan/Off-Work-Countdown`。产品计划是 [009](https://github.com/ififi2017/Off-Work-Countdown/blob/main/plans/iOS/009-doneat-platform-brand-domain.md)，搜索增长见 [Web 001](https://github.com/ififi2017/Off-Work-Countdown/blob/main/plans/Web/001-seo-search-growth.md)。
-- 本仓只做品牌门厅、商店下载和支持站。可交互倒计时仍在 `https://off.rainif.com`。
+- 本仓只做品牌门厅、商店下载和支持站。可交互倒计时在 4.0 网页版 `https://web.doneat.app`；经典版 `https://off.rainif.com` 继续保留。
 
 ## 已经有的（不要重做）
 
@@ -32,8 +32,8 @@ Astro 门厅、英中长文、下载页都已上线。接着改现有工程，�
 官网优先把人送到**客户端**，不是网页计时。
 
 - 首页主按钮是「看看各平台的 App」（zh-CN／zh-TW；zh-HK「睇吓各平台嘅 App」；en：See the apps）→ `/{lang}/download`。不要写回「详细了解客户端」（2026-12-05 审阅：不通）。该语言已有下载页就进自己的页；还没有文件时链接直接指向 `/en/download`，不 302。不要写成「看电脑版什么样」——下载页手机和电脑都有。
-- 「在浏览器里试试」用次要描边，仍去 `https://off.rainif.com/{lang}`。下载页不要再放这两颗按钮。
-- 商店徽章顺序是 **App Store → Google Play → Microsoft Store**（2026-10-19 Android 上架后加入 Google Play；国内站不显示 Google Play）。顶栏「打开网页版」仍去网页计时。
+- 「在浏览器里试试」用次要描边，去 4.0 网页版 `https://web.doneat.app/{lang}/`（2026-12-18 用户要求；国内站仍去 `https://off.rainif.com/{lang}`）。下载页不要再放这两颗按钮。
+- 商店徽章顺序是 **App Store → Google Play → Microsoft Store**（2026-10-19 Android 上架后加入 Google Play；国内站不显示 Google Play）。顶栏「打开网页版」同样去 4.0 网页版。
 - 首页整页（`.shift-page`）不可选中文字；下载 / FAQ / 关于等长文页照常可选。
 - 首页结构见文末「2026-12-05 4.0 官网」。窄屏按语言起始边对齐，RTL 跟随阅读方向。可五连击的品牌 mark 在收尾章（米色圆角底）用内联 SVG；官方商店徽章在收尾章。顶栏跟随系统明暗，不要用 `backdrop-filter`（Chromium 会在栏里画出神秘方框）。
 - 窄屏页脚可以折成多行，导航、社交图标、署名都居中。桌面仍左导航，右侧是社交图标 + 署名。
@@ -76,7 +76,7 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 - 英文门厅：DoneAt + `Know when your time is yours` + Work Shift Countdown。
 - 中文门厅（zh-CN / zh-TW / zh-HK）：DoneAt + 原创品牌句 + 该语功能行。简中「几点下班，心里有数」，台湾「幾點下班，心裡有數」，香港「幾點放工，心裡有數」。不要英文字面直译。
 - 其他门厅：DoneAt + 各语品牌句 + `hall.json` 里的功能行。品牌句要像当地话，不要英文字面直译。功能行仍独立。
-- 首页首屏文字按钮：主按钮「看看各平台的 App」进下载页；次按钮「在浏览器里试试」进 `https://off.rainif.com/{lang}`。商店徽章顺序是 **App Store → Google Play → Microsoft Store**。
+- 首页首屏文字按钮：主按钮「看看各平台的 App」进下载页；次按钮「在浏览器里试试」进 `https://web.doneat.app/{lang}/`。商店徽章顺序是 **App Store → Google Play → Microsoft Store**。
   - App Store：仓内 `assets/badges/app-store/{black\|white}/{apple-locale}.svg`。浅色页用 black 标，深色页用 white 标。语言映射见 `hall.json`；`hi-IN`、`ar` 回退 `en-us`。链接用 id **`6802803318`**，storefront 跟语言走（简中 `/cn/`）。不要把 listing slug（`下班倒计时` / `off-work-countdown`）写死当品牌。若带 Apple 的 `itscg` / `itsct` / `mttnsubad` 就保留。
   - Google Play：仓内 `assets/badges/google-play/{locale}.png`（Google 官方 PNG，只有深色一版，明暗页通用；各语言透明边不一致，`scripts/fetch-badges.mjs` 只裁透明边，不改图形）。高 40px 与 App Store 标齐平。语言映射见 `hall.json` 的 `googlePlayBadgeLocale`。链接 `https://play.google.com/store/apps/details?id=com.rainif.doneat`，统计事件 `google_play_open`。国内站（`isChina`）不显示。
   - Microsoft Store：官方 badge 脚本 + 仓内 SVG 兜底，链到 `https://apps.microsoft.com/detail/9PM0HJ2PP2LJ`。脚本挂了 SVG 仍可点。不要在徽章下再叠一条重复文字链。
@@ -97,7 +97,7 @@ S0–S4 都已完成（S4 上线 2026-08-30）。以下按阶段保留仍然有�
 - 隐私：品牌 DoneAt；联系邮箱只写 `hello@doneat.app`（已接通）。不要展示 `offwork@rainif.com`。
 - About / How it works / Download：DoneAt；无 GitHub 直装；无网页 vs 桌面对照表。下载页商店徽章 + 手机和电脑演示 + iPhone 功能区（当前为 3.2.0：小组件与实时活动、月历排班与节假日、免费 Apple Watch、倒计时）+ 手机/电脑对照（included / limited / absent）+ 「为何要用原生」。语气不贬网页版。下载页首屏手机自 2026-12-05 起两种状态都是 4.0「现在」画面（见文末 4.0 一节），review 录屏与 timer loop 不再上页。
 - Chrome 扩展（`site.json` 的 `chromeWebStoreUrl`）只在下载页系统要求下方和 GitHub Releases 并列一条文字链接，不做商店徽章、不进首页和平台行。它不是主要收入来源，不要抬高权重。
-- 「返回 / 打开计时」指向 `https://off.rainif.com`，不要在本域绕回。
+- 「返回 / 打开计时」指向 4.0 网页版 `https://web.doneat.app`，不要在本域绕回。
 - 没有该页文件的语言：门厅链接直接指向已有正文（现为各语自己的页；缺文件时指向 `/en/{page}`），不 302 `/{lang}/{page}`。**不要** 301 到不存在的 URL。hreflang 和 sitemap 只列磁盘上有文件的语言，`x-default` 指向英文页。
 - 日文门厅点 FAQ → `/ja/faq`。繁中门厅进自己的 `/zh-TW` 或 `/zh-HK` 长文，不跳简中。
 
