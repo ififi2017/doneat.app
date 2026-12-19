@@ -4,7 +4,7 @@ description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawa
 heading: "Kebijakan privasi"
 intro: "Halaman ini menjelaskan bagaimana DoneAt menyimpan dan memproses informasi: situs resmi, timer web, dan aplikasi di iPhone, iPad, Android, Mac, dan Windows."
 updatedLabel: "Terakhir diperbarui"
-updated: "10 Desember 2026"
+updated: "20 Desember 2026"
 ---
 
 ## Data yang disimpan DoneAt
@@ -108,7 +108,9 @@ Daftar peristiwa produk lengkap tersedia di repositori sumber terbuka produk. Pe
 
 [web.doneat.app](https://web.doneat.app) adalah DoneAt 4.0 di browser. Jam kerja, lembur, gaji, dan preferensimu disimpan di penyimpanan lokal browser itu dan tidak dikirim ke server. Tidak ada akun, dan tidak ada yang disinkronkan dengan aplikasi.
 
-Ia tidak memasang cookie, tidak menampilkan iklan, dan tidak memakai analitik. Halamannya berupa file statis yang di-host di Cloudflare. Sepotong kecil kode server hanya mengarahkanmu ke halaman dalam bahasamu, menyiapkan pratinjau tautan untuk tautan berbagi, dan menjawab pemeriksaan Apple yang memungkinkan aplikasi iPhone membuka tautan berbagi. Kode itu tidak menyimpan apa pun, dan pencatatan log-nya dimatikan. Cloudflare dapat memproses informasi koneksi biasa seperti alamat IP menurut kebijakan privasinya sendiri.
+Ia tidak memasang cookie dan tidak menampilkan iklan. Untuk melihat fitur mana yang dipakai orang, ia menyimpan sekelompok kecil penghitung agregat, seperti situs resmi. Peristiwa berasal dari daftar tetap yang publik — misalnya `now_open`, `setup_start`, `share_open`, atau `share_land` — dan bertambah per hari. Permintaan hanya membawa nama peristiwa. Ia tidak mencakup pengenal pengguna, sesi, bahasa, jam kerja, atau gaji, dan tidak bisa dipakai untuk mengidentifikasi atau melacak seseorang. Jika browsermu mengirim Global Privacy Control (GPC) atau “Jangan Lacak” (Do Not Track, DNT), tidak ada yang dihitung. Daftar lengkapnya ada di [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts).
+
+Halamannya berupa file statis yang di-host di Cloudflare. Sepotong kecil kode server mengarahkanmu ke halaman dalam bahasamu, menyiapkan pratinjau tautan untuk tautan berbagi, menjawab pemeriksaan Apple yang memungkinkan aplikasi iPhone membuka tautan berbagi, dan menambahkan satu ke penghitung harian itu di database Cloudflare D1. Selain penghitung, kode itu tidak menyimpan apa pun, dan pencatatan log-nya dimatikan. Cloudflare dapat memproses informasi koneksi biasa seperti alamat IP menurut kebijakan privasinya sendiri.
 
 Untuk menghapus datamu, hapus data situs ini di browser.
 
@@ -150,7 +152,7 @@ DoneAt memakai layanan berikut untuk meng-host halaman, mengukur situs resmi dan
 - Upstash — penyimpanan jumlah peristiwa agregat harian untuk situs resmi dan timer web
 - GitHub — kode sumber, informasi rilis, dan pemeriksaan pembaruan untuk build desktop yang didistribusikan lewat GitHub
 - Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone atau iPad, Layanan Lokasi untuk Otomatisasi Tempat Kerja saat kamu menyalakannya, serta Apple Kesehatan saat kamu mengizinkan DoneAt membaca tidurmu
-- Cloudflare — hosting DoneAt di web (web.doneat.app)
+- Cloudflare — hosting DoneAt di web (web.doneat.app) dan penyimpanan penghitung agregat harian untuk peristiwanya
 - Microsoft — distribusi dan pembaruan untuk cantuman Microsoft Store yang kamu buka
 - Cermin unduhan pihak ketiga, dipakai hanya saat kamu memilihnya dari build desktop yang didistribusikan lewat GitHub
 - Layanan sosial pihak ketiga yang kamu pilih saat berbagi hitung mundur

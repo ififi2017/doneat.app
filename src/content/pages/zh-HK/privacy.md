@@ -4,7 +4,7 @@ description: "DoneAt 點樣預設將資料保存喺本地、喺 iPhone 同 iPad 
 heading: "私隱政策"
 intro: "呢頁講解 DoneAt 點樣儲存同處理資訊：官網、網頁計時，同埋 iPhone、iPad、Android、Mac 同 Windows 上嘅應用程式。"
 updatedLabel: "最後更新"
-updated: "2026 年 12 月 10 日"
+updated: "2026 年 12 月 20 日"
 ---
 
 ## DoneAt 儲存嘅資料
@@ -108,7 +108,9 @@ Google Play 處理購買同自願提交嘅評分。DoneAt 唔會取得信用卡�
 
 [web.doneat.app](https://web.doneat.app) 是瀏覽器裡的 DoneAt 4.0。你的上下班時間、加班、薪金和偏好設定都儲存在該瀏覽器的本機儲存空間，不會傳送到伺服器。它沒有帳戶，也不會和各個 App 同步。
 
-它不設定 Cookie、不顯示廣告，也不使用分析。頁面是寄存在 Cloudflare 上的靜態檔案。伺服器端只有一小段程式，用來把你帶到你的語言的頁面、為分享連結準備連結預覽，以及回應 Apple 的檢查，讓 iPhone App 可以開啟分享連結。這段程式不儲存任何資料，記錄功能也是關閉的。Cloudflare 可能會按其私隱政策處理一般的連線資料，例如 IP 位址。
+它不設定 Cookie，也不顯示廣告。為了解大家使用哪些功能，它和官網一樣保留少量合計計數器。事件來自固定的公開清單——例如 `now_open`、`setup_start`、`share_open` 或 `share_land`——並按日累加。請求只攜帶事件名稱，不包含用戶標識、工作階段、語言、上下班時間或薪金，無法用於識別或追蹤個人。如果你的瀏覽器傳送「全域私隱控制」（GPC）或「請勿追蹤」（DNT），就不會計數。完整清單見 [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts)。
+
+頁面是寄存在 Cloudflare 上的靜態檔案。伺服器端只有一小段程式，用來把你帶到你的語言的頁面、為分享連結準備連結預覽、回應 Apple 的檢查讓 iPhone App 可以開啟分享連結，並在 Cloudflare D1 資料庫裡為上述按日計數加一。除了這些計數，這段程式不儲存任何資料，記錄功能也是關閉的。Cloudflare 可能會按其私隱政策處理一般的連線資訊，例如 IP 位址。
 
 要刪除你的資料，請在瀏覽器中清除這個網站的資料。
 
@@ -150,7 +152,7 @@ DoneAt 用以下服務嚟託管頁面、衡量官網同網頁計時、分發應�
 - Upstash — 官網同網頁計時嘅每日合計事件計數儲存
 - GitHub — 原始碼、版本資訊、GitHub 分發桌面版本嘅更新檢查
 - Apple — 透過 App Store 同 StoreKit 進行應用程式分發、Plus 付款同購買驗證，當你喺 iPhone 或 iPad 上揀啟用嘅時候嘅私人 iCloud 同步，你開啟工作地點自動化嘅時候用嘅定位服務，同埋你允許 DoneAt 讀取睡眠嘅時候用嘅 Apple 健康
-- Cloudflare — 寄存網頁版 DoneAt（web.doneat.app）
+- Cloudflare — 寄存網頁版 DoneAt（web.doneat.app）並儲存其按日合計事件計數
 - Microsoft — 你打開嘅 Microsoft Store 列表嘅分發同更新
 - 第三方下載鏡像，只喺你由 GitHub 分發嘅桌面版本揀嘅時候使用
 - 你分享倒數計時嘅時候揀嘅第三方社交服務

@@ -4,7 +4,7 @@ description: "Como o DoneAt armazena dados localmente por padrão, oferece sincr
 heading: "Política de Privacidade"
 intro: "Esta página explica como o DoneAt armazena e processa informações: o site oficial, o temporizador web e os apps no iPhone, iPad, Android, Mac e Windows."
 updatedLabel: "Última atualização"
-updated: "10 de dezembro de 2026"
+updated: "20 de dezembro de 2026"
 ---
 
 ## Dados armazenados pelo DoneAt
@@ -108,7 +108,9 @@ A lista completa de eventos de produto está disponível no repositório de cód
 
 [web.doneat.app](https://web.doneat.app) é o DoneAt 4.0 no navegador. Seus horários, horas extras, salário e preferências ficam no armazenamento local desse navegador e não são enviados a um servidor. Não há contas, e nada é sincronizado com os apps.
 
-Ele não define cookies, não mostra anúncios e não usa análises. As páginas são arquivos estáticos hospedados na Cloudflare. Um pequeno trecho de código de servidor apenas envia você para a página no seu idioma, prepara a prévia do link para um link compartilhado e responde à verificação da Apple que permite ao app de iPhone abrir links compartilhados. Esse código não armazena nada, e seu registro de logs está desativado. A Cloudflare pode processar informações de conexão comuns, como um endereço IP, sob sua própria política de privacidade.
+Ele não define cookies e não mostra anúncios. Para ver quais recursos as pessoas usam, mantém um pequeno conjunto de contadores agregados, como o site oficial. Os eventos vêm de uma lista fixa e pública — por exemplo `now_open`, `setup_start`, `share_open` ou `share_land` — e são incrementados por dia. A solicitação carrega apenas o nome do evento. Não inclui um identificador de usuário, sessão, idioma, horários ou salário, e não pode ser usada para identificar ou rastrear uma pessoa. Se o seu navegador enviar o Controle Global de Privacidade (GPC) ou “Não rastrear” (DNT), nada é contado. A lista completa está em [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts).
+
+As páginas são arquivos estáticos hospedados na Cloudflare. Um pequeno trecho de código de servidor envia você para a página no seu idioma, prepara a prévia do link para um link compartilhado, responde à verificação da Apple que permite ao app de iPhone abrir links compartilhados e soma um a esses contadores diários em um banco de dados Cloudflare D1. Além dos contadores, não armazena nada, e seu registro de logs está desativado. A Cloudflare pode processar informações de conexão comuns, como um endereço IP, sob sua própria política de privacidade.
 
 Para excluir seus dados, limpe os dados deste site no seu navegador.
 
@@ -150,7 +152,7 @@ O DoneAt usa os seguintes serviços para hospedar páginas, medir o site oficial
 - Upstash — armazenamento de contagens de eventos agregados diários para o site oficial e o temporizador web
 - GitHub — código fonte, informações de lançamento e verificações de atualização para versões desktop distribuídas pelo GitHub
 - Apple — distribuição de apps, pagamentos do Plus e verificação de compras através da App Store e StoreKit, sincronização privada do iCloud quando você escolhe ativá-la no iPhone ou iPad, Serviços de Localização para a Automação do local de trabalho quando você a ativa, e Apple Saúde quando você permite que o DoneAt leia seu sono
-- Cloudflare — hospedagem do DoneAt na web (web.doneat.app)
+- Cloudflare — hospedagem do DoneAt na web (web.doneat.app) e armazenamento de seus contadores diários agregados de eventos
 - Microsoft — distribuição e atualizações para a listagem da Microsoft Store que você abre
 - Um mirror de download de terceiros, usado apenas quando você o escolhe de uma versão desktop distribuída pelo GitHub
 - O serviço social de terceiros que você escolhe ao compartilhar uma contagem regressiva

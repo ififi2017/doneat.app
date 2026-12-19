@@ -4,7 +4,7 @@ description: "DoneAt이 기본적으로 데이터를 로컬에 저장하는 방�
 heading: "개인정보 보호정책"
 intro: "이 페이지에서는 DoneAt이 정보를 저장·처리하는 방법을 설명합니다: 공식 사이트, 웹 타이머, iPhone, iPad, Android, Mac, Windows 앱."
 updatedLabel: "최종 업데이트"
-updated: "2026년 12월 10일"
+updated: "2026년 12월 20일"
 ---
 
 ## DoneAt이 저장하는 데이터
@@ -108,7 +108,9 @@ iPhone과 iPad에서 Apple이 App Store를 통해 Plus 구독과 일회성 구�
 
 [web.doneat.app](https://web.doneat.app)은 브라우저에서 쓰는 DoneAt 4.0입니다. 근무 시간, 야근, 급여, 환경설정은 해당 브라우저의 로컬 스토리지에 저장되며 서버로 보내지 않습니다. 계정이 없고, 앱과 동기화되지 않습니다.
 
-쿠키를 설정하지 않고, 광고를 표시하지 않으며, 분석도 사용하지 않습니다. 페이지는 Cloudflare에서 호스팅하는 정적 파일입니다. 서버 쪽의 작은 코드는 사용자 언어의 페이지로 보내고, 공유 링크의 링크 미리보기를 준비하고, iPhone 앱이 공유 링크를 열 수 있게 하는 Apple의 확인에 응답하는 일만 합니다. 이 코드는 아무것도 저장하지 않으며 로깅은 꺼져 있습니다. Cloudflare는 자체 개인정보 보호정책에 따라 IP 주소 같은 일반적인 연결 정보를 처리할 수 있습니다.
+쿠키를 설정하지 않고 광고를 표시하지 않습니다. 어떤 기능이 쓰이는지 파악하기 위해 공식 사이트처럼 소수의 집계 카운터를 사용합니다. 이벤트는 고정된 공개 목록에서 옵니다. 예: `now_open`, `setup_start`, `share_open`, `share_land`. 날마다 증가합니다. 요청에는 이벤트 이름만 포함됩니다. 사용자 식별자, 세션, 언어, 근무 시간, 급여는 포함되지 않으며 개인을 식별하거나 추적하는 데 사용할 수 없습니다. 브라우저가 Global Privacy Control(GPC)이나 추적 안 함(Do Not Track, DNT)을 보내면 아무것도 집계되지 않습니다. 전체 목록은 [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts)에 있습니다.
+
+페이지는 Cloudflare에서 호스팅하는 정적 파일입니다. 서버 쪽의 작은 코드는 사용자 언어의 페이지로 보내고, 공유 링크의 링크 미리보기를 준비하고, iPhone 앱이 공유 링크를 열 수 있게 하는 Apple의 확인에 응답하고, Cloudflare D1 데이터베이스의 이 일별 카운터에 1을 더하는 일을 합니다. 카운터 외에는 아무것도 저장하지 않으며 로깅은 꺼져 있습니다. Cloudflare는 자체 개인정보 보호정책에 따라 IP 주소 같은 일반적인 연결 정보를 처리할 수 있습니다.
 
 데이터를 삭제하려면 브라우저에서 이 사이트의 데이터를 지웁니다.
 
@@ -150,7 +152,7 @@ DoneAt은 다음 서비스를 사용해 페이지를 호스팅하고, 공식 사
 - Upstash — 공식 사이트와 웹 타이머의 일일 집계 이벤트 카운트 저장
 - GitHub — 소스 코드, 릴리스 정보, GitHub 배포 데스크톱 버전의 업데이트 확인
 - Apple — App Store와 StoreKit을 통한 앱 배포, Plus 결제와 구매 확인, iPhone 또는 iPad에서 활성화한 경우 개인 iCloud 동기화, 켠 경우 근무지 자동화를 위한 위치 서비스, DoneAt이 수면을 읽도록 허용한 경우 Apple 건강
-- Cloudflare — 웹용 DoneAt(web.doneat.app)의 호스팅
+- Cloudflare — 웹용 DoneAt(web.doneat.app)의 호스팅 및 일별 집계 이벤트 카운터의 저장
 - Microsoft — 연 Microsoft Store 목록의 배포와 업데이트
 - 타사 다운로드 미러, GitHub 배포 데스크톱 버전에서 선택한 경우에만 사용
 - 카운트다운을 공유할 때 선택한 타사 소셜 서비스

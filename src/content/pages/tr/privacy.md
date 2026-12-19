@@ -4,7 +4,7 @@ description: "DoneAt veriyi varsayılan olarak yerelde tutar, iPhone ve iPad’d
 heading: "Gizlilik ilkesi"
 intro: "Bu sayfa DoneAt’in bilgiyi nasıl sakladığını ve işlediğini açıklar: resmî site, web zamanlayıcı ve iPhone, iPad, Android, Mac ile Windows uygulamaları."
 updatedLabel: "Son güncelleme"
-updated: "10 Aralık 2026"
+updated: "20 Aralık 2026"
 ---
 
 ## DoneAt’in sakladığı veri
@@ -108,7 +108,9 @@ Olay listesinin tamamı bu depoda [`src/lib/analytics-events.ts`](https://github
 
 [web.doneat.app](https://web.doneat.app), tarayıcıdaki DoneAt 4.0’dır. Saatlerin, fazla mesain, maaşın ve tercihlerin o tarayıcının yerel depolamasında tutulur ve bir sunucuya gönderilmez. Hesap yoktur ve uygulamalarla hiçbir şey eşitlenmez.
 
-Çerez koymaz, reklam göstermez ve analiz kullanmaz. Sayfalar Cloudflare’da barındırılan statik dosyalardır. Küçük bir sunucu kodu yalnızca seni kendi dilindeki sayfaya gönderir, bir paylaşım bağlantısı için bağlantı önizlemesini hazırlar ve iPhone uygulamasının paylaşım bağlantılarını açmasını sağlayan Apple denetimini yanıtlar. Bu kod hiçbir şey saklamaz ve günlük kaydı tutması kapalıdır. Cloudflare, kendi gizlilik ilkesine göre IP adresi gibi olağan bağlantı bilgisini işleyebilir.
+Çerez koymaz ve reklam göstermez. İnsanların hangi özellikleri kullandığını görmek için resmî site gibi küçük bir toplu sayaç kümesi tutar. Olaylar sabit, herkese açık bir listeden gelir — örneğin `now_open`, `setup_start`, `share_open` veya `share_land` — ve güne göre artar. İstek yalnızca olay adını taşır. Kullanıcı tanımlayıcısı, oturum, dil, saat veya maaş içermez ve bir kişiyi tanımlamak veya izlemek için kullanılamaz. Tarayıcın Global Privacy Control (GPC) veya “Do Not Track” (İzlenmeme isteği, DNT) gönderirse hiçbir şey sayılmaz. Listenin tamamı [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts) dosyasındadır.
+
+Sayfalar Cloudflare’da barındırılan statik dosyalardır. Küçük bir sunucu kodu seni kendi dilindeki sayfaya gönderir, bir paylaşım bağlantısı için bağlantı önizlemesini hazırlar, iPhone uygulamasının paylaşım bağlantılarını açmasını sağlayan Apple denetimini yanıtlar ve bu günlük sayaçlara Cloudflare D1 veritabanında bir ekler. Sayaçlar dışında hiçbir şey saklamaz ve günlük kaydı tutması kapalıdır. Cloudflare, kendi gizlilik ilkesine göre IP adresi gibi olağan bağlantı bilgisini işleyebilir.
 
 Verini silmek için tarayıcıdan bu sitenin verisini temizle.
 
@@ -150,7 +152,7 @@ DoneAt sayfaları barındırmak, resmî siteyi ve web zamanlayıcıyı ölçmek,
 - Upstash — resmî site ve web zamanlayıcı için günlük toplu olay sayılarının saklanması
 - GitHub — kaynak kodu, sürüm bilgisi ve GitHub üzerinden dağıtılan masaüstü derlemelerin güncelleme denetimleri
 - Apple — uygulama dağıtımı, App Store ve StoreKit üzerinden Plus ödemeleri ve satın alma doğrulaması, iPhone veya iPad’de açmayı seçtiğinde özel iCloud eşitlemesi, açtığında İş Yeri Otomasyonu için Konum Servisleri ve DoneAt’in uykunu okumasına izin verdiğinde Apple Sağlık
-- Cloudflare — Web’de DoneAt’in (web.doneat.app) barındırılması
+- Cloudflare — Web’de DoneAt’in (web.doneat.app) barındırılması ve günlük toplu olay sayaçlarının saklanması
 - Microsoft — açtığın Microsoft Store listesinin dağıtımı ve güncellemeleri
 - Yalnızca GitHub üzerinden dağıtılan bir masaüstü derlemeden seçtiğinde kullanılan üçüncü taraf bir indirme yansısı
 - Bir geri sayım paylaşırken seçtiğin üçüncü taraf sosyal hizmet

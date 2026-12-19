@@ -4,7 +4,7 @@ description: "How DoneAt stores data locally by default, offers optional private
 heading: "Privacy Policy"
 intro: "This page explains how DoneAt stores and processes information: the official site, the web timer, and the apps on iPhone, iPad, Android, Mac and Windows."
 updatedLabel: "Last updated"
-updated: "10 December 2026"
+updated: "20 December 2026"
 ---
 
 ## Data stored by DoneAt
@@ -119,7 +119,9 @@ The complete product event list is available in the product’s open-source repo
 
 [web.doneat.app](https://web.doneat.app) is DoneAt 4.0 in the browser. Your hours, overtime, salary and preferences are kept in that browser’s local storage and are not sent to a server. There are no accounts, and nothing syncs with the apps.
 
-It sets no cookies, shows no ads and uses no analytics. The pages are static files hosted on Cloudflare. A small piece of server code only sends you to the page in your language, prepares the link preview for a share link, and answers Apple’s check that lets the iPhone app open share links. That code stores nothing, and its logging is turned off. Cloudflare may process ordinary connection information such as an IP address under its own privacy policy.
+It sets no cookies and shows no ads. To see which features people use, it keeps a small set of aggregate counters, like the official site. Events come from a fixed, public list — for example `now_open`, `setup_start`, `share_open` or `share_land` — and are added up by day. The request carries only the event name. It does not include a user identifier, session, language, hours or salary, and cannot be used to identify or track a person. If your browser sends Global Privacy Control or Do Not Track, nothing is counted. The complete list is in [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts).
+
+The pages are static files hosted on Cloudflare. A small piece of server code sends you to the page in your language, prepares the link preview for a share link, answers Apple’s check that lets the iPhone app open share links, and adds one to those daily counts in a Cloudflare D1 database. Apart from the counts it stores nothing, and its logging is turned off. Cloudflare may process ordinary connection information such as an IP address under its own privacy policy.
 
 To delete your data, clear this site’s data in your browser.
 
@@ -169,7 +171,7 @@ DoneAt uses the following services to host pages, measure the official site and 
 - Apple — app distribution, Plus payments and purchase verification through the App Store and StoreKit, private iCloud sync when you choose to enable it on iPhone or iPad, Location Services for Workplace Automation when you turn it on, and Apple Health when you allow DoneAt to read your sleep
 - Google — Android distribution and updates, Plus purchases and purchase verification through Google Play, purchase-state notifications through Cloud Pub/Sub, optional ratings and reviews, system backups where provided by Google, and ads on the web timer in a browser tab through Google AdSense
 - Cloudflare — hosting Android purchase verification, optional review-access authentication and their databases
-- Cloudflare — hosting of DoneAt on the web (web.doneat.app)
+- Cloudflare — hosting of DoneAt on the web (web.doneat.app) and storage of its daily aggregate event counts
 - Microsoft — distribution and updates for the Microsoft Store listing you open
 - A third-party download mirror, used only when you choose it from a GitHub-distributed desktop build
 - The third-party social service you choose when sharing a countdown

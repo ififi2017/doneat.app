@@ -4,7 +4,7 @@ description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng
 heading: "Chính sách quyền riêng tư"
 intro: "Trang này giải thích DoneAt lưu và xử lý thông tin thế nào: trang chính thức, bộ đếm web, và ứng dụng trên iPhone, iPad, Android, Mac và Windows."
 updatedLabel: "Cập nhật lần cuối"
-updated: "10 tháng 12 năm 2026"
+updated: "20 tháng 12 năm 2026"
 ---
 
 ## Dữ liệu DoneAt lưu
@@ -108,7 +108,9 @@ Danh sách sự kiện sản phẩm đầy đủ có trong kho mã nguồn mở 
 
 [web.doneat.app](https://web.doneat.app) là DoneAt 4.0 trên trình duyệt. Giờ làm, tăng ca, lương và tùy chọn của bạn được lưu trong bộ nhớ cục bộ của trình duyệt đó và không được gửi tới máy chủ. Không có tài khoản, và không có gì đồng bộ với các ứng dụng.
 
-Nó không đặt cookie, không hiển thị quảng cáo và không dùng phân tích. Các trang là tệp tĩnh được lưu trữ trên Cloudflare. Một đoạn mã máy chủ nhỏ chỉ đưa bạn tới trang bằng ngôn ngữ của bạn, chuẩn bị bản xem trước liên kết cho liên kết chia sẻ, và trả lời bước kiểm tra của Apple cho phép ứng dụng iPhone mở liên kết chia sẻ. Đoạn mã đó không lưu gì, và việc ghi nhật ký của nó đã tắt. Cloudflare có thể xử lý thông tin kết nối thông thường như địa chỉ IP theo chính sách quyền riêng tư của riêng họ.
+Nó không đặt cookie và không hiển thị quảng cáo. Để biết người ta dùng tính năng nào, nó giữ một tập nhỏ bộ đếm tổng hợp, giống trang chính thức. Sự kiện đến từ một danh sách cố định, công khai — ví dụ `now_open`, `setup_start`, `share_open` hoặc `share_land` — và tăng theo ngày. Yêu cầu chỉ mang tên sự kiện. Nó không gồm mã định danh người dùng, phiên, ngôn ngữ, giờ làm hoặc lương, và không dùng để nhận diện hoặc theo dõi một người. Nếu trình duyệt của bạn gửi Global Privacy Control (GPC) hoặc “Không theo dõi” (Do Not Track, DNT), sẽ không có gì được đếm. Danh sách đầy đủ nằm tại [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts).
+
+Các trang là tệp tĩnh được lưu trữ trên Cloudflare. Một đoạn mã máy chủ nhỏ đưa bạn tới trang bằng ngôn ngữ của bạn, chuẩn bị bản xem trước liên kết cho liên kết chia sẻ, trả lời bước kiểm tra của Apple cho phép ứng dụng iPhone mở liên kết chia sẻ, và cộng thêm một vào các bộ đếm theo ngày đó trong cơ sở dữ liệu Cloudflare D1. Ngoài các bộ đếm, nó không lưu gì, và việc ghi nhật ký của nó đã tắt. Cloudflare có thể xử lý thông tin kết nối thông thường như địa chỉ IP theo chính sách quyền riêng tư của riêng họ.
 
 Để xóa dữ liệu của bạn, hãy xóa dữ liệu trang này trong trình duyệt.
 
@@ -150,7 +152,7 @@ DoneAt dùng các dịch vụ sau để lưu trữ trang, đo trang chính thứ
 - Upstash — lưu số đếm sự kiện tổng hợp theo ngày cho trang chính thức và bộ đếm web
 - GitHub — mã nguồn, thông tin phát hành, và kiểm tra cập nhật cho bản dựng máy tính phân phối qua GitHub
 - Apple — phân phối ứng dụng, thanh toán Plus và xác minh mua qua App Store và StoreKit, đồng bộ iCloud riêng khi bạn chọn bật trên iPhone hoặc iPad, Dịch vụ định vị cho Tự động hóa nơi làm việc khi bạn bật nó, và Apple Sức khỏe khi bạn cho phép DoneAt đọc giấc ngủ của bạn
-- Cloudflare — lưu trữ DoneAt trên web (web.doneat.app)
+- Cloudflare — lưu trữ DoneAt trên web (web.doneat.app) và lưu các bộ đếm sự kiện tổng hợp theo ngày
 - Microsoft — phân phối và cập nhật cho trang Microsoft Store mà bạn mở
 - Một máy nhân bản tải xuống bên thứ ba, chỉ dùng khi bạn chọn nó từ bản dựng máy tính phân phối qua GitHub
 - Dịch vụ xã hội bên thứ ba mà bạn chọn khi chia sẻ bộ đếm ngược

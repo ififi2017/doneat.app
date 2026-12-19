@@ -4,7 +4,7 @@ description: "Come DoneAt memorizza i dati localmente di default, offre sincroni
 heading: "Informativa sulla privacy"
 intro: "Questa pagina spiega come DoneAt memorizza ed elabora le informazioni: il sito ufficiale, il timer web e le app su iPhone, iPad, Android, Mac e Windows."
 updatedLabel: "Ultimo aggiornamento"
-updated: "10 dicembre 2026"
+updated: "20 dicembre 2026"
 ---
 
 ## Dati memorizzati da DoneAt
@@ -108,7 +108,9 @@ La lista completa degli eventi di prodotto è disponibile nel repository open so
 
 [web.doneat.app](https://web.doneat.app) è DoneAt 4.0 nel browser. I tuoi orari, lo straordinario, lo stipendio e le preferenze sono conservati nel local storage di quel browser e non vengono inviati a un server. Non ci sono account, e nulla si sincronizza con le app.
 
-Non imposta cookie, non mostra annunci e non usa analisi. Le pagine sono file statici ospitati su Cloudflare. Una piccola porzione di codice lato server si limita a inviarti alla pagina nella tua lingua, a preparare l'anteprima del link per un link condiviso e a rispondere al controllo di Apple che permette all'app iPhone di aprire i link condivisi. Quel codice non memorizza nulla, e la sua registrazione dei log è disattivata. Cloudflare può trattare informazioni di connessione ordinarie, come un indirizzo IP, secondo la propria informativa sulla privacy.
+Non imposta cookie e non mostra annunci. Per capire quali funzioni usano le persone, tiene un piccolo insieme di contatori aggregati, come il sito ufficiale. Gli eventi provengono da una lista fissa e pubblica — ad esempio `now_open`, `setup_start`, `share_open` o `share_land` — e vengono incrementati per giorno. La richiesta porta solo il nome dell'evento. Non include un identificatore utente, sessione, lingua, orari o stipendio, e non può essere usata per identificare o tracciare una persona. Se il tuo browser invia Global Privacy Control (GPC) o «Non tracciare» (DNT), non viene conteggiato nulla. La lista completa è in [`src/lib/analytics-events.ts`](https://github.com/ififi2017/doneat-web/blob/main/src/lib/analytics-events.ts).
+
+Le pagine sono file statici ospitati su Cloudflare. Una piccola porzione di codice lato server ti invia alla pagina nella tua lingua, prepara l'anteprima del link per un link condiviso, risponde al controllo di Apple che permette all'app iPhone di aprire i link condivisi e aggiunge uno a questi contatori giornalieri in un database Cloudflare D1. A parte i contatori, non memorizza nulla, e la sua registrazione dei log è disattivata. Cloudflare può trattare informazioni di connessione ordinarie, come un indirizzo IP, secondo la propria informativa sulla privacy.
 
 Per eliminare i tuoi dati, cancella i dati di questo sito nel tuo browser.
 
@@ -150,7 +152,7 @@ DoneAt usa i seguenti servizi per ospitare pagine, misurare il sito ufficiale e 
 - Upstash — archiviazione dei conteggi di eventi aggregati giornalieri per il sito ufficiale e il timer web
 - GitHub — codice sorgente, informazioni sui rilasci e controlli di aggiornamento per build desktop distribuite da GitHub
 - Apple — distribuzione app, pagamenti Plus e verifica acquisti tramite App Store e StoreKit, sincronizzazione privata iCloud quando scegli di attivarla su iPhone o iPad, Localizzazione per l'Automazione del luogo di lavoro quando la attivi, e Apple Salute quando consenti a DoneAt di leggere il tuo sonno
-- Cloudflare — hosting di DoneAt sul web (web.doneat.app)
+- Cloudflare — hosting di DoneAt sul web (web.doneat.app) e archiviazione dei suoi contatori giornalieri aggregati degli eventi
 - Microsoft — distribuzione e aggiornamenti per l'inserzione Microsoft Store che apri
 - Un mirror di download di terze parti, usato solo quando lo scegli da una build desktop distribuita da GitHub
 - Il servizio social di terze parti che scegli quando condividi un conto alla rovescia
