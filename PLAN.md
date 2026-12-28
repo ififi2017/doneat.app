@@ -426,3 +426,7 @@
 - [ ] 4.0 上架当天把 `ios4Live` 改为 `true`；Watch 截图重拍后重跑 `scripts/v4-media.mjs`。
 - [ ] th、ar、hi-IN、mr-IN、vi 的 4.0 商店文案尚未经母语者审阅（随商店文案一起）。
 
+## 2026-12-28 IndexNow（分支 `feat/indexnow`）
+
+- [x] 生产部署上线后由 `.github/workflows/indexnow.yml` 比对线上页面，只把内容有变化或已移除的页面通知 IndexNow；与部署分开运行，失败不影响网站。规则见 `docs/seo.md` 的「IndexNow」。不含国内站与 `off.rainif.com`。
+- [ ] 合并后核对第一次运行：应送出全部 sitemap 页面一次，IndexNow 回应 200 或 202。
