@@ -8,10 +8,28 @@ jobs:
   diagnose:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3]
     steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - run: |
-          for u in https://doneat.app/robots.txt https://doneat.app/sitemap-index.xml https://doneat.app/sitemap-0.xml https://doneat.app/en https://doneat.app/en/faq https://doneat.app/ja/privacy https://web.doneat.app/sitemap.xml https://web.doneat.app/en/ https://doneat.app/sitemap-0.xml; do
-            echo "== $u"
-            curl -sS -m 20 -A indexnow-deploy-check -D - -o body "$u" | grep -iE '^(HTTP|server|cf-|x-vercel|content-type|retry-after|age)' | tr -d '\r' || true
-            head -c 200 body | tr '\n' ' '; echo; sleep 1
-          done
+          cat > "$RUNNER_TEMP/d.mjs" <<'J'
+          const o = 'https://doneat.app';
+          const get = async (u, note) => {
+            const r = await fetch(u, { redirect: 'manual', headers: { 'User-Agent': 'indexnow-deploy-check', 'Accept-Language': 'en' } });
+            const t = await r.text(); const h = r.headers;
+            if (r.status !== 200 || note) console.log(note ?? '', r.status, u, JSON.stringify({ server: h.get('server'), mit: h.get('cf-mitigated'), vmit: h.get('x-vercel-mitigated'), vid: h.get('x-vercel-id'), ray: h.get('cf-ray'), ra: h.get('retry-after') }), r.status === 200 ? '' : t.replace(/\s+/g, ' ').slice(0, 300));
+            return [r.status, t];
+          };
+          for (const p of ['/61061a74a661578003dd125e519a0d6f.txt', '/sitemap-index.xml', '/sitemap-0.xml']) await get(o + p, 'seq');
+          const [, xml] = await get(o + '/sitemap-0.xml', 'again');
+          const urls = [...xml.matchAll(/<loc>([^<]+)/g)].map(m => m[1]).slice(0, 40);
+          const c = {}; const q = [...urls];
+          await Promise.all([1, 2, 3, 4].map(async () => { for (let u; (u = q.shift());) { const [s] = await get(u); c[s] = (c[s] ?? 0) + 1; } }));
+          console.log('pages', JSON.stringify(c));
+          J
+          node "$RUNNER_TEMP/d.mjs"
