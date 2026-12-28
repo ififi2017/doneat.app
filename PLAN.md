@@ -428,5 +428,6 @@
 
 ## 2026-12-28 IndexNow（分支 `feat/indexnow`）
 
-- [x] 生产部署上线后由 `.github/workflows/indexnow.yml` 比对线上页面，只把内容有变化或已移除的页面通知 IndexNow；与部署分开运行，失败不影响网站。规则见 `docs/seo.md` 的「IndexNow」。不含国内站与 `off.rainif.com`。
-- [ ] 合并后核对第一次运行：应送出全部 sitemap 页面一次，IndexNow 回应 200 或 202。
+- [x] 生产部署上线后由 `.github/workflows/indexnow.yml` 比对该次部署的构建结果，只把内容有变化或已移除的页面通知 IndexNow；与部署分开运行，失败不影响网站。规则见 `docs/seo.md` 的「IndexNow」。不含国内站与 `off.rainif.com`。
+- [x] 第一次运行（#69 合并后）没有送出：读线上 sitemap 时被 Cloudflare 的机器人验证挡下（403）。改为读同一提交的构建结果，不动 Cloudflare 设置。
+- [ ] 上述修正合并后核对运行：应送出全部 sitemap 页面一次，IndexNow 回应 200 或 202。
