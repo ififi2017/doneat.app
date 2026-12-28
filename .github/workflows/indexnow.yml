@@ -1,64 +1,17 @@
 name: IndexNow
-# After Vercel puts a new production version live, tell IndexNow which pages
-# changed. It runs apart from the deploy, so a failure here never affects the
-# site. How it works: docs/seo.md, "IndexNow".
+# Temporary diagnosis on a branch: reads public pages, sends nothing.
 on:
-  deployment_status:
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: 'Only list the changed pages, send nothing'
-        type: boolean
-        default: true
 permissions:
   contents: read
-  actions: read
-concurrency:
-  group: indexnow
-  cancel-in-progress: false
 jobs:
-  notify:
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+  diagnose:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    env:
-      STATE: indexnow-state/state.json
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Get the page fingerprints of the last submission
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO_ID: ${{ github.repository_id }}
-        run: |
-          mkdir -p "$(dirname "$STATE")"
-          # Forks can upload artifacts under any name; take only this repo's own.
-          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=indexnow-state&per_page=100" --jq \
-            "[.artifacts[] | select(.expired == false and .workflow_run.head_repository_id == $REPO_ID)] | sort_by(.created_at) | last | .id // empty")
-          if [ -n "$id" ]; then
-            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/state.zip"
-            unzip -o "$RUNNER_TEMP/state.zip" -d "$(dirname "$STATE")"
-          fi
-      - name: Send the changed pages
-        env:
-          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
-        run: |
-          node scripts/indexnow.mjs --origin https://doneat.app \
-            --sitemap https://doneat.app/sitemap-index.xml \
-            --key-file public/61061a74a661578003dd125e519a0d6f.txt \
-            --state "$STATE" $DRY_RUN
-      - name: Keep the fingerprints for next time
-        if: ${{ !inputs.dry_run }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: indexnow-state
-          path: ${{ env.STATE }}
-          if-no-files-found: ignore
-          overwrite: true
-          retention-days: 90
+      - run: |
+          for u in https://doneat.app/robots.txt https://doneat.app/sitemap-index.xml https://doneat.app/sitemap-0.xml https://doneat.app/en https://doneat.app/en/faq https://doneat.app/ja/privacy https://web.doneat.app/sitemap.xml https://web.doneat.app/en/ https://doneat.app/sitemap-0.xml; do
+            echo "== $u"
+            curl -sS -m 20 -A indexnow-deploy-check -D - -o body "$u" | grep -iE '^(HTTP|server|cf-|x-vercel|content-type|retry-after|age)' | tr -d '\r' || true
+            head -c 200 body | tr '\n' ' '; echo; sleep 1
+          done
