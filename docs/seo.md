@@ -28,6 +28,19 @@ The hall `<title>` is `homeTitle` in `locales/chrome.json`: brand, the local fun
 
 `@astrojs/sitemap` emits `sitemap-index.xml` / `sitemap-0.xml`. There is no need for a second index at `/sitemap.xml`.
 
+## IndexNow
+
+After each production deploy, `.github/workflows/indexnow.yml` tells [IndexNow](https://www.indexnow.org/) which pages changed. Bing, Yandex, Naver, Seznam and Yep share these notices; Google does not take part, so Search Console and the sitemap still matter there. A notice asks for a crawl and does not promise indexing.
+
+- **When**: Vercel reports a `Production` deployment as `success` (GitHub's `deployment_status` event). Previews are skipped. The workflow is separate from the deploy, so a failed notice never affects the site. It depends on the `deployment_status` events toggle in the Vercel project's Git settings, which is on by default.
+- **What**: `scripts/indexnow.mjs` reads the live `sitemap-index.xml` and every page in it, and compares title, metadata, JSON-LD, links, image texts and visible text with the last submission. Rebuilt CSS or JavaScript does not count as a change. Pages that left the sitemap are sent only when they now answer 404, 410 or a redirect.
+- **State**: the last fingerprints are the workflow artifact `indexnow-state`, kept 90 days. With none (the first run, or 90 days without a deploy) every page is sent once.
+- **Key**: `public/61061a74a661578003dd125e519a0d6f.txt`. IndexNow keys are public by design. To replace it, add a file named after the new key with the key as its content, and update the path in the workflow. `public/dc1ac1da834e28a14b81caa1c0543213.txt` is not an IndexNow key.
+- **Failures**: a busy or unreachable IndexNow gives a warning, and the next deploy sends the same pages again. A refused key or list, or an unreadable sitemap, fails the run.
+- **By hand**: Actions → IndexNow → Run workflow. It lists the changed pages and sends nothing unless "dry run" is unticked.
+
+Only `doneat.app` is sent. The China site (`doneat.com.cn`) and `off.rainif.com` are not covered; `web.doneat.app` has its own copy in `doneat-web`.
+
 ## Hreflang policy
 
 - **Hall** `/{lang}`: 19 locales, plus `x-default` → `https://doneat.app/` (the root, which middleware 302s to the hall matching `Accept-Language`, with `Vary: Accept-Language`). That is Google's documented x-default use for an auto-redirecting home page. It pointed at `/en` until 2026-09-25; the timer domain showed that setup leaves the root indexed as a separate English page (see the product repo's `plans/Web/001-seo-search-growth.md` §7-2). HTML (`BaseLayout`) and sitemap xhtml links use the same helper (`src/lib/hreflang.ts`).

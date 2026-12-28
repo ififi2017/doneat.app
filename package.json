@@ -14,7 +14,8 @@
     "seo:check": "node scripts/check-seo.mjs && node scripts/check-links.mjs",
     "links:check": "node scripts/check-links.mjs",
     "links:live": "node scripts/check-links-live.mjs",
-    "links:test": "node --test scripts/check-links.test.mjs"
+    "links:test": "node --test scripts/check-links.test.mjs",
+    "indexnow:test": "node --test scripts/indexnow.test.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",
