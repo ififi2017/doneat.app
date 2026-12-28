@@ -32,6 +32,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: npm
+      # The pages are read from a build of the deployed commit, not from the live
+      # site, where Cloudflare challenges automated visitors.
+      - run: npm ci
+      - run: npm run build
       - name: Get the page fingerprints of the last submission
         env:
           GH_TOKEN: ${{ github.token }}
@@ -50,7 +55,7 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: |
           node scripts/indexnow.mjs --origin https://doneat.app \
-            --sitemap https://doneat.app/sitemap-index.xml \
+            --dist dist --sitemap sitemap-index.xml \
             --key-file public/61061a74a661578003dd125e519a0d6f.txt \
             --state "$STATE" $DRY_RUN
       - name: Keep the fingerprints for next time
