@@ -4,14 +4,14 @@ description: "How DoneAt stores data locally by default, offers optional private
 heading: "Privacy Policy"
 intro: "This page explains how DoneAt stores and processes information: the official site, the web timer, and the apps on iPhone, iPad, Android, Mac and Windows."
 updatedLabel: "Last updated"
-updated: "20 December 2026"
+updated: "31 December 2026"
 ---
 
 ## Data stored by DoneAt
 
 Your schedules, salary, records, Focus data and preferences are stored locally by default: in the browser’s local storage on the web timer, and in the application’s data on iPhone, iPad, Android, Mac and Windows. DoneAt does not provide product accounts or send this work information to DoneAt servers. Separate purchase verification and optional review authentication are described below.
 
-On iPhone and iPad, you can choose to turn on iCloud sync. It stores your schedules, records, salary, reminder preferences, appearance, language, life profile and Focus data in your private iCloud database under your Apple Account. Notification authorization, biometric protection, Live Activity settings, the current work timer and onboarding state stay on each device. Android, the web timer, Mac and Windows do not participate in this iCloud sync.
+On iPhone and iPad, you can choose to turn on iCloud sync. It stores your schedules, records, salary, life profile, Focus data and all your settings, including reminders, Live Activities, the clock-off card and automation settings, in your private iCloud database under your Apple Account. A few things always stay on each device: workplaces (their names, coordinates and ranges), your end-of-day moods, whether Apple Health is connected, system permissions and biometric protection. Android, the web timer, Mac and Windows do not participate in this iCloud sync.
 
 The countdown, progress and earnings estimate are calculated on your device from this information.
 
@@ -24,7 +24,8 @@ This typically includes:
 - Notification and reminder preferences
 - Language and appearance
 - Workplace Automation (iPhone, from version 4.0, optional): saved workplaces, arrival and departure events, and the source details of work times you adopt — see below
-- Sleep from Apple Health (iPhone and iPad, from version 4.0, optional): read only to show your sleep in the app — see below
+- End-of-day mood (iPhone and iPad, from version 4.1, optional): the emoji you tap when you finish work, kept on the device — see below
+- Apple Health (iPhone and iPad, optional): sleep is read to show it in the app (from version 4.0); work-related moods are written and read only if you connect them (from version 4.1) — see below
 
 ## Optional iCloud sync
 
@@ -46,18 +47,37 @@ A detected time changes your hours only when you adopt it, or when you turn on a
 
 Shortcuts actions for arriving at and leaving work don’t use DoneAt’s location access; the Shortcuts automation you set up decides when to run them. Notifications about arrivals, departures and questions never include a workplace name, an address or pay.
 
-## Sleep from Apple Health
+## End-of-day mood
 
-From version 4.0, on iPhone and iPad you can choose to connect Apple Health under Life profile › Sleep each night. This is optional and off by default; when you connect, the system’s Health permission screen asks for your consent.
+From version 4.1, when you finish work you can tap an emoji to note how the day felt. Your moods are stored on that device only: they are not synced through iCloud and are not included in backup exports. You can clear all of them at any time under Me › Clock-off card.
 
-- DoneAt reads sleep and no other Health data, and it never writes to Apple Health.
-- The sleep it reads is worked out on that device only, while a page is showing it: Days shows how long you slept each night, and the average of your last 30 nights sets your waking time in Life. It is discarded when the app goes to the background and read again the next time it is shown.
-- These figures are not uploaded, not saved in your records, not part of iCloud sync, and do not appear in backups, exported records files, weekly or monthly reports, share images, widgets or Apple Watch. No DoneAt server receives them, and they are not given to any third party.
+If you connect Apple Health on your first clock-off card, each day’s mood is also saved to Apple Health — see the next section.
+
+## Apple Health
+
+On iPhone and iPad, DoneAt can work with Apple Health in two ways: reading your sleep (from version 4.0) and logging work-related moods (from version 4.1). Both are optional and off by default, and the system’s Health permission screen asks for your consent before DoneAt gets any access.
+
+### Sleep
+
+You can connect sleep under Life profile › Sleep each night.
+
+- Sleep is read only. DoneAt uses it to show how long you slept each night, to work out your waking hours, and, when you haven’t entered a bedtime, to estimate how long you have left tonight.
+- Sleep is worked out on that device while a page is showing it, and it is not saved or synced: it is not uploaded, not saved in your records, not part of iCloud sync, and does not appear in backups, exported records files, weekly or monthly reports, share images, widgets or Apple Watch.
 - Only two things sync and back up with your settings: the sleep source you chose (Apple Health or your own figure), and the hours per night you entered yourself. If you choose to use the 30-night average as your own figure, it is rounded to the half hour and becomes the figure you entered; it is then handled like any other setting and does not update on its own.
 - Each device asks for permission and reads on its own. A device that cannot read sleep from Apple Health uses the figure you entered and labels it as an estimate. On a Mac, DoneAt does not read Apple Health.
-- DoneAt does not use your sleep for advertising and gives no health advice.
 
-You can turn off DoneAt’s access at any time in the Health app or in system settings, or switch the sleep source back to your own figure in DoneAt.
+### Mood
+
+- DoneAt asks for access to State of Mind only if you choose Connect on your first clock-off card. It then asks to both read and write State of Mind.
+- Once connected, DoneAt writes one work-related mood to Apple Health each day, and reads back only work-related entries to show them in the app.
+- If you don’t connect, your moods stay only on the device, in DoneAt.
+
+### Both
+
+- No DoneAt server receives your Health data, and DoneAt does not give it to any third party.
+- DoneAt does not use your Health data for advertising and gives no health advice.
+
+You can turn off DoneAt’s access at any time in the Health app or in system settings, or switch the sleep source back to your own figure in DoneAt. Moods already written to Apple Health stay in the Health app, where you can view or delete them.
 
 ## Android backups and device transfers
 
@@ -137,11 +157,17 @@ The URL of a share link contains only the start and end times. It does not conta
 
 Share links open on web.doneat.app. The preview image shown for a link is drawn from the start and end times in the link and nothing else. Share links made earlier on off.rainif.com are sent on to the same page.
 
+When a friend opens your share link on an iPhone, it may open in DoneAt’s App Clip. The App Clip shows the countdown and lets them compare finishing times with you. It makes no network requests and has no analytics.
+
+In Messages, the DoneAt iMessage app sends countdown bubbles and stickers. It reads only today’s shift and does not read your conversations.
+
 If you choose to share through a third-party social service, that service’s privacy policy applies.
 
 ## Apps on your phone and computer
 
 The iPhone, iPad, Android, Mac and Windows apps do not collect usage analytics.
+
+On iPhone and iPad, crash and performance summaries stay on the device for up to 30 days and are not sent anywhere. Reporting a problem from the app only opens a draft email; nothing is sent unless you send it yourself.
 
 A desktop build installed from GitHub checks for a newer release when it starts. The request contains no account, salary or usage data, and an installer is downloaded only after you confirm an update. If GitHub cannot be reached directly, you may choose to retry through a third-party mirror. Updates downloaded through either channel are signature-checked before installation.
 
@@ -153,7 +179,7 @@ On Android, DoneAt may ask Google Play to show a review prompt after a completed
 
 ## Widgets, Live Activities and device protection
 
-Widgets and Live Activities use the information needed to show your timer and progress, including Focus information where applicable. They do not include salary. Local notifications also omit salary, and Workplace Automation notifications also omit workplace names and addresses. Sleep from Apple Health never appears in widgets, Live Activities or on Apple Watch. These surfaces may be visible on your Home Screen or Lock Screen; you can manage their visibility and notification permissions in the app and system settings.
+Widgets and Live Activities use the information needed to show your timer and progress, including Focus information where applicable. Only two widgets can show pay, Earned Today and Earned This Period, and only after you tap the eye. Other widgets and Live Activities do not include salary. Local notifications also omit salary, and Workplace Automation notifications also omit workplace names and addresses. Sleep from Apple Health never appears in widgets, Live Activities or on Apple Watch. These surfaces may be visible on your Home Screen or Lock Screen; you can manage their visibility and notification permissions in the app and system settings.
 
 When DoneAt asks you to authenticate to protect earnings or records, authentication is handled by the device through supported biometrics (such as Face ID, Touch ID or Android fingerprint or face authentication) or a device PIN, pattern or password. DoneAt receives the authentication result, not your biometric data or passcode. This protection is configured separately on each device.
 
@@ -168,7 +194,7 @@ DoneAt uses the following services to host pages, measure the official site and 
 - Vercel — hosting of the official site and the web timer; page-view and performance measurement on both
 - Upstash — storage of daily aggregate event counts for the official site and the web timer
 - GitHub — source code, release information, and update checks for GitHub-distributed desktop builds
-- Apple — app distribution, Plus payments and purchase verification through the App Store and StoreKit, private iCloud sync when you choose to enable it on iPhone or iPad, Location Services for Workplace Automation when you turn it on, and Apple Health when you allow DoneAt to read your sleep
+- Apple — app distribution, Plus payments and purchase verification through the App Store and StoreKit, private iCloud sync when you choose to enable it on iPhone or iPad, Location Services for Workplace Automation when you turn it on, and Apple Health when you allow DoneAt to read your sleep, or to read and write work-related moods
 - Google — Android distribution and updates, Plus purchases and purchase verification through Google Play, purchase-state notifications through Cloud Pub/Sub, optional ratings and reviews, system backups where provided by Google, and ads on the web timer in a browser tab through Google AdSense
 - Cloudflare — hosting Android purchase verification, optional review-access authentication and their databases
 - Cloudflare — hosting of DoneAt on the web (web.doneat.app) and storage of its daily aggregate event counts
@@ -184,7 +210,7 @@ On iPhone and iPad, uninstalling removes the data stored on that device. If you 
 
 On iPhone, deleting a workplace removes its location from DoneAt. Delete Automation Data, at the bottom of the Workplace Automation page, removes saved workplaces, events, pending times and days marked as working elsewhere from the device, and turns automation off. Turning off Location Detection stops monitoring. Adopted work times and their source details stay in your records until you change or delete them. Uninstalling removes everything stored on the device.
 
-DoneAt keeps nothing read from Apple Health, so there is no sleep data in DoneAt to delete. Your sleep stays in the Health app, where you manage it.
+DoneAt keeps no sleep read from Apple Health, so there is no sleep data in DoneAt to delete. You can clear all your end-of-day moods under Me › Clock-off card. Moods DoneAt has written to Apple Health stay in the Health app, where you manage them.
 
 On Android, you can remove records in Records & Data. Clearing app storage or uninstalling removes its local app data. Exported files must be deleted separately. System backup copies may remain under your device or account’s backup settings and may restore data when you reinstall or move to another device; manage those copies through the system backup provider. DoneAt cannot delete them for you. Deleting app data or uninstalling does not cancel a subscription; manage subscriptions in the store where you purchased them.
 

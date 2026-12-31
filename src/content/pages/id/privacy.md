@@ -4,14 +4,14 @@ description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawa
 heading: "Kebijakan privasi"
 intro: "Halaman ini menjelaskan bagaimana DoneAt menyimpan dan memproses informasi: situs resmi, timer web, dan aplikasi di iPhone, iPad, Android, Mac, dan Windows."
 updatedLabel: "Terakhir diperbarui"
-updated: "20 Desember 2026"
+updated: "31 Desember 2026"
 ---
 
 ## Data yang disimpan DoneAt
 
 Informasi yang kamu masukkan disimpan secara lokal secara bawaan: di penyimpanan lokal browser pada timer web, dan di data aplikasi di iPhone, iPad, Android, Mac, dan Windows. DoneAt tidak menyediakan akun produk dan tidak mengirim informasi ini ke server DoneAt.
 
-Di iPhone dan iPad, kamu bisa memilih menyalakan sinkronisasi iCloud. Ia menyimpan jadwal, catatan, gaji, preferensi pengingat, tampilan, bahasa, profil hidup, dan data Fokus di basis data iCloud pribadimu di bawah Akun Apple. Otorisasi notifikasi, perlindungan biometrik, pengaturan Live Activity, timer kerja saat ini, dan status pengaturan awal tetap di masing-masing perangkat. Timer web, aplikasi Android, Mac, dan aplikasi Windows tetap lokal dan bukan bagian dari sinkronisasi ini.
+Di iPhone dan iPad, kamu bisa memilih menyalakan sinkronisasi iCloud. Setelah menyala, jadwal, catatan, gaji, profil hidup, data Fokus, dan semua pengaturanmu, termasuk pengingat, Live Activity, kartu selesai kerja, dan pengaturan otomatisasi, disimpan di database iCloud pribadimu di bawah Akun Apple-mu. Yang selalu tetap hanya di tiap perangkat: tempat kerja (nama, koordinat, dan jangkauan), suasana hati pulang kerja, status koneksi Apple Kesehatan, izin sistem, dan perlindungan biometrik. Android, timer web, Mac, dan Windows tidak ikut dalam sinkronisasi iCloud ini.
 
 Hitung mundur, kemajuan, dan perkiraan penghasilan dihitung di perangkat kamu dari informasi ini.
 
@@ -24,7 +24,8 @@ Biasanya mencakup:
 - Preferensi notifikasi dan pengingat
 - Bahasa dan tampilan
 - Otomatisasi Tempat Kerja (iPhone, mulai versi 4.0, opsional): tempat kerja yang disimpan, peristiwa tiba dan pergi, serta detail sumber jam kerja yang kamu terapkan — lihat di bawah
-- Tidur dari Apple Kesehatan (iPhone dan iPad, mulai versi 4.0, opsional): hanya dibaca untuk menampilkan tidurmu di aplikasi — lihat di bawah
+- Suasana hati pulang kerja (iPhone dan iPad, mulai versi 4.1, opsional): emoji yang kamu ketuk saat selesai kerja, disimpan di perangkat — lihat di bawah
+- Apple Kesehatan (iPhone dan iPad, opsional): tidur dibaca untuk ditampilkan di aplikasi (mulai versi 4.0); suasana hati terkait kerja hanya ditulis dan dibaca jika kamu menghubungkannya (mulai versi 4.1) — lihat di bawah
 
 ## Sinkronisasi iCloud opsional
 
@@ -46,18 +47,37 @@ Waktu terdeteksi hanya mengubah jam kerjamu saat kamu menerapkannya, atau saat k
 
 Tindakan Pintasan untuk tiba di dan meninggalkan tempat kerja tidak memakai akses lokasi DoneAt; otomatisasi Pintasan yang kamu siapkan yang menentukan kapan tindakan itu dijalankan. Notifikasi tentang kedatangan, kepergian, dan pertanyaan tidak pernah memuat nama tempat kerja, alamat, atau gaji.
 
-## Tidur dari Apple Kesehatan
+## Suasana hati pulang kerja
 
-Mulai versi 4.0, di iPhone dan iPad kamu bisa memilih menghubungkan Apple Kesehatan di Profil hidup › Tidur per malam. Ini opsional dan mati secara bawaan; saat kamu menghubungkannya, layar izin Kesehatan milik sistem meminta persetujuanmu.
+Mulai versi 4.1, saat selesai kerja kamu bisa mengetuk sebuah emoji untuk mencatat bagaimana harimu. Suasana hatimu hanya disimpan di perangkat itu: tidak disinkronkan lewat iCloud dan tidak masuk ekspor cadangan. Kamu bisa menghapus semuanya kapan saja di Saya › Kartu selesai kerja.
 
-- DoneAt membaca tidur dan tidak membaca data Kesehatan lain, serta tidak pernah menulis ke Apple Kesehatan.
-- Tidur yang dibaca diolah hanya di perangkat itu, selama sebuah halaman menampilkannya: halaman Hari menampilkan berapa lama kamu tidur setiap malam, dan rata-rata 30 malam terakhirmu menentukan jam bangunmu di halaman Hidup. Data itu dibuang saat aplikasi masuk ke latar belakang dan dibaca lagi saat berikutnya ditampilkan.
-- Angka-angka ini tidak diunggah, tidak disimpan di catatanmu, bukan bagian dari sinkronisasi iCloud, dan tidak muncul di cadangan, berkas catatan yang diekspor, laporan mingguan atau bulanan, gambar berbagi, widget, atau Apple Watch. Tidak ada server DoneAt yang menerimanya, dan angka itu tidak diberikan kepada pihak ketiga mana pun.
+Jika kamu menghubungkan Apple Kesehatan di kartu selesai kerja pertamamu, suasana hati setiap hari juga disimpan ke Apple Kesehatan — lihat bagian berikutnya.
+
+## Apple Kesehatan
+
+Di iPhone dan iPad, DoneAt bisa memakai Apple Kesehatan dengan dua cara: membaca tidurmu (mulai versi 4.0) dan mencatat suasana hati terkait kerja (mulai versi 4.1). Keduanya opsional dan mati secara bawaan, dan layar izin Kesehatan milik sistem meminta persetujuanmu sebelum DoneAt mendapat akses apa pun.
+
+### Tidur
+
+Kamu bisa menghubungkan tidur di Profil hidup › Tidur per malam.
+
+- Tidur hanya dibaca. DoneAt memakainya untuk menampilkan berapa lama kamu tidur tiap malam, menghitung jam bangunmu, dan, jika kamu belum mengisi jam tidur, memperkirakan berapa lama sisa malam ini.
+- Tidur hanya dihitung di perangkat itu selama sebuah halaman menampilkannya, dan tidak disimpan maupun disinkronkan: tidak diunggah, tidak disimpan di catatanmu, tidak ikut sinkronisasi iCloud, dan tidak muncul di cadangan, file catatan yang diekspor, laporan mingguan atau bulanan, gambar bagikan, widget, maupun Apple Watch.
 - Hanya dua hal yang disinkronkan dan dicadangkan bersama pengaturanmu: sumber tidur yang kamu pilih (Apple Kesehatan atau angkamu sendiri), dan jam per malam yang kamu masukkan sendiri. Jika kamu memilih memakai rata-rata 30 malam sebagai angkamu sendiri, angka itu dibulatkan ke setengah jam dan menjadi angka yang kamu masukkan; setelah itu ia diperlakukan seperti pengaturan lain dan tidak diperbarui dengan sendirinya.
 - Setiap perangkat meminta izin dan membaca secara mandiri. Perangkat yang tidak bisa membaca tidur dari Apple Kesehatan memakai angka yang kamu masukkan dan menandainya sebagai perkiraan. Di Mac, DoneAt tidak membaca Apple Kesehatan.
-- DoneAt tidak memakai data tidurmu untuk iklan dan tidak memberi saran kesehatan.
 
-Kamu bisa mematikan akses DoneAt kapan saja di aplikasi Kesehatan atau di pengaturan sistem, atau mengembalikan sumber tidur ke angkamu sendiri di DoneAt.
+### Suasana hati
+
+- DoneAt hanya meminta akses ke data suasana hati jika kamu memilih Hubungkan di kartu selesai kerja pertamamu. Saat itu DoneAt meminta izin untuk membaca sekaligus menulis data tersebut.
+- Setelah terhubung, DoneAt menulis satu suasana hati terkait kerja ke Apple Kesehatan setiap hari, dan hanya membaca kembali catatan terkait kerja untuk ditampilkan di aplikasi.
+- Jika tidak dihubungkan, suasana hatimu hanya tersimpan di perangkat, di dalam DoneAt.
+
+### Untuk keduanya
+
+- Tidak ada server DoneAt yang menerima data kesehatanmu, dan DoneAt tidak memberikannya kepada pihak ketiga mana pun.
+- DoneAt tidak memakai data kesehatanmu untuk iklan dan tidak memberi saran kesehatan.
+
+Kamu bisa mematikan akses DoneAt kapan saja di app Kesehatan atau pengaturan sistem, atau mengembalikan sumber tidur ke angka isianmu sendiri di DoneAt. Suasana hati yang sudah ditulis ke Apple Kesehatan tetap ada di app Kesehatan, tempat kamu bisa melihat atau menghapusnya.
 
 ## Android
 
@@ -126,11 +146,17 @@ URL tautan berbagi hanya berisi jam mulai dan jam selesai. Ia tidak berisi infor
 
 Tautan berbagi terbuka di web.doneat.app. Gambar pratinjau yang ditampilkan untuk sebuah tautan digambar dari jam mulai dan jam selesai di dalam tautan itu, tidak dari data lain. Tautan berbagi yang dibuat sebelumnya di off.rainif.com diteruskan ke halaman yang sama.
 
+Saat temanmu membuka tautan bagikanmu di iPhone, tautan itu bisa terbuka di App Clip DoneAt. App Clip menampilkan hitung mundur dan memungkinkan kalian membandingkan jam pulang. App Clip tidak membuat permintaan jaringan dan tidak punya analitik.
+
+Di Pesan, aplikasi iMessage DoneAt mengirim gelembung hitung mundur dan stiker. Aplikasi ini hanya membaca shift hari ini dan tidak membaca percakapanmu.
+
 Jika kamu memilih berbagi lewat layanan sosial pihak ketiga, kebijakan privasi layanan itu yang berlaku.
 
 ## Aplikasi di ponsel dan komputer
 
 Aplikasi iPhone, iPad, Mac, dan Windows tidak mengumpulkan analitik pemakaian.
+
+Di iPhone dan iPad, ringkasan crash dan performa hanya tersimpan di perangkat paling lama 30 hari dan tidak dikirim ke mana pun. Melaporkan masalah dari aplikasi hanya membuka draf email; tidak ada yang terkirim kecuali kamu sendiri yang mengirimnya.
 
 Build desktop yang dipasang dari GitHub memeriksa rilis yang lebih baru saat dimulai. Permintaan itu tidak berisi akun, gaji, atau data pemakaian, dan pemasang hanya diunduh setelah kamu mengonfirmasi pembaruan. Jika GitHub tidak bisa dijangkau langsung, kamu bisa memilih mencoba lagi lewat cermin pihak ketiga. Pembaruan yang diunduh lewat saluran mana pun diperiksa tanda tangannya sebelum dipasang.
 
@@ -140,7 +166,7 @@ Pengingat dijadwalkan dan ditampilkan secara lokal oleh sistem operasi. Aplikasi
 
 ## Widget, Live Activity, dan perlindungan perangkat
 
-Widget dan Live Activity memakai informasi yang dibutuhkan untuk menampilkan timer dan kemajuan, termasuk informasi Fokus bila berlaku. Mereka tidak mencakup gaji. Notifikasi lokal juga tidak memuat gaji, dan notifikasi Otomatisasi Tempat Kerja juga tidak memuat nama dan alamat tempat kerja. Tidur dari Apple Kesehatan tidak pernah muncul di widget, Live Activity, atau Apple Watch. Permukaan ini mungkin terlihat di Layar Utama atau Layar Terkunci; kamu bisa mengatur visibilitas dan izin notifikasi di aplikasi dan pengaturan sistem.
+Widget dan Live Activity memakai informasi yang dibutuhkan untuk menampilkan timer dan kemajuan, termasuk informasi Fokus bila berlaku. Hanya dua widget yang bisa menampilkan penghasilan, “Pendapatan Hari Ini” dan “Pendapatan Periode Ini”, dan itu pun hanya setelah kamu mengetuk ikon mata. Widget lain dan Live Activity tidak mencakup gaji. Notifikasi lokal juga tidak memuat gaji, dan notifikasi Otomatisasi Tempat Kerja juga tidak memuat nama dan alamat tempat kerja. Tidur dari Apple Kesehatan tidak pernah muncul di widget, Live Activity, atau Apple Watch. Permukaan ini mungkin terlihat di Layar Utama atau Layar Terkunci; kamu bisa mengatur visibilitas dan izin notifikasi di aplikasi dan pengaturan sistem.
 
 Saat DoneAt meminta kamu mengautentikasi untuk melindungi penghasilan atau catatan, autentikasi ditangani perangkat lewat Face ID, Touch ID, atau kode sandinya. DoneAt menerima hasil autentikasi, bukan data biometrik atau kode sandimu. Perlindungan ini diatur terpisah di setiap perangkat.
 
@@ -151,7 +177,7 @@ DoneAt memakai layanan berikut untuk meng-host halaman, mengukur situs resmi dan
 - Vercel — hosting situs resmi dan timer web; pengukuran tampilan halaman dan kinerja di keduanya
 - Upstash — penyimpanan jumlah peristiwa agregat harian untuk situs resmi dan timer web
 - GitHub — kode sumber, informasi rilis, dan pemeriksaan pembaruan untuk build desktop yang didistribusikan lewat GitHub
-- Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone atau iPad, Layanan Lokasi untuk Otomatisasi Tempat Kerja saat kamu menyalakannya, serta Apple Kesehatan saat kamu mengizinkan DoneAt membaca tidurmu
+- Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone atau iPad, Layanan Lokasi untuk Otomatisasi Tempat Kerja saat kamu menyalakannya, serta Apple Kesehatan saat kamu mengizinkan DoneAt membaca tidurmu, atau membaca dan menulis suasana hati terkait kerja
 - Cloudflare — hosting DoneAt di web (web.doneat.app) dan penyimpanan penghitung agregat harian untuk peristiwanya
 - Microsoft — distribusi dan pembaruan untuk cantuman Microsoft Store yang kamu buka
 - Cermin unduhan pihak ketiga, dipakai hanya saat kamu memilihnya dari build desktop yang didistribusikan lewat GitHub
@@ -165,7 +191,7 @@ Di iPhone dan iPad, mencopot pemasangan menghapus data yang tersimpan di perangk
 
 Di iPhone, menghapus tempat kerja akan menghapus lokasinya dari DoneAt. Hapus Data Otomatisasi, di bagian bawah halaman Otomatisasi Tempat Kerja, menghapus tempat kerja tersimpan, peristiwa, waktu yang tertunda, dan hari yang ditandai sebagai bekerja di luar kantor dari perangkat, lalu mematikan otomatisasi. Mematikan Deteksi lokasi menghentikan pemantauan. Jam kerja yang diterapkan beserta detail sumbernya tetap ada di catatanmu sampai kamu mengubah atau menghapusnya. Mencopot pemasangan menghapus semua yang tersimpan di perangkat.
 
-DoneAt tidak menyimpan apa pun yang dibaca dari Apple Kesehatan, jadi tidak ada data tidur di DoneAt yang perlu dihapus. Tidurmu tetap ada di aplikasi Kesehatan, tempat kamu mengelolanya.
+DoneAt tidak menyimpan tidur yang dibaca dari Apple Kesehatan, jadi tidak ada data tidur di DoneAt yang perlu dihapus. Kamu bisa menghapus semua suasana hati pulang kerja di Saya › Kartu selesai kerja. Suasana hati yang sudah ditulis DoneAt ke Apple Kesehatan tetap ada di app Kesehatan, tempat kamu mengelolanya.
 
 DoneAt tidak bisa mengakses Akun Apple-mu atau menghapus data iCloud pribadinya atas namamu. DoneAt juga tidak bisa mengakses atau menghapus data lokalmu dari sebuah server.
 
