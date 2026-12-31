@@ -4,14 +4,14 @@ description: "DoneAt veriyi varsayılan olarak yerelde tutar, iPhone ve iPad’d
 heading: "Gizlilik ilkesi"
 intro: "Bu sayfa DoneAt’in bilgiyi nasıl sakladığını ve işlediğini açıklar: resmî site, web zamanlayıcı ve iPhone, iPad, Android, Mac ile Windows uygulamaları."
 updatedLabel: "Son güncelleme"
-updated: "20 Aralık 2026"
+updated: "31 Aralık 2026"
 ---
 
 ## DoneAt’in sakladığı veri
 
 Girdiğin bilgi varsayılan olarak yerelde saklanır: web zamanlayıcıda tarayıcının yerel depolamasında, iPhone, iPad, Android, Mac ve Windows’ta uygulamanın verisinde. DoneAt ürün hesabı sunmaz ve bu bilgiyi DoneAt sunucularına göndermez.
 
-iPhone ve iPad’de iCloud eşitlemesini açmayı seçebilirsin. Programlarını, kayıtlarını, maaşını, hatırlatıcı tercihlerini, görünümü, dili, yaşam profilini ve Focus verisini Apple Hesabın altındaki özel iCloud veritabanında tutar. Bildirim izni, biyometrik koruma, Live Activity ayarları, geçerli iş sayacı ve ilk kurulum durumu her cihazda kalır. Web zamanlayıcı, Android, Mac uygulaması ve Windows uygulaması yerel kalır ve bu eşitlemenin parçası değildir.
+iPhone ve iPad’de iCloud eşitlemeyi açmayı seçebilirsin. Açtığında vardiya planların, kayıtların, maaşın, yaşam profilin, Focus verilerin ve hatırlatmalar, Live Activities, çıkış kartı ve otomasyon ayarları dahil tüm ayarların Apple Hesabın altındaki özel iCloud veritabanında saklanır. Her zaman yalnızca her cihazda kalanlar şunlardır: iş yerleri (adları, koordinatları ve alanları), mesai bitişi ruh hâllerin, Apple Sağlık’ın bağlı olup olmadığı, sistem izinleri ve biyometrik koruma. Android, web zamanlayıcı, Mac ve Windows bu iCloud eşitlemesine katılmaz.
 
 Geri sayım, ilerleme ve kazanç tahmini bu bilgiden cihazında hesaplanır.
 
@@ -24,7 +24,8 @@ Bu genellikle şunları içerir:
 - Bildirim ve hatırlatıcı tercihleri
 - Dil ve görünüm
 - İş Yeri Otomasyonu (iPhone, 4.0 sürümünden itibaren, isteğe bağlı): kaydedilen iş yerleri, varış ve ayrılış olayları ve kabul ettiğin çalışma saatlerinin kaynak ayrıntıları — aşağıya bak
-- Apple Sağlık’tan uyku (iPhone ve iPad, 4.0 sürümünden itibaren, isteğe bağlı): yalnızca uykunu uygulamada göstermek için okunur — aşağıya bak
+- Mesai bitişi ruh hâli (iPhone ve iPad, 4.1 sürümünden itibaren, isteğe bağlı): işi bitirdiğinde dokunduğun emoji, cihazda saklanır — aşağıya bak
+- Apple Sağlık (iPhone ve iPad, isteğe bağlı): uyku uygulamada göstermek için okunur (4.0 sürümünden itibaren); işle ilgili ruh hâlleri yalnızca bağlarsan yazılır ve okunur (4.1 sürümünden itibaren) — aşağıya bak
 
 ## İsteğe bağlı iCloud eşitlemesi
 
@@ -46,18 +47,37 @@ Algılanan bir saat, çalışma saatlerini yalnızca onu kabul ettiğinde veya o
 
 İşe varış ve işten ayrılış için Kestirmeler eylemleri DoneAt’in konum erişimini kullanmaz; ne zaman çalışacaklarına senin kurduğun Kestirmeler otomasyonu karar verir. Varışlar, ayrılışlar ve sorularla ilgili bildirimler hiçbir zaman iş yeri adı, adres veya ücret içermez.
 
-## Apple Sağlık’tan uyku
+## Mesai bitişi ruh hâli
 
-4.0 sürümünden itibaren iPhone ve iPad’de Yaşam profili › Gecelik uyku bölümünden Apple Sağlık’ı bağlamayı seçebilirsin. Bu isteğe bağlıdır ve varsayılan olarak kapalıdır; bağladığında sistemin Sağlık izin ekranı onayını ister.
+4.1 sürümünden itibaren işi bitirdiğinde günün nasıl geçtiğini not etmek için bir emojiye dokunabilirsin. Ruh hâllerin yalnızca o cihazda saklanır: iCloud ile eşitlenmez ve yedek dışa aktarmalarına girmez. Hepsini istediğin zaman Ben › Çıkış kartı bölümünden silebilirsin.
 
-- DoneAt uykuyu okur, başka hiçbir Sağlık verisini okumaz ve Apple Sağlık’a hiçbir zaman yazmaz.
-- Okunan uyku yalnızca o cihazda, bir sayfa onu gösterirken hesaplanır: Günler her gece ne kadar uyuduğunu gösterir, son 30 gecenin ortalaması da Yaşam sayfasındaki uyanma saatini belirler. Uygulama arka plana geçtiğinde atılır ve bir sonraki gösterilişinde yeniden okunur.
-- Bu değerler yüklenmez, kayıtlarına kaydedilmez, iCloud eşitlemesinin parçası değildir ve yedeklerde, dışa aktarılan kayıt dosyalarında, haftalık veya aylık raporlarda, paylaşım görsellerinde, bileşenlerde veya Apple Watch’ta görünmez. Hiçbir DoneAt sunucusu bunları almaz ve herhangi bir üçüncü tarafa verilmez.
+İlk çıkış kartında Apple Sağlık’ı bağlarsan her günün ruh hâli Apple Sağlık’a da kaydedilir — sonraki bölüme bak.
+
+## Apple Sağlık
+
+iPhone ve iPad’de DoneAt, Apple Sağlık’ı iki şekilde kullanabilir: uykunu okumak (4.0 sürümünden itibaren) ve işle ilgili ruh hâllerini kaydetmek (4.1 sürümünden itibaren). İkisi de isteğe bağlıdır ve varsayılan olarak kapalıdır; DoneAt herhangi bir erişim almadan önce sistemin Sağlık izin ekranı onayını ister.
+
+### Uyku
+
+Uykuyu Yaşam profili › Gecelik uyku bölümünden bağlayabilirsin.
+
+- Uyku yalnızca okunur. DoneAt bunu her gece ne kadar uyuduğunu göstermek, uyanık saatlerini hesaplamak ve yatma saati girmediysen bu gece ne kadar kaldığını tahmin etmek için kullanır.
+- Uyku o cihazda yalnızca bir sayfa onu gösterirken hesaplanır; kaydedilmez ve eşitlenmez: yüklenmez, kayıtlarına kaydedilmez, iCloud eşitlemesine dahil değildir ve yedeklerde, dışa aktarılan kayıt dosyalarında, haftalık veya aylık raporlarda, paylaşım görsellerinde, bileşenlerde ya da Apple Watch’ta görünmez.
 - Ayarlarınla birlikte yalnızca iki şey eşitlenir ve yedeklenir: seçtiğin uyku kaynağı (Apple Sağlık veya kendi değerin) ve kendin girdiğin gecelik saat. 30 gecelik ortalamayı kendi değerin olarak kullanmayı seçersen yarım saate yuvarlanır ve girdiğin değer olur; bundan sonra diğer her ayar gibi ele alınır ve kendiliğinden güncellenmez.
 - Her cihaz kendi başına izin ister ve okur. Apple Sağlık’tan uyku okuyamayan bir cihaz girdiğin değeri kullanır ve bunu tahmin olarak etiketler. Mac’te DoneAt Apple Sağlık’ı okumaz.
-- DoneAt uykunu reklam için kullanmaz ve sağlık tavsiyesi vermez.
 
-DoneAt’in erişimini istediğin zaman Sağlık uygulamasından veya sistem ayarlarından kapatabilir ya da DoneAt’te uyku kaynağını yeniden kendi değerine çevirebilirsin.
+### Ruh hâli
+
+- DoneAt ruh hâli verilerine erişimi yalnızca ilk çıkış kartında Bağla’yı seçersen ister. O zaman bu verileri hem okumak hem yazmak için izin ister.
+- Bağladıktan sonra DoneAt her gün Apple Sağlık’a işle ilgili bir ruh hâli yazar ve uygulamada göstermek için yalnızca işle ilgili kayıtları geri okur.
+- Bağlamazsan ruh hâllerin yalnızca cihazda, DoneAt içinde kalır.
+
+### İkisi için de
+
+- Hiçbir DoneAt sunucusu sağlık verilerini almaz ve DoneAt bunları hiçbir üçüncü tarafa vermez.
+- DoneAt sağlık verilerini reklam için kullanmaz ve sağlık tavsiyesi vermez.
+
+DoneAt’in erişimini istediğin zaman Sağlık uygulamasından veya sistem ayarlarından kapatabilir, ya da DoneAt’te uyku kaynağını yeniden kendi girdiğin değere çevirebilirsin. Apple Sağlık’a zaten yazılmış ruh hâlleri Sağlık uygulamasında kalır; orada görebilir veya silebilirsin.
 
 ## Android
 
@@ -126,11 +146,17 @@ Paylaşım bağlantısının URL’si yalnızca başlangıç ve bitiş saatlerin
 
 Paylaşım bağlantıları web.doneat.app üzerinde açılır. Bir bağlantı için gösterilen önizleme görseli yalnızca bağlantıdaki başlangıç ve bitiş saatlerinden çizilir, başka hiçbir şeyden değil. Daha önce off.rainif.com üzerinde oluşturulan paylaşım bağlantıları aynı sayfaya yönlendirilir.
 
+Bir arkadaşın paylaşım bağlantını iPhone’da açtığında bağlantı DoneAt’in App Clip’inde açılabilir. App Clip geri sayımı gösterir ve mesai bitiş saatlerinizi karşılaştırmanızı sağlar. Ağ isteği yapmaz ve analiz içermez.
+
+Mesajlar’da DoneAt’in iMessage uygulaması geri sayım balonları ve çıkartmalar gönderir. Yalnızca bugünkü vardiyayı okur, konuşmalarını okumaz.
+
 Üçüncü taraf bir sosyal hizmetle paylaşmayı seçersen o hizmetin gizlilik ilkesi geçerlidir.
 
 ## Telefonundaki ve bilgisayarındaki uygulamalar
 
 iPhone, iPad, Mac ve Windows uygulamaları kullanım analizi toplamaz.
+
+iPhone ve iPad’de çökme ve performans özetleri en fazla 30 gün yalnızca cihazda kalır ve hiçbir yere gönderilmez. Uygulamadan sorun bildirmek yalnızca bir e-posta taslağı açar; sen göndermedikçe hiçbir şey gönderilmez.
 
 GitHub’dan kurulan bir masaüstü derlemesi başlarken daha yeni bir sürüm olup olmadığını denetler. İstek hesap, maaş veya kullanım verisi içermez ve yükleyici yalnızca bir güncellemeyi onayladıktan sonra iner. GitHub’a doğrudan ulaşılamazsa üçüncü taraf bir yansı üzerinden yeniden denemeyi seçebilirsin. Her iki kanaldan inen güncellemeler kurulumdan önce imza denetiminden geçer.
 
@@ -140,7 +166,7 @@ Hatırlatıcılar işletim sistemi tarafından yerelde zamanlanır ve gösterili
 
 ## Bileşenler, Live Activities ve cihaz koruması
 
-Bileşenler ve Live Activities sayacını ve ilerlemeni göstermek için gereken bilgiyi kullanır; uygun olduğunda Focus bilgisi dahil. Maaş içermezler. Yerel bildirimler de maaşı çıkarır; İş Yeri Otomasyonu bildirimleri ayrıca iş yeri adlarını ve adreslerini de çıkarır. Apple Sağlık’tan uyku hiçbir zaman bileşenlerde, Live Activities’te veya Apple Watch’ta görünmez. Bu yüzeyler Ana Ekranında veya Kilit Ekranında görünebilir; görünürlüklerini ve bildirim izinlerini uygulama ve sistem ayarlarında yönetebilirsin.
+Bileşenler ve Live Activities sayacını ve ilerlemeni göstermek için gereken bilgiyi kullanır; uygun olduğunda Focus bilgisi dahil. Kazancı yalnızca iki bileşen gösterebilir, “Bugünkü kazanç” ve “Bu dönemki kazanç”; o da ancak göze dokunduğunda. Diğer bileşenler ve Live Activities maaş içermez. Yerel bildirimler de maaşı çıkarır; İş Yeri Otomasyonu bildirimleri ayrıca iş yeri adlarını ve adreslerini de çıkarır. Apple Sağlık’tan uyku hiçbir zaman bileşenlerde, Live Activities’te veya Apple Watch’ta görünmez. Bu yüzeyler Ana Ekranında veya Kilit Ekranında görünebilir; görünürlüklerini ve bildirim izinlerini uygulama ve sistem ayarlarında yönetebilirsin.
 
 DoneAt kazancı veya kayıtları korumak için kimlik doğrulama istediğinde doğrulamayı cihaz Face ID, Touch ID veya parola ile yapar. DoneAt doğrulama sonucunu alır, biyometrik verini veya parolanı değil. Bu koruma her cihazda ayrı yapılandırılır.
 
@@ -151,7 +177,7 @@ DoneAt sayfaları barındırmak, resmî siteyi ve web zamanlayıcıyı ölçmek,
 - Vercel — resmî sitenin ve web zamanlayıcının barındırılması; ikisinde de sayfa görüntüleme ve performans ölçümü
 - Upstash — resmî site ve web zamanlayıcı için günlük toplu olay sayılarının saklanması
 - GitHub — kaynak kodu, sürüm bilgisi ve GitHub üzerinden dağıtılan masaüstü derlemelerin güncelleme denetimleri
-- Apple — uygulama dağıtımı, App Store ve StoreKit üzerinden Plus ödemeleri ve satın alma doğrulaması, iPhone veya iPad’de açmayı seçtiğinde özel iCloud eşitlemesi, açtığında İş Yeri Otomasyonu için Konum Servisleri ve DoneAt’in uykunu okumasına izin verdiğinde Apple Sağlık
+- Apple — uygulama dağıtımı, App Store ve StoreKit üzerinden Plus ödemeleri ve satın alma doğrulaması, iPhone veya iPad’de açmayı seçtiğinde özel iCloud eşitlemesi, açtığında İş Yeri Otomasyonu için Konum Servisleri ve DoneAt’in uykunu okumasına ya da işle ilgili ruh hâli kayıtlarını okuyup yazmasına izin verdiğinde Apple Sağlık
 - Cloudflare — Web’de DoneAt’in (web.doneat.app) barındırılması ve günlük toplu olay sayaçlarının saklanması
 - Microsoft — açtığın Microsoft Store listesinin dağıtımı ve güncellemeleri
 - Yalnızca GitHub üzerinden dağıtılan bir masaüstü derlemeden seçtiğinde kullanılan üçüncü taraf bir indirme yansısı
@@ -165,7 +191,7 @@ iPhone ve iPad’de kaldırma o cihazda saklanan veriyi kaldırır. iCloud eşit
 
 iPhone’da bir iş yerini silmek, konumunu DoneAt’ten kaldırır. İş Yeri Otomasyonu sayfasının en altındaki Otomasyon Verilerini Sil; kaydedilen iş yerlerini, olayları, bekleyen saatleri ve ofis dışında çalışma olarak işaretlenen günleri cihazdan kaldırır ve otomasyonu kapatır. Konum algılama seçeneğini kapatmak izlemeyi durdurur. Kabul edilen çalışma saatleri ve kaynak ayrıntıları, sen değiştirene veya silene kadar kayıtlarında kalır. Uygulamayı kaldırmak, cihazda saklanan her şeyi siler.
 
-DoneAt, Apple Sağlık’tan okuduğu hiçbir şeyi saklamaz; bu yüzden DoneAt’te silinecek uyku verisi yoktur. Uykun, onu yönettiğin Sağlık uygulamasında kalır.
+DoneAt, Apple Sağlık’tan okunan uykuyu saklamaz; bu yüzden DoneAt’te silinecek uyku verisi yoktur. Mesai bitişi ruh hâllerinin hepsini Ben › Çıkış kartı bölümünden silebilirsin. DoneAt’in Apple Sağlık’a yazdığı ruh hâlleri Sağlık uygulamasında kalır; onları orada yönetirsin.
 
 DoneAt Apple Hesabına erişemez ve özel iCloud verisini senin adına silemez. DoneAt yerel verine bir sunucudan erişemez veya silemez.
 
