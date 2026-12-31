@@ -2,7 +2,7 @@ import { readFile, access, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import { loadRelease } from './release.mjs';
+import { loadRelease, publishesSource, licenseNote } from './release.mjs';
 const release = await loadRelease();
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -40,7 +40,12 @@ for (const [route, html] of files) {
 }
 assert.ok([...files.values()].every(html => html.includes('site-header') && html.includes('site-footer') && html.includes('Powered by Astro')), 'Shared Astro shell');
 const landing = files.get('/android');
-for (const value of [release.apkUrl, release.sourceUrl, release.apkSha256, release.certificateSha256, release.sourceCommit, `${release.versionName}（${release.versionCode}）`]) assert.ok(landing.includes(value), `Published landing must include ${value}`);
+const hasSource = publishesSource(release);
+for (const value of [release.apkUrl, ...(hasSource ? [release.sourceUrl, release.sourceCommit] : []), release.apkSha256, release.certificateSha256, `${release.versionName}（${release.versionCode}）`]) assert.ok(landing.includes(value), `Published landing must include ${value}`);
+if (!hasSource) {
+  assert.ok(!landing.includes('查看此版本源码') && !landing.includes('对应源码提交'), '4.0+ landing must not offer a source link');
+  assert.ok(landing.includes(licenseNote), '4.0+ landing must state the licence');
+}
 assert.equal([...landing.matchAll(/href="([^"]+\.apk)"/g)].filter(m => m[1] === release.apkUrl).length, 2, 'Hero and details must link to the same immutable APK');
 for (const html of files.values()) assert.ok(!/正在测试|试用功能正在接入|功能开放后|试用开放后|暂不提供公开 APK|计划中的 APK 分发尚未启用/.test(html), 'No stale pre-release copy');
 assert.ok(files.get('/android/privacy').includes('国内授权 API 通过 HTTPS 直连成都服务器'));

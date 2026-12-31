@@ -3,6 +3,18 @@
     "schemaVersion": 1,
     "applicationId": "com.rainif.doneat.cn",
     "channel": "cn",
+    "versionCode": 13,
+    "versionName": "4.0.2",
+    "minSdk": 26,
+    "releaseNotes": {
+      "zh-CN": "DoneAt 4.0：一天，就是一格。从头到尾重新设计。\n• 几点下班，一眼就知道。“现在”整页就是今天这一格：上班时慢慢装满，午休时停住，加班就溢出来。\n• 四个页签：现在、专注、日子、我的。日子可以从一天看到一周、一个月、一年，一直到人生。\n• 桌面小组件全新设计，不打开应用也能看倒计时。\n• 加班可按平日、休息日、法定节假日分别设定计薪倍数；过去的月份按当时的薪资和排班计算。\n升级后，班次、记录和设置都还在。",
+      "en": "DoneAt 4.0: One day, filled. Redesigned from the ground up.\n• Know when you’re done, at a glance. Now is your day, filling up: it rises while you work, holds at lunch, and overtime spills over the top.\n• Four tabs: Now, Focus, Days and Me. Days goes from a single day to the week, month, year and your working life.\n• Home screen widgets are redesigned, so you can count down without opening the app.\n• Set overtime pay separately for workdays, rest days and public holidays; past months are paid at the salary and schedule of their time.\nYour shifts, records and settings carry over."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "applicationId": "com.rainif.doneat.cn",
+    "channel": "cn",
     "versionCode": 11,
     "versionName": "3.2.5",
     "minSdk": 26,

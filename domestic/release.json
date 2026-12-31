@@ -1,11 +1,9 @@
 {
-  "versionName": "3.2.5",
-  "versionCode": 11,
-  "bytes": 6671723,
-  "apkSha256": "67de1e6c9248b6f9bd43adf9f05bdd028ad14c983f87cd9cf9acd11dab83bbb6",
+  "versionName": "4.0.2",
+  "versionCode": 13,
+  "bytes": 8935233,
+  "apkSha256": "13af9554d707a5227a09d587fad7ef304061b822029c54403c04de5fc48dacf1",
   "certificateSha256": "2554fa47d4cb553bf22c1d8821769ca2c27381821c65fe68af835a9336bcd41b",
-  "sourceCommit": "37c03d7169313277e7c14a3aeb5e8408ef4ad387",
-  "sourceUrl": "https://github.com/ififi2017/Off-Work-Countdown/tree/37c03d7169313277e7c14a3aeb5e8408ef4ad387",
-  "publishedAt": "2026-11-02",
-  "apkUrl": "https://downloads.doneat.app/android/cn/3.2.5-11/67de1e6c9248/doneat-cn-3.2.5-11.apk"
+  "publishedAt": "2026-12-31",
+  "apkUrl": "https://downloads.doneat.app/android/cn/4.0.2-13/13af9554d707/doneat-cn-4.0.2-13.apk"
 }
