@@ -12,7 +12,7 @@ nativePerks:
     body: Bilgisayarda kalan süre menü çubuğunda veya sistem tepsisinde durabilir; telefonda diğer uygulamaların ve bileşenlerin arasında. Tarayıcı sekmesi aramana gerek kalmaz.
   - title: Saymaya devam eder
     body: Sayfayı kapat, telefonu kilitle veya pencereyi gizle. Kurduğun cihazdaki geri sayım bıraktığın yerden sürer.
-nativeNote: Mac ve Windows’taki veri o bilgisayarda kalır. iPhone ve iPad’de veri varsayılan olarak yereldir; özel iCloud veritabanın üzerinden isteğe bağlı eşitleme vardır. Android’de veri telefonda kalır; yedeklenip yedeklenmeyeceğine sistem yedekleme ayarların karar verir. Açılacak bir DoneAt hesabı yok.
+nativeNote: Windows’taki veri o bilgisayarda kalır. iPhone, iPad ve Mac’te (4.1 sürümünden itibaren) veri varsayılan olarak yereldir; özel iCloud veritabanın üzerinden isteğe bağlı eşitleme vardır. Android’de veri telefonda kalır; yedeklenip yedeklenmeyeceğine sistem yedekleme ayarların karar verir. Açılacak bir DoneAt hesabı yok.
 requirementsHeading: Sistem gereksinimleri
 requirements:
   - "Windows: Windows 10 20H2 veya üstü (WebView2 gerekir)"

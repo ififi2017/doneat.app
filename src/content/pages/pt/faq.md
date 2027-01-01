@@ -11,7 +11,7 @@ O DoneAt é uma contagem regressiva para o fim do expediente. Você insere a hor
 
 ## Como configuro?
 
-Escolha o horário de início e fim, depois inicie a contagem regressiva. Esses horários são salvos no dispositivo que você está usando, então na próxima vez já estarão lá. No iPhone e iPad, você também pode sincronizá-los pelo seu banco de dados privado do iCloud. Você pode alterá-los quando quiser.
+Escolha o horário de início e fim, depois inicie a contagem regressiva. Esses horários são salvos no dispositivo que você está usando, então na próxima vez já estarão lá. No iPhone, iPad e Mac (a partir da versão 4.1), você também pode sincronizá-los pelo seu banco de dados privado do iCloud. Você pode alterá-los quando quiser.
 
 ## Funciona para turnos noturnos que passam da meia-noite?
 
@@ -31,7 +31,7 @@ A contagem regressiva é calculada no seu dispositivo e não precisa de rede. De
 
 ## Minhas informações salariais são privadas?
 
-Seus horários e salário ficam no dispositivo por padrão. No iPhone e iPad, você pode sincronizá-los entre dispositivos. A sincronização opcional com o iCloud usa seu iCloud privado. O DoneAt não consegue lê-lo. Mac, Windows e o temporizador web permanecem locais. O DoneAt não envia esses dados para seus próprios servidores nem mostra o salário em widgets, notificações, Atividades em tempo real, links compartilhados ou análises. Ao lado do valor dos ganhos há um controle para ocultar o valor. Detalhes, incluindo como excluir dados sincronizados, na página de [privacidade](/pt/privacy).
+Seus horários e salário ficam no dispositivo por padrão. No iPhone, iPad e Mac (a partir da versão 4.1), você pode sincronizá-los entre dispositivos. A sincronização opcional com o iCloud usa seu iCloud privado. O DoneAt não consegue lê-lo. Windows e o temporizador web permanecem locais. O DoneAt não envia esses dados para seus próprios servidores nem mostra o salário em widgets, notificações, Atividades em tempo real, links compartilhados ou análises. Ao lado do valor dos ganhos há um controle para ocultar o valor. Detalhes, incluindo como excluir dados sincronizados, na página de [privacidade](/pt/privacy).
 
 ## Existe um app para meu celular ou computador?
 

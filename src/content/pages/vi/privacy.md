@@ -1,6 +1,6 @@
 ---
 title: "Chính sách quyền riêng tư — DoneAt"
-description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng bộ iCloud riêng tùy chọn trên iPhone và iPad (gồm cả tâm trạng bạn chọn trong DoneAt), và xử lý phân tích cùng dịch vụ bên thứ ba thế nào. Từ phiên bản 4.0, ứng dụng giữ vị trí của Tự động hóa nơi làm việc trên iPhone và đọc giấc ngủ từ Apple Sức khỏe."
+description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng bộ iCloud riêng tùy chọn trên iPhone, iPad và Mac (gồm cả tâm trạng bạn chọn trong DoneAt), và xử lý phân tích cùng dịch vụ bên thứ ba thế nào. Từ phiên bản 4.0, ứng dụng giữ vị trí của Tự động hóa nơi làm việc trên iPhone và đọc giấc ngủ từ Apple Sức khỏe."
 heading: "Chính sách quyền riêng tư"
 intro: "Trang này giải thích DoneAt lưu và xử lý thông tin thế nào: trang chính thức, bộ đếm web, và ứng dụng trên iPhone, iPad, Android, Mac và Windows."
 updatedLabel: "Cập nhật lần cuối"
@@ -11,7 +11,7 @@ updated: "31 tháng 12 năm 2026"
 
 Thông tin bạn nhập được lưu trên máy theo mặc định: trong bộ nhớ cục bộ của trình duyệt với bộ đếm web, và trong dữ liệu ứng dụng trên iPhone, iPad, Android, Mac và Windows. DoneAt không có tài khoản sản phẩm và không gửi thông tin này tới máy chủ DoneAt.
 
-Trên iPhone và iPad, bạn có thể chọn bật đồng bộ iCloud. Khi bật, lịch làm, bản ghi, lương, hồ sơ cuộc đời, dữ liệu Tập trung, tâm trạng lúc tan ca bạn chọn trong DoneAt và mọi cài đặt của bạn, gồm cả lời nhắc, Hoạt động trực tiếp, thẻ tan ca và cài đặt tự động hóa, được lưu trong cơ sở dữ liệu iCloud riêng thuộc Tài khoản Apple của bạn. Chỉ luôn ở lại trên từng thiết bị: nơi làm việc (tên, tọa độ và phạm vi), giấc ngủ và tâm trạng đọc từ Apple Sức khỏe, trạng thái kết nối Apple Sức khỏe, quyền hệ thống và bảo vệ sinh trắc học. Android, bộ đếm web, Mac và Windows không tham gia đồng bộ iCloud này.
+Trên iPhone, iPad và Mac (từ phiên bản 4.1), bạn có thể chọn bật đồng bộ iCloud. Khi bật, lịch làm, bản ghi, lương, hồ sơ cuộc đời, dữ liệu Tập trung, tâm trạng lúc tan ca bạn chọn trong DoneAt và mọi cài đặt của bạn, gồm cả lời nhắc, Hoạt động trực tiếp, thẻ tan ca và cài đặt tự động hóa, được lưu trong cơ sở dữ liệu iCloud riêng thuộc Tài khoản Apple của bạn. Chỉ luôn ở lại trên từng thiết bị: nơi làm việc (tên, tọa độ và phạm vi), giấc ngủ và tâm trạng đọc từ Apple Sức khỏe, trạng thái kết nối Apple Sức khỏe, quyền hệ thống và bảo vệ sinh trắc học. Android, bộ đếm web và Windows không tham gia đồng bộ iCloud này.
 
 Bộ đếm ngược, tiến độ và ước tính thu nhập được tính trên thiết bị của bạn từ thông tin này.
 
@@ -24,12 +24,12 @@ Thường gồm:
 - Tùy chọn thông báo và nhắc
 - Ngôn ngữ và giao diện
 - Tự động hóa nơi làm việc (iPhone, từ phiên bản 4.0, tùy chọn): nơi làm việc đã lưu, sự kiện đến và rời, cùng chi tiết nguồn của giờ làm bạn đã chấp nhận — xem bên dưới
-- Tâm trạng lúc tan ca (iPhone và iPad, từ phiên bản 4.1, tùy chọn): biểu tượng cảm xúc bạn chạm khi tan làm, lưu trên thiết bị và đồng bộ sang các thiết bị khác của bạn khi bật đồng bộ iCloud — xem bên dưới
+- Tâm trạng lúc tan ca (iPhone, iPad và Mac, từ phiên bản 4.1, tùy chọn): biểu tượng cảm xúc bạn chạm khi tan làm, lưu trên thiết bị và đồng bộ sang các thiết bị khác của bạn khi bật đồng bộ iCloud — xem bên dưới
 - Apple Sức khỏe (iPhone và iPad, tùy chọn): giấc ngủ được đọc để hiện trong ứng dụng (từ phiên bản 4.0); tâm trạng liên quan đến công việc chỉ được ghi và đọc nếu bạn kết nối (từ phiên bản 4.1) — xem bên dưới
 
 ## Đồng bộ iCloud tùy chọn
 
-Đồng bộ tắt theo mặc định. Khi bạn bật trên iPhone hoặc iPad, dịch vụ CloudKit của Apple lưu dữ liệu mô tả ở trên trong cơ sở dữ liệu riêng gắn với Tài khoản Apple của bạn. DoneAt không nhận một bản sao trên máy chủ của mình. Thiết bị dùng cùng Tài khoản Apple có thể khôi phục và đồng bộ dữ liệu đó; việc này cần tài khoản iCloud dùng được và kết nối mạng.
+Đồng bộ tắt theo mặc định. Khi bạn bật trên iPhone, iPad hoặc Mac, dịch vụ CloudKit của Apple lưu dữ liệu mô tả ở trên trong cơ sở dữ liệu riêng gắn với Tài khoản Apple của bạn. DoneAt không nhận một bản sao trên máy chủ của mình. Thiết bị dùng cùng Tài khoản Apple có thể khôi phục và đồng bộ dữ liệu đó; việc này cần tài khoản iCloud dùng được và kết nối mạng.
 
 Bật đồng bộ cần DoneAt Plus. Đồng bộ đã bật tiếp tục sau khi đăng ký hết hạn. Tắt đồng bộ sẽ dừng đồng bộ trên thiết bị đó và giữ cả bản cục bộ hiện tại lẫn bản iCloud đang có. Tắt không xóa bản nào trong hai bản.
 
@@ -64,7 +64,7 @@ Bạn có thể kết nối giấc ngủ trong Hồ sơ cuộc đời › Ngủ 
 - Giấc ngủ chỉ được đọc. DoneAt dùng nó để hiện mỗi đêm bạn ngủ bao lâu, tính số giờ thức, và khi bạn chưa nhập giờ đi ngủ thì ước tính tối nay còn bao lâu.
 - Giấc ngủ chỉ được tính trên thiết bị đó trong lúc một trang đang hiện nó, và không được lưu hay đồng bộ: không tải lên, không lưu vào bản ghi, không thuộc đồng bộ iCloud, và không xuất hiện trong bản sao lưu, tệp bản ghi đã xuất, báo cáo tuần hoặc tháng, ảnh chia sẻ, tiện ích hay Apple Watch.
 - Chỉ hai thứ được đồng bộ và sao lưu cùng cài đặt của bạn: nguồn giấc ngủ bạn chọn (Apple Sức khỏe hoặc số liệu của riêng bạn), và số giờ mỗi đêm bạn tự nhập. Nếu bạn chọn dùng trung bình 30 đêm làm số liệu của riêng mình, nó được làm tròn đến nửa giờ và trở thành số liệu bạn đã nhập; sau đó nó được xử lý như mọi cài đặt khác và không tự cập nhật.
-- Mỗi thiết bị tự xin quyền và tự đọc. Thiết bị không đọc được giấc ngủ từ Apple Sức khỏe sẽ dùng số liệu bạn đã nhập và ghi rõ đó là ước tính. Trên Mac, DoneAt không đọc Apple Sức khỏe.
+- Mỗi thiết bị tự xin quyền và tự đọc. Thiết bị không đọc được giấc ngủ từ Apple Sức khỏe sẽ dùng số liệu bạn đã nhập và ghi rõ đó là ước tính. Trên Mac, DoneAt không đọc Apple Sức khỏe; ứng dụng hiển thị số giờ bạn tự nhập, được đồng bộ cùng cài đặt. Giấc ngủ từng đêm và mức trung bình 30 đêm chỉ ở trên iPhone hoặc iPad đã đọc chúng.
 
 ### Tâm trạng
 
@@ -177,7 +177,7 @@ DoneAt dùng các dịch vụ sau để lưu trữ trang, đo trang chính thứ
 - Vercel — lưu trữ trang chính thức và bộ đếm web; đo lượt xem trang và hiệu năng trên cả hai
 - Upstash — lưu số đếm sự kiện tổng hợp theo ngày cho trang chính thức và bộ đếm web
 - GitHub — mã nguồn, thông tin phát hành, và kiểm tra cập nhật cho bản dựng máy tính phân phối qua GitHub
-- Apple — phân phối ứng dụng, thanh toán Plus và xác minh mua qua App Store và StoreKit, đồng bộ iCloud riêng khi bạn chọn bật trên iPhone hoặc iPad, Dịch vụ định vị cho Tự động hóa nơi làm việc khi bạn bật nó, và Apple Sức khỏe khi bạn cho phép DoneAt đọc giấc ngủ của bạn, hoặc đọc và ghi tâm trạng liên quan đến công việc
+- Apple — phân phối ứng dụng, thanh toán Plus và xác minh mua qua App Store và StoreKit, đồng bộ iCloud riêng khi bạn chọn bật trên iPhone, iPad hoặc Mac, Dịch vụ định vị cho Tự động hóa nơi làm việc khi bạn bật nó, và Apple Sức khỏe khi bạn cho phép DoneAt đọc giấc ngủ của bạn, hoặc đọc và ghi tâm trạng liên quan đến công việc
 - Cloudflare — lưu trữ DoneAt trên web (web.doneat.app) và lưu các bộ đếm sự kiện tổng hợp theo ngày
 - Microsoft — phân phối và cập nhật cho trang Microsoft Store mà bạn mở
 - Một máy nhân bản tải xuống bên thứ ba, chỉ dùng khi bạn chọn nó từ bản dựng máy tính phân phối qua GitHub
@@ -187,7 +187,7 @@ DoneAt dùng các dịch vụ sau để lưu trữ trang, đo trang chính thứ
 
 Trên bộ đếm web, hãy xóa dữ liệu trang này trong trình duyệt, gồm bộ nhớ cục bộ và cookie ngôn ngữ. Trên Mac hoặc Windows, gỡ ứng dụng và xóa dữ liệu của nó.
 
-Trên iPhone và iPad, gỡ cài đặt sẽ bỏ dữ liệu lưu trên thiết bị đó. Nếu bạn đã bật đồng bộ iCloud, bản iCloud riêng vẫn còn cho các thiết bị khác của bạn. Xóa khỏi iCloud trong cài đặt Bản ghi & Dữ liệu của DoneAt sẽ xóa bản iCloud và xóa các bản ghi đã đồng bộ liên quan trên thiết bị đăng nhập Tài khoản Apple đó khi chúng đồng bộ lần tới. Chỉ xóa bản ghi khỏi thiết bị này sẽ để lại bản iCloud để khôi phục. Tệp sao lưu bạn đã xuất trước đó phải xóa riêng ở nơi bạn đã lưu hoặc chia sẻ chúng.
+Trên iPhone và iPad, gỡ cài đặt sẽ bỏ dữ liệu lưu trên thiết bị đó. Nếu bạn đã bật đồng bộ iCloud trên iPhone, iPad hoặc Mac, bản iCloud riêng vẫn còn cho các thiết bị khác của bạn. Xóa khỏi iCloud trong cài đặt Bản ghi & Dữ liệu của DoneAt sẽ xóa bản iCloud và xóa các bản ghi đã đồng bộ liên quan trên thiết bị đăng nhập Tài khoản Apple đó khi chúng đồng bộ lần tới. Chỉ xóa bản ghi khỏi thiết bị này sẽ để lại bản iCloud để khôi phục. Tệp sao lưu bạn đã xuất trước đó phải xóa riêng ở nơi bạn đã lưu hoặc chia sẻ chúng.
 
 Trên iPhone, xóa một nơi làm việc sẽ bỏ vị trí của nó khỏi DoneAt. Xóa dữ liệu tự động hóa, ở cuối trang Tự động hóa nơi làm việc, sẽ xóa nơi làm việc đã lưu, sự kiện, giờ đang chờ và những ngày đánh dấu là làm việc ngoài văn phòng khỏi thiết bị, và tắt tự động hóa. Tắt Phát hiện vị trí sẽ dừng việc theo dõi. Giờ làm đã chấp nhận và chi tiết nguồn của chúng vẫn ở trong bản ghi của bạn cho đến khi bạn đổi hoặc xóa chúng. Gỡ cài đặt sẽ xóa mọi thứ lưu trên thiết bị.
 

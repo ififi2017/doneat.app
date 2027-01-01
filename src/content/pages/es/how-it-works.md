@@ -33,6 +33,6 @@ Esta es una estimación lineal. No modela multiplicadores de horas extra, pausas
 
 ## Dónde viven tus datos
 
-Tus horarios, salario y preferencias se almacenan en el dispositivo que usas por defecto. En iPhone y iPad puedes sincronizarlos a través de tu base de datos privada de iCloud. Mac, Windows y el temporizador web siguen siendo locales y no se unen a esa sincronización. DoneAt no envía estos datos a sus propios servidores.
+Tus horarios, salario y preferencias se almacenan en el dispositivo que usas por defecto. En iPhone, iPad y Mac (desde la versión 4.1) puedes sincronizarlos a través de tu base de datos privada de iCloud. Windows y el temporizador web siguen siendo locales y no se unen a esa sincronización. DoneAt no envía estos datos a sus propios servidores.
 
 Como la cuenta regresiva y la estimación de ganancias se calculan localmente, DoneAt también funciona sin conexión una vez que se ha cargado o instalado. Borrar los datos locales elimina la copia de ese dispositivo; si la sincronización con iCloud está activada, usa los ajustes de Registros y datos para eliminar la copia sincronizada por separado.

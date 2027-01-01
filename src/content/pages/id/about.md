@@ -2,7 +2,7 @@
 title: "Tentang — DoneAt"
 description: "Tentang DoneAt, hitung mundur sif kerja yang mengutamakan perangkat, untuk browser, iPhone, iPad, Android, Mac, dan Windows."
 heading: "Tentang DoneAt"
-intro: "Timer sif yang mengutamakan perangkat dan bisa dibiarkan terbuka. Tanpa akun DoneAt dan dengan sinkronisasi iCloud pribadi opsional di iPhone dan iPad."
+intro: "Timer sif yang mengutamakan perangkat dan bisa dibiarkan terbuka. Tanpa akun DoneAt dan dengan sinkronisasi iCloud pribadi opsional di iPhone, iPad, dan Mac."
 ---
 
 ## Mengapa proyek ini ada
@@ -32,7 +32,7 @@ Fitur ini bagian dari aplikasi asli iPhone dan iPad. [Halaman unduh](/id/downloa
 
 ## Ke mana data kamu pergi
 
-Jam kerja, hari kerja, gaji, dan preferensi tetap di perangkat yang kamu pakai secara bawaan. Hitung mundur dan perkiraan penghasilan dihitung di sana. Di iPhone dan iPad, kamu bisa memilih menyinkronkan jadwal, catatan, gaji, dan pengaturan antar perangkat. Sinkronisasi iCloud opsional memakai iCloud pribadimu. DoneAt tidak bisa membacanya. Mac, Windows, dan timer web tetap lokal. Pengaturan kerja ini tidak dikirim ke server DoneAt.
+Jam kerja, hari kerja, gaji, dan preferensi tetap di perangkat yang kamu pakai secara bawaan. Hitung mundur dan perkiraan penghasilan dihitung di sana. Di iPhone, iPad, dan Mac (mulai versi 4.1), kamu bisa memilih menyinkronkan jadwal, catatan, gaji, dan pengaturan antar perangkat. Sinkronisasi iCloud opsional memakai iCloud pribadimu. DoneAt tidak bisa membacanya. Windows dan timer web tetap lokal. Pengaturan kerja ini tidak dikirim ke server DoneAt.
 
 Situs resmi dan timer web mencatat tampilan halaman, kinerja pemuatan, dan sekelompok kecil peristiwa agregat. Sebuah peristiwa hanya membawa nama, tidak pernah jadwal, gaji, akun, atau pengenal iklan. Penyedia hosting dan analitik tetap dapat menerima metadata koneksi biasa seperti alamat IP dan user agent, seperti di situs mana pun. Halaman [privasi](/id/privacy) memuat rinciannya.
 

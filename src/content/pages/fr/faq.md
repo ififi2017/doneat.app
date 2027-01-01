@@ -11,7 +11,7 @@ DoneAt est un compte à rebours de fin de journée. Indiquez votre heure de déb
 
 ## Comment démarrer ?
 
-Choisissez vos heures de début et de fin, puis lancez le compte à rebours. Ces horaires sont sauvegardés sur l'appareil que vous utilisez. Sur iPhone et iPad, vous pouvez aussi les synchroniser via votre base de données iCloud privée. Vous pouvez les modifier à tout moment.
+Choisissez vos heures de début et de fin, puis lancez le compte à rebours. Ces horaires sont sauvegardés sur l'appareil que vous utilisez. Sur iPhone, iPad et Mac (à partir de la version 4.1), vous pouvez aussi les synchroniser via votre base de données iCloud privée. Vous pouvez les modifier à tout moment.
 
 ## Cela fonctionne-t-il pour les quarts de nuit qui passent minuit ?
 
@@ -31,7 +31,7 @@ Le compte à rebours est calculé sur votre appareil et n'a pas besoin du résea
 
 ## Mes informations salariales sont-elles privées ?
 
-Vos horaires et votre salaire restent sur l'appareil par défaut. Sur iPhone et iPad, vous pouvez choisir de les synchroniser entre vos appareils. La synchronisation iCloud optionnelle utilise votre iCloud privé, que DoneAt ne peut pas lire. Mac, Windows et le minuteur web restent locaux. DoneAt n'envoie pas ces données à ses serveurs, et le salaire n'apparaît jamais dans les widgets, notifications, Activités en direct, liens de partage ou analyses. Un bouton près du montant permet de le masquer. Les détails, y compris la suppression des données synchronisées, sont sur la page [Confidentialité](/fr/privacy).
+Vos horaires et votre salaire restent sur l'appareil par défaut. Sur iPhone, iPad et Mac (à partir de la version 4.1), vous pouvez choisir de les synchroniser entre vos appareils. La synchronisation iCloud optionnelle utilise votre iCloud privé, que DoneAt ne peut pas lire. Windows et le minuteur web restent locaux. DoneAt n'envoie pas ces données à ses serveurs, et le salaire n'apparaît jamais dans les widgets, notifications, Activités en direct, liens de partage ou analyses. Un bouton près du montant permet de le masquer. Les détails, y compris la suppression des données synchronisées, sont sur la page [Confidentialité](/fr/privacy).
 
 ## Existe-t-il une app pour téléphone ou ordinateur ?
 

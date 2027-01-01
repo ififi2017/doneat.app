@@ -1,6 +1,6 @@
 ---
 title: "Kebijakan privasi — DoneAt"
-description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawarkan sinkronisasi iCloud pribadi opsional di iPhone dan iPad (termasuk suasana hati yang kamu pilih di DoneAt), serta menangani analitik dan layanan pihak ketiga. Mulai versi 4.0, DoneAt menyimpan lokasi Otomatisasi Tempat Kerja di iPhone dan membaca tidur dari Apple Kesehatan."
+description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawarkan sinkronisasi iCloud pribadi opsional di iPhone, iPad, dan Mac (termasuk suasana hati yang kamu pilih di DoneAt), serta menangani analitik dan layanan pihak ketiga. Mulai versi 4.0, DoneAt menyimpan lokasi Otomatisasi Tempat Kerja di iPhone dan membaca tidur dari Apple Kesehatan."
 heading: "Kebijakan privasi"
 intro: "Halaman ini menjelaskan bagaimana DoneAt menyimpan dan memproses informasi: situs resmi, timer web, dan aplikasi di iPhone, iPad, Android, Mac, dan Windows."
 updatedLabel: "Terakhir diperbarui"
@@ -11,7 +11,7 @@ updated: "31 Desember 2026"
 
 Informasi yang kamu masukkan disimpan secara lokal secara bawaan: di penyimpanan lokal browser pada timer web, dan di data aplikasi di iPhone, iPad, Android, Mac, dan Windows. DoneAt tidak menyediakan akun produk dan tidak mengirim informasi ini ke server DoneAt.
 
-Di iPhone dan iPad, kamu bisa memilih menyalakan sinkronisasi iCloud. Setelah menyala, jadwal, catatan, gaji, profil hidup, data Fokus, suasana hati pulang kerja yang kamu pilih di DoneAt, dan semua pengaturanmu, termasuk pengingat, Live Activity, kartu selesai kerja, dan pengaturan otomatisasi, disimpan di database iCloud pribadimu di bawah Akun Apple-mu. Yang selalu tetap hanya di tiap perangkat: tempat kerja (nama, koordinat, dan jangkauan), tidur dan suasana hati yang dibaca dari Apple Kesehatan, status koneksi Apple Kesehatan, izin sistem, dan perlindungan biometrik. Android, timer web, Mac, dan Windows tidak ikut dalam sinkronisasi iCloud ini.
+Di iPhone, iPad, dan Mac (mulai versi 4.1), kamu bisa memilih menyalakan sinkronisasi iCloud. Setelah menyala, jadwal, catatan, gaji, profil hidup, data Fokus, suasana hati pulang kerja yang kamu pilih di DoneAt, dan semua pengaturanmu, termasuk pengingat, Live Activity, kartu selesai kerja, dan pengaturan otomatisasi, disimpan di database iCloud pribadimu di bawah Akun Apple-mu. Yang selalu tetap hanya di tiap perangkat: tempat kerja (nama, koordinat, dan jangkauan), tidur dan suasana hati yang dibaca dari Apple Kesehatan, status koneksi Apple Kesehatan, izin sistem, dan perlindungan biometrik. Android, timer web, dan Windows tidak ikut dalam sinkronisasi iCloud ini.
 
 Hitung mundur, kemajuan, dan perkiraan penghasilan dihitung di perangkat kamu dari informasi ini.
 
@@ -24,12 +24,12 @@ Biasanya mencakup:
 - Preferensi notifikasi dan pengingat
 - Bahasa dan tampilan
 - Otomatisasi Tempat Kerja (iPhone, mulai versi 4.0, opsional): tempat kerja yang disimpan, peristiwa tiba dan pergi, serta detail sumber jam kerja yang kamu terapkan — lihat di bawah
-- Suasana hati pulang kerja (iPhone dan iPad, mulai versi 4.1, opsional): emoji yang kamu ketuk saat selesai kerja, disimpan di perangkat dan, saat sinkronisasi iCloud menyala, disinkronkan ke perangkatmu yang lain — lihat di bawah
+- Suasana hati pulang kerja (iPhone, iPad, dan Mac, mulai versi 4.1, opsional): emoji yang kamu ketuk saat selesai kerja, disimpan di perangkat dan, saat sinkronisasi iCloud menyala, disinkronkan ke perangkatmu yang lain — lihat di bawah
 - Apple Kesehatan (iPhone dan iPad, opsional): tidur dibaca untuk ditampilkan di aplikasi (mulai versi 4.0); suasana hati terkait kerja hanya ditulis dan dibaca jika kamu menghubungkannya (mulai versi 4.1) — lihat di bawah
 
 ## Sinkronisasi iCloud opsional
 
-Sinkronisasi mati secara bawaan. Saat kamu mengaktifkannya di iPhone atau iPad, layanan CloudKit milik Apple menyimpan data yang dijelaskan di atas di basis data pribadi yang terkait dengan Akun Apple-mu. DoneAt tidak menerima salinan di servernya sendiri. Perangkat yang memakai Akun Apple yang sama bisa memulihkan dan menyinkronkan data itu; ini membutuhkan akun iCloud yang tersedia dan koneksi jaringan.
+Sinkronisasi mati secara bawaan. Saat kamu mengaktifkannya di iPhone, iPad, atau Mac, layanan CloudKit milik Apple menyimpan data yang dijelaskan di atas di basis data pribadi yang terkait dengan Akun Apple-mu. DoneAt tidak menerima salinan di servernya sendiri. Perangkat yang memakai Akun Apple yang sama bisa memulihkan dan menyinkronkan data itu; ini membutuhkan akun iCloud yang tersedia dan koneksi jaringan.
 
 Mengaktifkan sinkronisasi membutuhkan DoneAt Plus. Sinkronisasi yang sudah aktif berlanjut setelah langganan berakhir. Mematikannya menghentikan sinkronisasi di perangkat itu dan mempertahankan baik salinan lokal saat ini maupun salinan iCloud yang ada. Mematikannya tidak menghapus salah satu salinan.
 
@@ -64,7 +64,7 @@ Kamu bisa menghubungkan tidur di Profil hidup › Tidur per malam.
 - Tidur hanya dibaca. DoneAt memakainya untuk menampilkan berapa lama kamu tidur tiap malam, menghitung jam bangunmu, dan, jika kamu belum mengisi jam tidur, memperkirakan berapa lama sisa malam ini.
 - Tidur hanya dihitung di perangkat itu selama sebuah halaman menampilkannya, dan tidak disimpan maupun disinkronkan: tidak diunggah, tidak disimpan di catatanmu, tidak ikut sinkronisasi iCloud, dan tidak muncul di cadangan, file catatan yang diekspor, laporan mingguan atau bulanan, gambar bagikan, widget, maupun Apple Watch.
 - Hanya dua hal yang disinkronkan dan dicadangkan bersama pengaturanmu: sumber tidur yang kamu pilih (Apple Kesehatan atau angkamu sendiri), dan jam per malam yang kamu masukkan sendiri. Jika kamu memilih memakai rata-rata 30 malam sebagai angkamu sendiri, angka itu dibulatkan ke setengah jam dan menjadi angka yang kamu masukkan; setelah itu ia diperlakukan seperti pengaturan lain dan tidak diperbarui dengan sendirinya.
-- Setiap perangkat meminta izin dan membaca secara mandiri. Perangkat yang tidak bisa membaca tidur dari Apple Kesehatan memakai angka yang kamu masukkan dan menandainya sebagai perkiraan. Di Mac, DoneAt tidak membaca Apple Kesehatan.
+- Setiap perangkat meminta izin dan membaca secara mandiri. Perangkat yang tidak bisa membaca tidur dari Apple Kesehatan memakai angka yang kamu masukkan dan menandainya sebagai perkiraan. Di Mac, DoneAt tidak membaca Apple Kesehatan; yang ditampilkan adalah jam tidur yang kamu isi sendiri, yang ikut tersinkron bersama pengaturanmu. Tidur tiap malam dan rata-rata 30 malam hanya ada di iPhone atau iPad yang membacanya.
 
 ### Suasana hati
 
@@ -177,7 +177,7 @@ DoneAt memakai layanan berikut untuk meng-host halaman, mengukur situs resmi dan
 - Vercel — hosting situs resmi dan timer web; pengukuran tampilan halaman dan kinerja di keduanya
 - Upstash — penyimpanan jumlah peristiwa agregat harian untuk situs resmi dan timer web
 - GitHub — kode sumber, informasi rilis, dan pemeriksaan pembaruan untuk build desktop yang didistribusikan lewat GitHub
-- Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone atau iPad, Layanan Lokasi untuk Otomatisasi Tempat Kerja saat kamu menyalakannya, serta Apple Kesehatan saat kamu mengizinkan DoneAt membaca tidurmu, atau membaca dan menulis suasana hati terkait kerja
+- Apple — distribusi aplikasi, pembayaran Plus, dan verifikasi pembelian lewat App Store dan StoreKit, sinkronisasi iCloud pribadi saat kamu memilih mengaktifkannya di iPhone, iPad, atau Mac, Layanan Lokasi untuk Otomatisasi Tempat Kerja saat kamu menyalakannya, serta Apple Kesehatan saat kamu mengizinkan DoneAt membaca tidurmu, atau membaca dan menulis suasana hati terkait kerja
 - Cloudflare — hosting DoneAt di web (web.doneat.app) dan penyimpanan penghitung agregat harian untuk peristiwanya
 - Microsoft — distribusi dan pembaruan untuk cantuman Microsoft Store yang kamu buka
 - Cermin unduhan pihak ketiga, dipakai hanya saat kamu memilihnya dari build desktop yang didistribusikan lewat GitHub
@@ -187,7 +187,7 @@ DoneAt memakai layanan berikut untuk meng-host halaman, mengukur situs resmi dan
 
 Di timer web, hapus data situs ini di browser, termasuk penyimpanan lokal dan cookie bahasa. Di Mac atau Windows, copot pemasangan aplikasi dan hapus datanya.
 
-Di iPhone dan iPad, mencopot pemasangan menghapus data yang tersimpan di perangkat itu. Jika kamu mengaktifkan sinkronisasi iCloud, salinan iCloud pribadi tetap tersedia bagi perangkat lainmu. Hapus dari iCloud di pengaturan Catatan & Data DoneAt menghapus salinan iCloud dan membersihkan catatan tersinkron yang terkait di perangkat yang masuk ke Akun Apple itu saat mereka menyinkron berikutnya. Menghapus catatan hanya dari perangkat ini meninggalkan salinan iCloud yang bisa dipulihkan. Berkas cadangan yang pernah kamu ekspor harus dihapus terpisah dari tempat kamu menyimpan atau membagikannya.
+Di iPhone dan iPad, mencopot pemasangan menghapus data yang tersimpan di perangkat itu. Jika kamu mengaktifkan sinkronisasi iCloud di iPhone, iPad, atau Mac, salinan iCloud pribadi tetap tersedia bagi perangkat lainmu. Hapus dari iCloud di pengaturan Catatan & Data DoneAt menghapus salinan iCloud dan membersihkan catatan tersinkron yang terkait di perangkat yang masuk ke Akun Apple itu saat mereka menyinkron berikutnya. Menghapus catatan hanya dari perangkat ini meninggalkan salinan iCloud yang bisa dipulihkan. Berkas cadangan yang pernah kamu ekspor harus dihapus terpisah dari tempat kamu menyimpan atau membagikannya.
 
 Di iPhone, menghapus tempat kerja akan menghapus lokasinya dari DoneAt. Hapus Data Otomatisasi, di bagian bawah halaman Otomatisasi Tempat Kerja, menghapus tempat kerja tersimpan, peristiwa, waktu yang tertunda, dan hari yang ditandai sebagai bekerja di luar kantor dari perangkat, lalu mematikan otomatisasi. Mematikan Deteksi lokasi menghentikan pemantauan. Jam kerja yang diterapkan beserta detail sumbernya tetap ada di catatanmu sampai kamu mengubah atau menghapusnya. Mencopot pemasangan menghapus semua yang tersimpan di perangkat.
 

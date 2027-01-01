@@ -2,7 +2,7 @@
 title: "Hakkında — DoneAt"
 description: "Tarayıcı, iPhone, iPad, Android, Mac ve Windows için yerel bir vardiya geri sayımı olan DoneAt hakkında."
 heading: "DoneAt hakkında"
-intro: "Açık bırakabileceğin yerel bir vardiya sayacı. DoneAt hesabı yok; iPhone ve iPad’de isteğe bağlı özel iCloud eşitlemesi var."
+intro: "Açık bırakabileceğin yerel bir vardiya sayacı. DoneAt hesabı yok; iPhone, iPad ve Mac’te isteğe bağlı özel iCloud eşitlemesi var."
 ---
 
 ## Bu proje neden var
@@ -32,7 +32,7 @@ Bu özellikler yerel iPhone ve iPad uygulamasının parçasıdır. Her platformu
 
 ## Verilerin nereye gider
 
-Çalışma saatleri, iş günleri, maaş ve tercihler varsayılan olarak kullandığın cihazda kalır. Geri sayım ve kazanç tahmini orada hesaplanır. iPhone ve iPad’de programları, kayıtları, maaşı ve ayarları cihazlar arasında eşitlemeyi seçebilirsin. İsteğe bağlı iCloud eşitlemesi senin özel iCloud’unu kullanır. DoneAt bunu okuyamaz. Mac, Windows ve web zamanlayıcı yerel kalır. Bu çalışma ayarları DoneAt sunucularına gönderilmez.
+Çalışma saatleri, iş günleri, maaş ve tercihler varsayılan olarak kullandığın cihazda kalır. Geri sayım ve kazanç tahmini orada hesaplanır. iPhone, iPad ve Mac’te (4.1 sürümünden itibaren) programları, kayıtları, maaşı ve ayarları cihazlar arasında eşitlemeyi seçebilirsin. İsteğe bağlı iCloud eşitlemesi senin özel iCloud’unu kullanır. DoneAt bunu okuyamaz. Windows ve web zamanlayıcı yerel kalır. Bu çalışma ayarları DoneAt sunucularına gönderilmez.
 
 Resmî site ve web zamanlayıcı sayfa görüntülemelerini, yükleme performansını ve küçük bir toplu olay kümesini kaydeder. Bir olay yalnızca bir ad taşır; programını, maaşını, hesabını veya reklam tanımlayıcını asla. Barındırma ve analiz sağlayıcıları, her sitede olduğu gibi IP adresi ve user agent gibi olağan bağlantı meta verilerini yine de alabilir. Ayrıntılar [gizlilik](/tr/privacy) sayfasında.
 

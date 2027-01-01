@@ -33,6 +33,6 @@ Số hiện ra là mức ngày nhân với tỷ lệ ca đã hoàn thành, cập
 
 ## Dữ liệu của bạn nằm ở đâu
 
-Giờ, lương và tùy chọn được lưu trên thiết bị bạn đang dùng theo mặc định. Trên iPhone và iPad, bạn có thể chọn đồng bộ chúng qua cơ sở dữ liệu iCloud riêng. Mac, Windows và bộ đếm web vẫn ở máy và không tham gia đồng bộ đó. DoneAt không gửi dữ liệu này tới máy chủ của mình.
+Giờ, lương và tùy chọn được lưu trên thiết bị bạn đang dùng theo mặc định. Trên iPhone, iPad và Mac (từ phiên bản 4.1), bạn có thể chọn đồng bộ chúng qua cơ sở dữ liệu iCloud riêng. Windows và bộ đếm web vẫn ở máy và không tham gia đồng bộ đó. DoneAt không gửi dữ liệu này tới máy chủ của mình.
 
 Vì bộ đếm và ước tính thu nhập được tính tại chỗ, DoneAt cũng chạy không cần kết nối sau khi đã tải hoặc cài. Xóa dữ liệu trên máy sẽ bỏ bản sao của thiết bị đó; nếu đồng bộ iCloud đang bật, hãy dùng cài đặt Bản ghi & Dữ liệu để xóa bản đã đồng bộ riêng.

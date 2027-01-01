@@ -2,7 +2,7 @@
 title: "Informazioni — DoneAt"
 description: "Informazioni su DoneAt, un timer di turno locale per browser, iPhone, iPad, Android, Mac e Windows."
 heading: "Informazioni su DoneAt"
-intro: "Un timer di turno locale che puoi lasciare aperto. Nessun account DoneAt e sincronizzazione opzionale privata iCloud su iPhone e iPad."
+intro: "Un timer di turno locale che puoi lasciare aperto. Nessun account DoneAt e sincronizzazione opzionale privata iCloud su iPhone, iPad e Mac."
 ---
 
 ## Perché esiste questo progetto
@@ -32,7 +32,7 @@ Queste funzionalità fanno parte dell'app nativa iPhone e iPad. La pagina [downl
 
 ## Dove vanno i tuoi dati
 
-Orari di lavoro, giorni lavorativi, stipendio e preferenze restano sul dispositivo che stai usando di default. Il conto alla rovescia e la stima dei guadagni vengono calcolati lì. Su iPhone e iPad puoi sincronizzare programmi, record, stipendio e impostazioni tra dispositivi. La sincronizzazione opzionale con iCloud usa il tuo iCloud privato. DoneAt non può leggerlo. Mac, Windows e il timer web restano locali. Queste impostazioni di lavoro non vengono inviate ai server DoneAt.
+Orari di lavoro, giorni lavorativi, stipendio e preferenze restano sul dispositivo che stai usando di default. Il conto alla rovescia e la stima dei guadagni vengono calcolati lì. Su iPhone, iPad e Mac (dalla versione 4.1) puoi sincronizzare programmi, record, stipendio e impostazioni tra dispositivi. La sincronizzazione opzionale con iCloud usa il tuo iCloud privato. DoneAt non può leggerlo. Windows e il timer web restano locali. Queste impostazioni di lavoro non vengono inviate ai server DoneAt.
 
 Il sito ufficiale e il timer web registrano visualizzazioni di pagina, prestazioni di caricamento e un piccolo insieme di eventi aggregati. Un evento porta solo un nome, mai il tuo programma, stipendio, account o identificatore pubblicitario. I provider di hosting e analisi possono comunque ricevere metadati di connessione ordinari come indirizzo IP e user agent, come su qualsiasi sito web. I dettagli sono nella pagina [privacy](/it/privacy).
 

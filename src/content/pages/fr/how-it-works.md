@@ -33,6 +33,6 @@ C'est une estimation linéaire. Elle ne modélise pas les heures supplémentaire
 
 ## Où vivent vos données
 
-Vos horaires, salaire et préférences sont stockés sur l'appareil que vous utilisez par défaut. Sur iPhone et iPad, vous pouvez choisir de les synchroniser via votre base de données iCloud privée. Mac, Windows et le minuteur web restent locaux et ne participent pas à cette synchronisation. DoneAt n'envoie pas ces données à ses propres serveurs.
+Vos horaires, salaire et préférences sont stockés sur l'appareil que vous utilisez par défaut. Sur iPhone, iPad et Mac (à partir de la version 4.1), vous pouvez choisir de les synchroniser via votre base de données iCloud privée. Windows et le minuteur web restent locaux et ne participent pas à cette synchronisation. DoneAt n'envoie pas ces données à ses propres serveurs.
 
 Le compte à rebours et l'estimation des gains étant calculés localement, l'app fonctionne aussi sans connexion une fois chargée. Effacer les données locales supprime la copie de cet appareil ; si la synchronisation iCloud est activée, utilisez les paramètres « Relevés et données » pour supprimer la copie synchronisée séparément.

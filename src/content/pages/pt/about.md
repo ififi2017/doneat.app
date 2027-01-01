@@ -2,7 +2,7 @@
 title: "Sobre — DoneAt"
 description: "Sobre o DoneAt, um temporizador de turno local para navegador, iPhone, iPad, Android, Mac e Windows."
 heading: "Sobre o DoneAt"
-intro: "Um temporizador de turno local que você pode deixar aberto. Sem conta DoneAt e com sincronização opcional privada do iCloud no iPhone e iPad."
+intro: "Um temporizador de turno local que você pode deixar aberto. Sem conta DoneAt e com sincronização opcional privada do iCloud no iPhone, iPad e Mac."
 ---
 
 ## Por que este projeto existe
@@ -32,7 +32,7 @@ Esses recursos fazem parte do app nativo de iPhone e iPad. A página de [downloa
 
 ## Para onde vão seus dados
 
-Horários de trabalho, dias úteis, salário e preferências ficam no dispositivo que você está usando por padrão. A contagem regressiva e a estimativa de ganhos são calculadas lá. No iPhone e iPad, você pode sincronizar horários, registros, salário e configurações entre dispositivos. A sincronização opcional com o iCloud usa seu iCloud privado. O DoneAt não consegue lê-lo. Mac, Windows e o temporizador web permanecem locais. Essas configurações de trabalho não são enviadas aos servidores do DoneAt.
+Horários de trabalho, dias úteis, salário e preferências ficam no dispositivo que você está usando por padrão. A contagem regressiva e a estimativa de ganhos são calculadas lá. No iPhone, iPad e Mac (a partir da versão 4.1), você pode sincronizar horários, registros, salário e configurações entre dispositivos. A sincronização opcional com o iCloud usa seu iCloud privado. O DoneAt não consegue lê-lo. Windows e o temporizador web permanecem locais. Essas configurações de trabalho não são enviadas aos servidores do DoneAt.
 
 O site oficial e o temporizador web registram visualizações de página, desempenho de carregamento e um pequeno conjunto de eventos agregados. Um evento carrega apenas um nome, nunca seu horário, salário, conta ou identificador de publicidade. Provedores de hospedagem e análise podem ainda receber metadados de conexão comuns como endereço IP e user agent, como em qualquer site. Os detalhes estão na página de [privacidade](/pt/privacy).
 

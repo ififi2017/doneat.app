@@ -11,7 +11,7 @@ DoneAt là bộ đếm ngược giờ tan ca. Bạn đặt giờ bắt đầu v�
 
 ## Thiết lập thế nào?
 
-Chọn giờ bắt đầu và giờ kết thúc, rồi bắt đầu đếm ngược. Những giờ đó được lưu trên thiết bị bạn đang dùng, nên lần sau mở DoneAt chúng đã có sẵn. Trên iPhone và iPad, bạn cũng có thể đồng bộ chúng qua cơ sở dữ liệu iCloud riêng. Bạn đổi được bất cứ lúc nào.
+Chọn giờ bắt đầu và giờ kết thúc, rồi bắt đầu đếm ngược. Những giờ đó được lưu trên thiết bị bạn đang dùng, nên lần sau mở DoneAt chúng đã có sẵn. Trên iPhone, iPad và Mac (từ phiên bản 4.1), bạn cũng có thể đồng bộ chúng qua cơ sở dữ liệu iCloud riêng. Bạn đổi được bất cứ lúc nào.
 
 ## Có dùng được cho ca đêm qua nửa đêm không?
 
@@ -31,7 +31,7 @@ Bộ đếm được tính trên thiết bị của bạn và không cần mạn
 
 ## Thông tin lương của tôi có riêng tư không?
 
-Giờ làm và lương ở trên thiết bị theo mặc định. Trên iPhone và iPad, bạn có thể chọn đồng bộ chúng giữa các thiết bị. Đồng bộ iCloud tùy chọn dùng iCloud riêng của bạn. DoneAt không đọc được. Mac, Windows và bộ đếm web vẫn ở máy. DoneAt không gửi dữ liệu này tới máy chủ của mình, và không đặt lương vào tiện ích, thông báo, Hoạt động trực tiếp, liên kết chia sẻ hoặc phân tích. Cạnh con số thu nhập có nút ẩn số tiền khi có người nhìn qua vai. Chi tiết, gồm cách xóa dữ liệu đã đồng bộ, nằm ở trang [quyền riêng tư](/vi/privacy).
+Giờ làm và lương ở trên thiết bị theo mặc định. Trên iPhone, iPad và Mac (từ phiên bản 4.1), bạn có thể chọn đồng bộ chúng giữa các thiết bị. Đồng bộ iCloud tùy chọn dùng iCloud riêng của bạn. DoneAt không đọc được. Windows và bộ đếm web vẫn ở máy. DoneAt không gửi dữ liệu này tới máy chủ của mình, và không đặt lương vào tiện ích, thông báo, Hoạt động trực tiếp, liên kết chia sẻ hoặc phân tích. Cạnh con số thu nhập có nút ẩn số tiền khi có người nhìn qua vai. Chi tiết, gồm cách xóa dữ liệu đã đồng bộ, nằm ở trang [quyền riêng tư](/vi/privacy).
 
 ## Có ứng dụng cho điện thoại hoặc máy tính không?
 

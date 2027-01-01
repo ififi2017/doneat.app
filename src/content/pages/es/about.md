@@ -2,7 +2,7 @@
 title: "Acerca de — DoneAt"
 description: "Acerca de DoneAt, un temporizador de turno local para navegador, iPhone, iPad, Android, Mac y Windows."
 heading: "Acerca de DoneAt"
-intro: "Un temporizador de turno local que puedes dejar abierto. Sin cuenta de DoneAt y con sincronización opcional privada de iCloud en iPhone y iPad."
+intro: "Un temporizador de turno local que puedes dejar abierto. Sin cuenta de DoneAt y con sincronización opcional privada de iCloud en iPhone, iPad y Mac."
 ---
 
 ## Por qué existe este proyecto
@@ -32,7 +32,7 @@ Estas funciones forman parte de la app nativa de iPhone y iPad. La página de [d
 
 ## Dónde van tus datos
 
-Horarios de trabajo, días laborables, salario y preferencias quedan en el dispositivo que usas por defecto. La cuenta regresiva y la estimación de ganancias se calculan allí. En iPhone y iPad puedes sincronizar horarios, registros, salario y ajustes entre dispositivos. La sincronización opcional con iCloud usa tu iCloud privado. DoneAt no puede leerlo. Mac, Windows y el temporizador web siguen siendo locales. Estos ajustes de trabajo no se envían a servidores de DoneAt.
+Horarios de trabajo, días laborables, salario y preferencias quedan en el dispositivo que usas por defecto. La cuenta regresiva y la estimación de ganancias se calculan allí. En iPhone, iPad y Mac (desde la versión 4.1) puedes sincronizar horarios, registros, salario y ajustes entre dispositivos. La sincronización opcional con iCloud usa tu iCloud privado. DoneAt no puede leerlo. Windows y el temporizador web siguen siendo locales. Estos ajustes de trabajo no se envían a servidores de DoneAt.
 
 El sitio oficial y el temporizador web registran vistas de página, rendimiento de carga y un pequeño conjunto de eventos agregados. Un evento solo lleva un nombre, nunca tu horario, salario, cuenta o identificador publicitario. Los proveedores de hosting y analíticas pueden recibir metadatos de conexión ordinarios como dirección IP y user agent, como en cualquier sitio web. Los detalles están en la página de [privacidad](/es/privacy).
 

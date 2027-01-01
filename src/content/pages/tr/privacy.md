@@ -1,6 +1,6 @@
 ---
 title: "Gizlilik ilkesi — DoneAt"
-description: "DoneAt veriyi varsayılan olarak yerelde tutar, iPhone ve iPad’de isteğe bağlı özel iCloud eşitlemesi (DoneAt’te seçtiğin ruh hâlleri dahil) sunar ve analiz ile üçüncü taraf hizmetlerini nasıl ele alır. 4.0 sürümünden itibaren İş Yeri Otomasyonu konumlarını iPhone’da tutar ve uykuyu Apple Sağlık’tan okur."
+description: "DoneAt veriyi varsayılan olarak yerelde tutar, iPhone, iPad ve Mac’te isteğe bağlı özel iCloud eşitlemesi (DoneAt’te seçtiğin ruh hâlleri dahil) sunar ve analiz ile üçüncü taraf hizmetlerini nasıl ele alır. 4.0 sürümünden itibaren İş Yeri Otomasyonu konumlarını iPhone’da tutar ve uykuyu Apple Sağlık’tan okur."
 heading: "Gizlilik ilkesi"
 intro: "Bu sayfa DoneAt’in bilgiyi nasıl sakladığını ve işlediğini açıklar: resmî site, web zamanlayıcı ve iPhone, iPad, Android, Mac ile Windows uygulamaları."
 updatedLabel: "Son güncelleme"
@@ -11,7 +11,7 @@ updated: "31 Aralık 2026"
 
 Girdiğin bilgi varsayılan olarak yerelde saklanır: web zamanlayıcıda tarayıcının yerel depolamasında, iPhone, iPad, Android, Mac ve Windows’ta uygulamanın verisinde. DoneAt ürün hesabı sunmaz ve bu bilgiyi DoneAt sunucularına göndermez.
 
-iPhone ve iPad’de iCloud eşitlemeyi açmayı seçebilirsin. Açtığında vardiya planların, kayıtların, maaşın, yaşam profilin, Focus verilerin, DoneAt’te seçtiğin mesai bitişi ruh hâlleri ve hatırlatmalar, Live Activities, çıkış kartı ve otomasyon ayarları dahil tüm ayarların Apple Hesabın altındaki özel iCloud veritabanında saklanır. Her zaman yalnızca her cihazda kalanlar şunlardır: iş yerleri (adları, koordinatları ve alanları), Apple Sağlık’tan okunan uyku ve ruh hâlleri, Apple Sağlık’ın bağlı olup olmadığı, sistem izinleri ve biyometrik koruma. Android, web zamanlayıcı, Mac ve Windows bu iCloud eşitlemesine katılmaz.
+iPhone, iPad ve Mac’te (4.1 sürümünden itibaren) iCloud eşitlemeyi açmayı seçebilirsin. Açtığında vardiya planların, kayıtların, maaşın, yaşam profilin, Focus verilerin, DoneAt’te seçtiğin mesai bitişi ruh hâlleri ve hatırlatmalar, Live Activities, çıkış kartı ve otomasyon ayarları dahil tüm ayarların Apple Hesabın altındaki özel iCloud veritabanında saklanır. Her zaman yalnızca her cihazda kalanlar şunlardır: iş yerleri (adları, koordinatları ve alanları), Apple Sağlık’tan okunan uyku ve ruh hâlleri, Apple Sağlık’ın bağlı olup olmadığı, sistem izinleri ve biyometrik koruma. Android, web zamanlayıcı ve Windows bu iCloud eşitlemesine katılmaz.
 
 Geri sayım, ilerleme ve kazanç tahmini bu bilgiden cihazında hesaplanır.
 
@@ -24,12 +24,12 @@ Bu genellikle şunları içerir:
 - Bildirim ve hatırlatıcı tercihleri
 - Dil ve görünüm
 - İş Yeri Otomasyonu (iPhone, 4.0 sürümünden itibaren, isteğe bağlı): kaydedilen iş yerleri, varış ve ayrılış olayları ve kabul ettiğin çalışma saatlerinin kaynak ayrıntıları — aşağıya bak
-- Mesai bitişi ruh hâli (iPhone ve iPad, 4.1 sürümünden itibaren, isteğe bağlı): işi bitirdiğinde dokunduğun emoji, cihazda saklanır, iCloud eşitleme açıkken diğer cihazlarınla da eşitlenir — aşağıya bak
+- Mesai bitişi ruh hâli (iPhone, iPad ve Mac, 4.1 sürümünden itibaren, isteğe bağlı): işi bitirdiğinde dokunduğun emoji, cihazda saklanır, iCloud eşitleme açıkken diğer cihazlarınla da eşitlenir — aşağıya bak
 - Apple Sağlık (iPhone ve iPad, isteğe bağlı): uyku uygulamada göstermek için okunur (4.0 sürümünden itibaren); işle ilgili ruh hâlleri yalnızca bağlarsan yazılır ve okunur (4.1 sürümünden itibaren) — aşağıya bak
 
 ## İsteğe bağlı iCloud eşitlemesi
 
-Eşitleme varsayılan olarak kapalıdır. iPhone veya iPad’de açtığında Apple’ın CloudKit hizmeti yukarıda anlatılan veriyi Apple Hesabınla ilişkili özel veritabanında saklar. DoneAt kendi sunucularında bir kopya almaz. Aynı Apple Hesabını kullanan cihazlar bu veriyi kurtarabilir ve eşitleyebilir; bunun için kullanılabilir bir iCloud hesabı ve ağ bağlantısı gerekir.
+Eşitleme varsayılan olarak kapalıdır. iPhone, iPad veya Mac’te açtığında Apple’ın CloudKit hizmeti yukarıda anlatılan veriyi Apple Hesabınla ilişkili özel veritabanında saklar. DoneAt kendi sunucularında bir kopya almaz. Aynı Apple Hesabını kullanan cihazlar bu veriyi kurtarabilir ve eşitleyebilir; bunun için kullanılabilir bir iCloud hesabı ve ağ bağlantısı gerekir.
 
 Eşitlemeyi açmak DoneAt Plus gerektirir. Zaten açılmış eşitleme abonelik bittikten sonra da sürer. Eşitlemeyi kapatmak o cihazda eşitlemeyi durdurur ve hem güncel yerel kopyayı hem mevcut iCloud kopyasını tutar. Kapatmak iki kopyadan birini silmez.
 
@@ -64,7 +64,7 @@ Uykuyu Yaşam profili › Gecelik uyku bölümünden bağlayabilirsin.
 - Uyku yalnızca okunur. DoneAt bunu her gece ne kadar uyuduğunu göstermek, uyanık saatlerini hesaplamak ve yatma saati girmediysen bu gece ne kadar kaldığını tahmin etmek için kullanır.
 - Uyku o cihazda yalnızca bir sayfa onu gösterirken hesaplanır; kaydedilmez ve eşitlenmez: yüklenmez, kayıtlarına kaydedilmez, iCloud eşitlemesine dahil değildir ve yedeklerde, dışa aktarılan kayıt dosyalarında, haftalık veya aylık raporlarda, paylaşım görsellerinde, bileşenlerde ya da Apple Watch’ta görünmez.
 - Ayarlarınla birlikte yalnızca iki şey eşitlenir ve yedeklenir: seçtiğin uyku kaynağı (Apple Sağlık veya kendi değerin) ve kendin girdiğin gecelik saat. 30 gecelik ortalamayı kendi değerin olarak kullanmayı seçersen yarım saate yuvarlanır ve girdiğin değer olur; bundan sonra diğer her ayar gibi ele alınır ve kendiliğinden güncellenmez.
-- Her cihaz kendi başına izin ister ve okur. Apple Sağlık’tan uyku okuyamayan bir cihaz girdiğin değeri kullanır ve bunu tahmin olarak etiketler. Mac’te DoneAt Apple Sağlık’ı okumaz.
+- Her cihaz kendi başına izin ister ve okur. Apple Sağlık’tan uyku okuyamayan bir cihaz girdiğin değeri kullanır ve bunu tahmin olarak etiketler. Mac’te DoneAt Apple Sağlık’ı okumaz; ayarlarınla birlikte eşitlenen, kendi girdiğin süreyi gösterir. Her gecenin uykusu ve 30 gecelik ortalama yalnızca onları okuyan iPhone veya iPad’de kalır.
 
 ### Ruh hâli
 
@@ -177,7 +177,7 @@ DoneAt sayfaları barındırmak, resmî siteyi ve web zamanlayıcıyı ölçmek,
 - Vercel — resmî sitenin ve web zamanlayıcının barındırılması; ikisinde de sayfa görüntüleme ve performans ölçümü
 - Upstash — resmî site ve web zamanlayıcı için günlük toplu olay sayılarının saklanması
 - GitHub — kaynak kodu, sürüm bilgisi ve GitHub üzerinden dağıtılan masaüstü derlemelerin güncelleme denetimleri
-- Apple — uygulama dağıtımı, App Store ve StoreKit üzerinden Plus ödemeleri ve satın alma doğrulaması, iPhone veya iPad’de açmayı seçtiğinde özel iCloud eşitlemesi, açtığında İş Yeri Otomasyonu için Konum Servisleri ve DoneAt’in uykunu okumasına ya da işle ilgili ruh hâli kayıtlarını okuyup yazmasına izin verdiğinde Apple Sağlık
+- Apple — uygulama dağıtımı, App Store ve StoreKit üzerinden Plus ödemeleri ve satın alma doğrulaması, iPhone, iPad veya Mac’te açmayı seçtiğinde özel iCloud eşitlemesi, açtığında İş Yeri Otomasyonu için Konum Servisleri ve DoneAt’in uykunu okumasına ya da işle ilgili ruh hâli kayıtlarını okuyup yazmasına izin verdiğinde Apple Sağlık
 - Cloudflare — Web’de DoneAt’in (web.doneat.app) barındırılması ve günlük toplu olay sayaçlarının saklanması
 - Microsoft — açtığın Microsoft Store listesinin dağıtımı ve güncellemeleri
 - Yalnızca GitHub üzerinden dağıtılan bir masaüstü derlemeden seçtiğinde kullanılan üçüncü taraf bir indirme yansısı
@@ -187,7 +187,7 @@ DoneAt sayfaları barındırmak, resmî siteyi ve web zamanlayıcıyı ölçmek,
 
 Web zamanlayıcıda tarayıcıdan bu sitenin verisini temizle; yerel depolama ve dil çerezi dahil. Mac veya Windows’ta uygulamayı kaldır ve verisini sil.
 
-iPhone ve iPad’de kaldırma o cihazda saklanan veriyi kaldırır. iCloud eşitlemesini açtıysan özel iCloud kopyası diğer cihazların için kullanılabilir kalır. DoneAt’in Kayıtlar ve Veri ayarlarından iCloud’dan silmek iCloud kopyasını siler ve o Apple Hesabına giriş yapmış cihazlar bir sonraki eşitlemede ilişkili eşitlenen kayıtları temizler. Kayıtları yalnızca bu cihazdan kaldırmak iCloud kopyasını geri yüklemeye açık bırakır. Daha önce dışa aktardığın yedek dosyalar, kaydettiğin veya paylaştığın yerlerden ayrı silinmelidir.
+iPhone ve iPad’de kaldırma o cihazda saklanan veriyi kaldırır. iPhone, iPad veya Mac’te iCloud eşitlemesini açtıysan özel iCloud kopyası diğer cihazların için kullanılabilir kalır. DoneAt’in Kayıtlar ve Veri ayarlarından iCloud’dan silmek iCloud kopyasını siler ve o Apple Hesabına giriş yapmış cihazlar bir sonraki eşitlemede ilişkili eşitlenen kayıtları temizler. Kayıtları yalnızca bu cihazdan kaldırmak iCloud kopyasını geri yüklemeye açık bırakır. Daha önce dışa aktardığın yedek dosyalar, kaydettiğin veya paylaştığın yerlerden ayrı silinmelidir.
 
 iPhone’da bir iş yerini silmek, konumunu DoneAt’ten kaldırır. İş Yeri Otomasyonu sayfasının en altındaki Otomasyon Verilerini Sil; kaydedilen iş yerlerini, olayları, bekleyen saatleri ve ofis dışında çalışma olarak işaretlenen günleri cihazdan kaldırır ve otomasyonu kapatır. Konum algılama seçeneğini kapatmak izlemeyi durdurur. Kabul edilen çalışma saatleri ve kaynak ayrıntıları, sen değiştirene veya silene kadar kayıtlarında kalır. Uygulamayı kaldırmak, cihazda saklanan her şeyi siler.
 

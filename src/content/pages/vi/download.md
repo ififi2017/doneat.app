@@ -12,7 +12,7 @@ nativePerks:
     body: Trên máy tính, thời gian còn lại có thể nằm trên thanh menu hoặc khay hệ thống; trên điện thoại, nó nằm cùng ứng dụng và tiện ích khác. Bạn không phải lục tìm một thẻ trình duyệt.
   - title: Vẫn tiếp tục đếm
     body: Đóng trang, khóa điện thoại, hoặc ẩn cửa sổ. Bộ đếm trên thiết bị bạn đã cài tiếp tục từ chỗ bạn rời đi.
-nativeNote: Dữ liệu trên Mac và Windows nằm trên máy đó. Trên iPhone và iPad, dữ liệu ở máy theo mặc định, có thể đồng bộ tùy chọn qua cơ sở dữ liệu iCloud riêng. Trên Android, dữ liệu ở lại trên điện thoại, và cài đặt sao lưu của hệ thống quyết định dữ liệu có được sao lưu hay không. Không cần tạo tài khoản DoneAt.
+nativeNote: Dữ liệu trên Windows nằm trên máy đó. Trên iPhone, iPad và Mac (từ phiên bản 4.1), dữ liệu ở máy theo mặc định, có thể đồng bộ tùy chọn qua cơ sở dữ liệu iCloud riêng. Trên Android, dữ liệu ở lại trên điện thoại, và cài đặt sao lưu của hệ thống quyết định dữ liệu có được sao lưu hay không. Không cần tạo tài khoản DoneAt.
 requirementsHeading: Yêu cầu hệ thống
 requirements:
   - "Windows: Windows 10 20H2 trở lên (cần WebView2)"

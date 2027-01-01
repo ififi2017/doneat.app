@@ -33,6 +33,6 @@ Diese Rechnung ist linear. Sie kennt keine Überstundenzuschläge, unbezahlte Pa
 
 ## Wo deine Daten liegen
 
-Arbeitszeiten, Gehalt und Einstellungen sind standardmäßig auf dem verwendeten Gerät gespeichert. Auf iPhone und iPad kannst du sie über deine private iCloud synchronisieren. Mac, Windows und der Web-Timer bleiben lokal und gehören nicht zu dieser Synchronisierung. DoneAt sendet diese Daten nicht an eigene Server.
+Arbeitszeiten, Gehalt und Einstellungen sind standardmäßig auf dem verwendeten Gerät gespeichert. Auf iPhone, iPad und Mac (ab Version 4.1) kannst du sie über deine private iCloud synchronisieren. Windows und der Web-Timer bleiben lokal und gehören nicht zu dieser Synchronisierung. DoneAt sendet diese Daten nicht an eigene Server.
 
 Da Countdown und Verdienst lokal berechnet werden, funktioniert DoneAt auch offline, sobald es einmal geladen oder installiert ist. Das Löschen lokaler Daten entfernt die Kopie auf diesem Gerät; bei aktivierter iCloud-Synchronisierung nutze die Einstellungen unter „Aufzeichnungen und Daten", um die synchronisierte Kopie separat zu entfernen.

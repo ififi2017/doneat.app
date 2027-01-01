@@ -11,7 +11,7 @@ DoneAt ist ein Feierabend-Countdown. Du gibst Arbeitsbeginn und -ende ein. Die A
 
 ## Wie richte ich es ein?
 
-Wähle Start- und Endzeit und starte den Countdown. Die Zeiten werden auf dem jeweiligen Gerät gespeichert und sind beim nächsten Öffnen automatisch da. Auf iPhone und iPad kannst du sie optional über deine private iCloud synchronisieren. Du kannst sie jederzeit ändern.
+Wähle Start- und Endzeit und starte den Countdown. Die Zeiten werden auf dem jeweiligen Gerät gespeichert und sind beim nächsten Öffnen automatisch da. Auf iPhone, iPad und Mac (ab Version 4.1) kannst du sie optional über deine private iCloud synchronisieren. Du kannst sie jederzeit ändern.
 
 ## Funktioniert es bei Nachtschichten über Mitternacht?
 
@@ -31,7 +31,7 @@ Der Countdown wird auf deinem Gerät berechnet und braucht kein Netzwerk. Nach d
 
 ## Bleibt mein Gehalt privat?
 
-Arbeitszeiten und Gehalt bleiben standardmäßig auf dem Gerät. Auf iPhone und iPad kannst du sie geräteübergreifend synchronisieren. Die optionale iCloud-Synchronisierung nutzt deine private iCloud – DoneAt kann sie nicht lesen. Mac, Windows und der Web-Timer bleiben lokal. DoneAt sendet diese Daten nicht an eigene Server und zeigt das Gehalt weder in Widgets, Mitteilungen, Live-Aktivitäten, Teilen-Links noch in der Analyse an. Neben dem Verdienst gibt es einen Schalter, um den Betrag auszublenden. Details, auch zum Löschen synchronisierter Daten, findest du unter [Datenschutz](/de/privacy).
+Arbeitszeiten und Gehalt bleiben standardmäßig auf dem Gerät. Auf iPhone, iPad und Mac (ab Version 4.1) kannst du sie geräteübergreifend synchronisieren. Die optionale iCloud-Synchronisierung nutzt deine private iCloud – DoneAt kann sie nicht lesen. Windows und der Web-Timer bleiben lokal. DoneAt sendet diese Daten nicht an eigene Server und zeigt das Gehalt weder in Widgets, Mitteilungen, Live-Aktivitäten, Teilen-Links noch in der Analyse an. Neben dem Verdienst gibt es einen Schalter, um den Betrag auszublenden. Details, auch zum Löschen synchronisierter Daten, findest du unter [Datenschutz](/de/privacy).
 
 ## Gibt es eine App für Smartphone oder Computer?
 

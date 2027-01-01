@@ -33,6 +33,6 @@ Ini perkiraan garis lurus. Ia tidak memodelkan pengali lembur, istirahat yang ti
 
 ## Di mana data kamu berada
 
-Jam, gaji, dan preferensi disimpan di perangkat yang kamu pakai secara bawaan. Di iPhone dan iPad, kamu bisa memilih menyinkronkannya lewat basis data iCloud pribadi. Mac, Windows, dan timer web tetap lokal dan tidak ikut sinkronisasi itu. DoneAt tidak mengirim data ini ke servernya sendiri.
+Jam, gaji, dan preferensi disimpan di perangkat yang kamu pakai secara bawaan. Di iPhone, iPad, dan Mac (mulai versi 4.1), kamu bisa memilih menyinkronkannya lewat basis data iCloud pribadi. Windows dan timer web tetap lokal dan tidak ikut sinkronisasi itu. DoneAt tidak mengirim data ini ke servernya sendiri.
 
 Karena hitung mundur dan perkiraan penghasilan dihitung secara lokal, DoneAt juga bekerja tanpa koneksi setelah dimuat atau dipasang. Menghapus data lokal menghilangkan salinan perangkat itu; jika sinkronisasi iCloud menyala, pakai pengaturan Catatan & Data untuk menghapus salinan yang disinkronkan secara terpisah.

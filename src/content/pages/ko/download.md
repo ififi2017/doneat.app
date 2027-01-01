@@ -12,7 +12,7 @@ nativePerks:
     body: 컴퓨터에서는 메뉴 바나 시스템 트레이에 남은 시간을 표시합니다. 스마트폰에서는 다른 앱과 위젯과 함께 둘 수 있습니다. 브라우저 탭을 찾을 필요가 없습니다.
   - title: 닫아도 계속 세요
     body: 페이지를 닫거나, 스마트폰을 잠그거나, 창을 숨겨도 설치한 기기에서 카운트다운이 계속됩니다.
-nativeNote: Mac과 Windows의 데이터는 해당 컴퓨터에 저장됩니다. iPhone과 iPad에서는 기본적으로 로컬 저장, 선택적으로 개인 iCloud 데이터베이스를 통한 동기화도 가능합니다. Android에서는 데이터가 휴대폰에 저장되며, 백업 여부는 시스템 백업 설정에 따릅니다. DoneAt 계정을 만들 필요가 없습니다.
+nativeNote: Windows의 데이터는 해당 컴퓨터에 저장됩니다. iPhone, iPad, Mac(버전 4.1부터)에서는 기본적으로 로컬 저장, 선택적으로 개인 iCloud 데이터베이스를 통한 동기화도 가능합니다. Android에서는 데이터가 휴대폰에 저장되며, 백업 여부는 시스템 백업 설정에 따릅니다. DoneAt 계정을 만들 필요가 없습니다.
 requirementsHeading: 시스템 요구 사항
 requirements:
   - "Windows: Windows 10 20H2 이상 (WebView2 필요)"

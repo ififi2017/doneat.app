@@ -12,7 +12,7 @@ nativePerks:
     body: Di komputer, sisa waktu bisa duduk di bilah menu atau baki sistem, dan di ponsel ia bisa duduk di antara aplikasi dan widget lain. Kamu tidak perlu mencari tab browser.
   - title: Tetap menghitung
     body: Tutup halaman, kunci ponsel, atau sembunyikan jendela. Hitung mundur di perangkat yang kamu pasang berlanjut dari tempat kamu tinggalkan.
-nativeNote: Data di Mac dan Windows tetap di komputer itu. Di iPhone dan iPad, data lokal secara bawaan, dengan sinkronisasi opsional lewat basis data iCloud pribadimu. Di Android, data tetap di ponsel, dan pengaturan cadangan sistem menentukan apakah data dicadangkan. Tidak ada akun DoneAt yang perlu dibuat.
+nativeNote: Data di Windows tetap di komputer itu. Di iPhone, iPad, dan Mac (mulai versi 4.1), data lokal secara bawaan, dengan sinkronisasi opsional lewat basis data iCloud pribadimu. Di Android, data tetap di ponsel, dan pengaturan cadangan sistem menentukan apakah data dicadangkan. Tidak ada akun DoneAt yang perlu dibuat.
 requirementsHeading: Persyaratan sistem
 requirements:
   - "Windows: Windows 10 20H2 atau yang lebih baru (WebView2 diperlukan)"

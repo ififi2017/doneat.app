@@ -11,7 +11,7 @@ DoneAt adalah hitung mundur sif kerja. Kamu mengatur jam mulai dan jam pulang. A
 
 ## Bagaimana cara mengaturnya?
 
-Pilih jam mulai dan jam selesai, lalu mulai hitung mundur. Waktu itu tersimpan di perangkat yang kamu pakai, jadi kali berikutnya membuka DoneAt semuanya sudah ada. Di iPhone dan iPad kamu juga bisa menyinkronkannya lewat basis data iCloud pribadi. Kamu bisa mengubahnya kapan saja.
+Pilih jam mulai dan jam selesai, lalu mulai hitung mundur. Waktu itu tersimpan di perangkat yang kamu pakai, jadi kali berikutnya membuka DoneAt semuanya sudah ada. Di iPhone, iPad, dan Mac (mulai versi 4.1) kamu juga bisa menyinkronkannya lewat basis data iCloud pribadi. Kamu bisa mengubahnya kapan saja.
 
 ## Apakah berfungsi untuk sif malam yang melewati tengah malam?
 
@@ -31,7 +31,7 @@ Hitung mundur dihitung di perangkat kamu dan tidak membutuhkan jaringan. Setelah
 
 ## Apakah informasi gaji saya privat?
 
-Jam kerja dan gaji tetap di perangkat secara bawaan. Di iPhone dan iPad kamu bisa memilih menyinkronkannya antar perangkat. Sinkronisasi iCloud opsional memakai iCloud pribadimu. DoneAt tidak bisa membacanya. Mac, Windows, dan timer web tetap lokal. DoneAt tidak mengirim data ini ke servernya sendiri, dan tidak menaruh gaji di widget, notifikasi, Live Activities, tautan berbagi, atau analitik. Di samping angka penghasilan ada kontrol yang menyembunyikan jumlah saat ada orang mengintip. Rinciannya, termasuk cara menghapus data yang disinkronkan, ada di halaman [privasi](/id/privacy).
+Jam kerja dan gaji tetap di perangkat secara bawaan. Di iPhone, iPad, dan Mac (mulai versi 4.1) kamu bisa memilih menyinkronkannya antar perangkat. Sinkronisasi iCloud opsional memakai iCloud pribadimu. DoneAt tidak bisa membacanya. Windows dan timer web tetap lokal. DoneAt tidak mengirim data ini ke servernya sendiri, dan tidak menaruh gaji di widget, notifikasi, Live Activities, tautan berbagi, atau analitik. Di samping angka penghasilan ada kontrol yang menyembunyikan jumlah saat ada orang mengintip. Rinciannya, termasuk cara menghapus data yang disinkronkan, ada di halaman [privasi](/id/privacy).
 
 ## Apakah ada aplikasi untuk ponsel atau komputer?
 

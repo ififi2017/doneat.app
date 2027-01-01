@@ -12,7 +12,7 @@ nativePerks:
     body: Am Computer lebt die Restzeit in der Menüleiste oder im Infobereich. Auf dem Handy findest du sie zwischen Apps und Widgets. Kein Suchen nach einem Browser-Tab.
   - title: Es zählt weiter
     body: Schließe die Seite, sperr das Handy oder minimiere das Fenster. Der Countdown auf dem installierten Gerät macht dort weiter, wo du aufgehört hast.
-nativeNote: Daten auf Mac und Windows bleiben auf diesem Computer. Auf iPhone und iPad sind Daten standardmäßig lokal, mit optionaler Synchronisierung über deine private iCloud. Auf Android bleiben die Daten auf dem Smartphone; ob sie gesichert werden, bestimmen deine System-Backup-Einstellungen. Ein DoneAt-Konto gibt es nicht.
+nativeNote: Daten unter Windows bleiben auf diesem Computer. Auf iPhone, iPad und Mac (ab Version 4.1) sind Daten standardmäßig lokal, mit optionaler Synchronisierung über deine private iCloud. Auf Android bleiben die Daten auf dem Smartphone; ob sie gesichert werden, bestimmen deine System-Backup-Einstellungen. Ein DoneAt-Konto gibt es nicht.
 requirementsHeading: Systemanforderungen
 requirements:
   - "Windows: Windows 10 20H2 oder neuer (WebView2 erforderlich)"
