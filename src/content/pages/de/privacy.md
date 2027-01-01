@@ -1,6 +1,6 @@
 ---
 title: "Datenschutzrichtlinie — DoneAt"
-description: "Wie DoneAt Daten standardmäßig lokal speichert, optionale private iCloud-Synchronisierung auf iPhone und iPad (einschließlich der in DoneAt gewählten Stimmungen) bietet sowie Analysen und Drittanbieterdienste handhabt. Ab Version 4.0 behält es die Orte der Arbeitsort-Automatik auf dem iPhone und liest Schlafdaten aus Apple Health."
+description: "Wie DoneAt Daten standardmäßig lokal speichert, optionale private iCloud-Synchronisierung auf iPhone, iPad und Mac (einschließlich der in DoneAt gewählten Stimmungen) bietet sowie Analysen und Drittanbieterdienste handhabt. Ab Version 4.0 behält es die Orte der Arbeitsort-Automatik auf dem iPhone und liest Schlafdaten aus Apple Health."
 heading: "Datenschutzrichtlinie"
 intro: "Diese Seite erklärt, wie DoneAt Informationen speichert und verarbeitet: die offizielle Website, den Web-Timer und die Apps auf iPhone, iPad, Android, Mac und Windows."
 updatedLabel: "Letzte Aktualisierung"
@@ -11,7 +11,7 @@ updated: "31. Dezember 2026"
 
 Eingegebene Informationen werden standardmäßig lokal gespeichert: im Local Storage des Browsers beim Web-Timer und in den App-Daten auf iPhone, iPad, Android, Mac und Windows. DoneAt bietet keine Produktkonten und sendet diese Informationen nicht an DoneAt-Server.
 
-Auf iPhone und iPad kannst du die iCloud-Synchronisierung einschalten. Dann werden deine Dienstpläne, Einträge, dein Gehalt, Lebensprofil, Fokusdaten, die in DoneAt gewählten Feierabend-Stimmungen und alle Einstellungen – auch Erinnerungen, Live-Aktivitäten, die Feierabend-Karte und die Automatik-Einstellungen – in deiner privaten iCloud-Datenbank unter deinem Apple Account gespeichert. Nur auf dem jeweiligen Gerät bleiben: Arbeitsorte (Namen, Koordinaten und Bereiche), aus Apple Health gelesener Schlaf und gelesene Stimmungen, ob Apple Health verbunden ist, Systemberechtigungen und der biometrische Schutz. Android, der Web-Timer, Mac und Windows nehmen an dieser iCloud-Synchronisierung nicht teil.
+Auf iPhone, iPad und Mac (ab Version 4.1) kannst du die iCloud-Synchronisierung einschalten. Dann werden deine Dienstpläne, Einträge, dein Gehalt, Lebensprofil, Fokusdaten, die in DoneAt gewählten Feierabend-Stimmungen und alle Einstellungen – auch Erinnerungen, Live-Aktivitäten, die Feierabend-Karte und die Automatik-Einstellungen – in deiner privaten iCloud-Datenbank unter deinem Apple Account gespeichert. Nur auf dem jeweiligen Gerät bleiben: Arbeitsorte (Namen, Koordinaten und Bereiche), aus Apple Health gelesener Schlaf und gelesene Stimmungen, ob Apple Health verbunden ist, Systemberechtigungen und der biometrische Schutz. Android, der Web-Timer und Windows nehmen an dieser iCloud-Synchronisierung nicht teil.
 
 Countdown, Fortschritt und Verdienstschätzung werden auf deinem Gerät aus diesen Informationen berechnet.
 
@@ -29,7 +29,7 @@ Typischerweise umfasst das:
 
 ## Optionale iCloud-Synchronisierung
 
-Die Synchronisierung ist standardmäßig aus. Wenn du sie auf iPhone oder iPad aktivierst, speichert Apples CloudKit-Dienst die oben beschriebenen Daten in der privaten Datenbank deines Apple-Accounts. DoneAt erhält keine Kopie auf eigenen Servern. Geräte mit demselben Apple-Account können diese Daten wiederherstellen und synchronisieren; das erfordert einen verfügbaren iCloud-Account und eine Netzwerkverbindung.
+Die Synchronisierung ist standardmäßig aus. Wenn du sie auf iPhone, iPad oder Mac aktivierst, speichert Apples CloudKit-Dienst die oben beschriebenen Daten in der privaten Datenbank deines Apple-Accounts. DoneAt erhält keine Kopie auf eigenen Servern. Geräte mit demselben Apple-Account können diese Daten wiederherstellen und synchronisieren; das erfordert einen verfügbaren iCloud-Account und eine Netzwerkverbindung.
 
 Die Aktivierung der Synchronisierung erfordert DoneAt Plus. Bereits aktivierte Synchronisierung läuft nach Ablauf eines Abonnements weiter. Das Deaktivieren stoppt die Synchronisierung auf diesem Gerät und behält sowohl die lokale Kopie als auch die iCloud-Kopie. Das Deaktivieren löscht keine der beiden Kopien.
 
@@ -64,7 +64,7 @@ Du kannst Schlaf unter „Lebensprofil › Schlaf pro Nacht“ verbinden.
 - Schlaf wird nur gelesen. DoneAt zeigt damit, wie lange du jede Nacht geschlafen hast, berechnet deine wachen Stunden und schätzt, wenn du keine Schlafenszeit eingetragen hast, wie viel vom heutigen Abend noch bleibt.
 - Der Schlaf wird auf diesem Gerät nur berechnet, während eine Seite ihn anzeigt, und weder gespeichert noch synchronisiert: Er wird nicht hochgeladen, nicht in deinen Einträgen gespeichert, ist nicht Teil der iCloud-Synchronisierung und erscheint nicht in Backups, exportierten Eintragsdateien, Wochen- oder Monatsberichten, Teilen-Bildern, Widgets oder auf der Apple Watch.
 - Nur zwei Dinge werden mit deinen Einstellungen synchronisiert und gesichert: die gewählte Schlafquelle (Apple Health oder dein eigener Wert) und die Stunden pro Nacht, die du selbst eingegeben hast. Wenn du den 30-Nächte-Durchschnitt als eigenen Wert verwendest, wird er auf die halbe Stunde gerundet und wird zu deinem eingegebenen Wert; er wird dann wie jede andere Einstellung behandelt und aktualisiert sich nicht von selbst.
-- Jedes Gerät fragt eigenständig nach der Berechtigung und liest eigenständig. Ein Gerät, das keinen Schlaf aus Apple Health lesen kann, verwendet deinen eingegebenen Wert und kennzeichnet ihn als Schätzung. Auf dem Mac liest DoneAt nicht aus Apple Health.
+- Jedes Gerät fragt eigenständig nach der Berechtigung und liest eigenständig. Ein Gerät, das keinen Schlaf aus Apple Health lesen kann, verwendet deinen eingegebenen Wert und kennzeichnet ihn als Schätzung. Auf dem Mac liest DoneAt nicht aus Apple Health; angezeigt werden die von dir eingegebenen Stunden, die mit deinen Einstellungen synchronisiert werden. Der Schlaf pro Nacht und der 30-Nächte-Durchschnitt bleiben nur auf dem iPhone.
 
 ### Stimmung
 
@@ -177,7 +177,7 @@ DoneAt nutzt folgende Dienste zum Hosten von Seiten, zur Messung der offiziellen
 - Vercel – Hosting der offiziellen Website und des Web-Timers; Seitenaufruf- und Leistungsmessung auf beiden
 - Upstash – Speicherung täglicher aggregierter Ereigniszähler für die offizielle Website und den Web-Timer
 - GitHub – Quellcode, Release-Informationen und Update-Prüfungen für GitHub-verteilte Desktop-Builds
-- Apple – App-Verteilung, Plus-Zahlungen und Kaufverifizierung über App Store und StoreKit, private iCloud-Synchronisierung, wenn du sie auf iPhone oder iPad aktivierst, Ortungsdienste für die Arbeitsort-Automatik, wenn du sie aktivierst, sowie Apple Health, wenn du DoneAt erlaubst, deinen Schlaf zu lesen oder arbeitsbezogene Stimmungen zu lesen und zu schreiben
+- Apple – App-Verteilung, Plus-Zahlungen und Kaufverifizierung über App Store und StoreKit, private iCloud-Synchronisierung, wenn du sie auf iPhone, iPad oder Mac aktivierst, Ortungsdienste für die Arbeitsort-Automatik, wenn du sie aktivierst, sowie Apple Health, wenn du DoneAt erlaubst, deinen Schlaf zu lesen oder arbeitsbezogene Stimmungen zu lesen und zu schreiben
 - Cloudflare – Hosting von DoneAt im Web (web.doneat.app) und Speicherung der täglichen aggregierten Ereigniszähler
 - Microsoft – Verteilung und Updates für den Microsoft-Store-Eintrag, den du öffnest
 - Ein Drittanbieter-Download-Mirror, nur verwendet, wenn du ihn aus einem GitHub-verteilten Desktop-Build wählst
@@ -187,7 +187,7 @@ DoneAt nutzt folgende Dienste zum Hosten von Seiten, zur Messung der offiziellen
 
 Lösche im Web-Timer die Daten dieser Website in deinem Browser, einschließlich Local Storage und Sprach-Cookie. Auf Mac oder Windows deinstalliere die App und lösche ihre Daten.
 
-Auf iPhone und iPad entfernt die Deinstallation die auf diesem Gerät gespeicherten Daten. Wenn du die iCloud-Synchronisierung aktiviert hattest, bleibt die private iCloud-Kopie für deine anderen Geräte verfügbar. „Aus iCloud löschen" in den DoneAt-Einstellungen unter „Aufzeichnungen und Daten" löscht die iCloud-Kopie und entfernt die zugehörigen synchronisierten Aufzeichnungen auf Geräten, die mit diesem Apple-Account angemeldet sind, beim nächsten Sync. „Nur von diesem Gerät entfernen" lässt die iCloud-Kopie zur Wiederherstellung verfügbar. Zuvor exportierte Backup-Dateien müssen separat von den Orten gelöscht werden, an denen du sie gespeichert oder geteilt hast.
+Auf iPhone und iPad entfernt die Deinstallation die auf diesem Gerät gespeicherten Daten. Wenn du die iCloud-Synchronisierung auf iPhone, iPad oder Mac aktiviert hattest, bleibt die private iCloud-Kopie für deine anderen Geräte verfügbar. „Aus iCloud löschen" in den DoneAt-Einstellungen unter „Aufzeichnungen und Daten" löscht die iCloud-Kopie und entfernt die zugehörigen synchronisierten Aufzeichnungen auf Geräten, die mit diesem Apple-Account angemeldet sind, beim nächsten Sync. „Nur von diesem Gerät entfernen" lässt die iCloud-Kopie zur Wiederherstellung verfügbar. Zuvor exportierte Backup-Dateien müssen separat von den Orten gelöscht werden, an denen du sie gespeichert oder geteilt hast.
 
 Auf dem iPhone entfernt das Löschen eines Arbeitsorts dessen Standort aus DoneAt. „Automatik-Daten löschen" unten auf der Seite „Arbeitsort-Automatik" entfernt gespeicherte Arbeitsorte, Ereignisse, ausstehende Zeiten und als Arbeit außerhalb des Büros markierte Tage vom Gerät und schaltet die Automatik aus. Das Ausschalten von „Standorterkennung" beendet die Überwachung. Übernommene Arbeitszeiten und ihre Herkunftsdetails bleiben in deinen Aufzeichnungen, bis du sie änderst oder löschst. Die Deinstallation entfernt alles, was auf dem Gerät gespeichert ist.
 
