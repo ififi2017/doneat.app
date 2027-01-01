@@ -1,6 +1,6 @@
 ---
 title: "Gizlilik ilkesi — DoneAt"
-description: "DoneAt veriyi varsayılan olarak yerelde tutar, iPhone ve iPad’de isteğe bağlı özel iCloud eşitlemesi sunar ve analiz ile üçüncü taraf hizmetlerini nasıl ele alır. 4.0 sürümünden itibaren İş Yeri Otomasyonu konumlarını iPhone’da tutar ve uykuyu Apple Sağlık’tan okur."
+description: "DoneAt veriyi varsayılan olarak yerelde tutar, iPhone ve iPad’de isteğe bağlı özel iCloud eşitlemesi (DoneAt’te seçtiğin ruh hâlleri dahil) sunar ve analiz ile üçüncü taraf hizmetlerini nasıl ele alır. 4.0 sürümünden itibaren İş Yeri Otomasyonu konumlarını iPhone’da tutar ve uykuyu Apple Sağlık’tan okur."
 heading: "Gizlilik ilkesi"
 intro: "Bu sayfa DoneAt’in bilgiyi nasıl sakladığını ve işlediğini açıklar: resmî site, web zamanlayıcı ve iPhone, iPad, Android, Mac ile Windows uygulamaları."
 updatedLabel: "Son güncelleme"
@@ -11,7 +11,7 @@ updated: "31 Aralık 2026"
 
 Girdiğin bilgi varsayılan olarak yerelde saklanır: web zamanlayıcıda tarayıcının yerel depolamasında, iPhone, iPad, Android, Mac ve Windows’ta uygulamanın verisinde. DoneAt ürün hesabı sunmaz ve bu bilgiyi DoneAt sunucularına göndermez.
 
-iPhone ve iPad’de iCloud eşitlemeyi açmayı seçebilirsin. Açtığında vardiya planların, kayıtların, maaşın, yaşam profilin, Focus verilerin ve hatırlatmalar, Live Activities, çıkış kartı ve otomasyon ayarları dahil tüm ayarların Apple Hesabın altındaki özel iCloud veritabanında saklanır. Her zaman yalnızca her cihazda kalanlar şunlardır: iş yerleri (adları, koordinatları ve alanları), mesai bitişi ruh hâllerin, Apple Sağlık’ın bağlı olup olmadığı, sistem izinleri ve biyometrik koruma. Android, web zamanlayıcı, Mac ve Windows bu iCloud eşitlemesine katılmaz.
+iPhone ve iPad’de iCloud eşitlemeyi açmayı seçebilirsin. Açtığında vardiya planların, kayıtların, maaşın, yaşam profilin, Focus verilerin, DoneAt’te seçtiğin mesai bitişi ruh hâlleri ve hatırlatmalar, Live Activities, çıkış kartı ve otomasyon ayarları dahil tüm ayarların Apple Hesabın altındaki özel iCloud veritabanında saklanır. Her zaman yalnızca her cihazda kalanlar şunlardır: iş yerleri (adları, koordinatları ve alanları), Apple Sağlık’tan okunan uyku ve ruh hâlleri, Apple Sağlık’ın bağlı olup olmadığı, sistem izinleri ve biyometrik koruma. Android, web zamanlayıcı, Mac ve Windows bu iCloud eşitlemesine katılmaz.
 
 Geri sayım, ilerleme ve kazanç tahmini bu bilgiden cihazında hesaplanır.
 
@@ -24,7 +24,7 @@ Bu genellikle şunları içerir:
 - Bildirim ve hatırlatıcı tercihleri
 - Dil ve görünüm
 - İş Yeri Otomasyonu (iPhone, 4.0 sürümünden itibaren, isteğe bağlı): kaydedilen iş yerleri, varış ve ayrılış olayları ve kabul ettiğin çalışma saatlerinin kaynak ayrıntıları — aşağıya bak
-- Mesai bitişi ruh hâli (iPhone ve iPad, 4.1 sürümünden itibaren, isteğe bağlı): işi bitirdiğinde dokunduğun emoji, cihazda saklanır — aşağıya bak
+- Mesai bitişi ruh hâli (iPhone ve iPad, 4.1 sürümünden itibaren, isteğe bağlı): işi bitirdiğinde dokunduğun emoji, cihazda saklanır, iCloud eşitleme açıkken diğer cihazlarınla da eşitlenir — aşağıya bak
 - Apple Sağlık (iPhone ve iPad, isteğe bağlı): uyku uygulamada göstermek için okunur (4.0 sürümünden itibaren); işle ilgili ruh hâlleri yalnızca bağlarsan yazılır ve okunur (4.1 sürümünden itibaren) — aşağıya bak
 
 ## İsteğe bağlı iCloud eşitlemesi
@@ -49,7 +49,7 @@ Algılanan bir saat, çalışma saatlerini yalnızca onu kabul ettiğinde veya o
 
 ## Mesai bitişi ruh hâli
 
-4.1 sürümünden itibaren işi bitirdiğinde günün nasıl geçtiğini not etmek için bir emojiye dokunabilirsin. Ruh hâllerin yalnızca o cihazda saklanır: iCloud ile eşitlenmez ve yedek dışa aktarmalarına girmez. Hepsini istediğin zaman Ben › Çıkış kartı bölümünden silebilirsin.
+4.1 sürümünden itibaren işi bitirdiğinde günün nasıl geçtiğini not etmek için bir emojiye dokunabilirsin. Ruh hâllerin bu cihazda saklanır. iCloud eşitleme açıkken DoneAt’te seçtiğin ruh hâlleri diğer cihazlarınla da eşitlenir; Apple Sağlık’tan geri okunanlar yüklenmez. Ruh hâlleri yedek dışa aktarmalarına girmez. Hepsini istediğin zaman Ben › Çıkış kartı bölümünden silebilirsin; eşitleme açıksa iCloud’dan ve diğer cihazlarından da silinir.
 
 İlk çıkış kartında Apple Sağlık’ı bağlarsan her günün ruh hâli Apple Sağlık’a da kaydedilir — sonraki bölüme bak.
 
@@ -70,7 +70,7 @@ Uykuyu Yaşam profili › Gecelik uyku bölümünden bağlayabilirsin.
 
 - DoneAt ruh hâli verilerine erişimi yalnızca ilk çıkış kartında Bağla’yı seçersen ister. O zaman bu verileri hem okumak hem yazmak için izin ister.
 - Bağladıktan sonra DoneAt her gün Apple Sağlık’a işle ilgili bir ruh hâli yazar ve uygulamada göstermek için yalnızca işle ilgili kayıtları geri okur.
-- Bağlamazsan ruh hâllerin yalnızca cihazda, DoneAt içinde kalır.
+- Bağlamazsan ruh hâllerin DoneAt içinde kalır (iCloud eşitleme açıksa diğer cihazların dahil) ve Apple Sağlık’a yazılmaz.
 
 ### İkisi için de
 
@@ -191,7 +191,7 @@ iPhone ve iPad’de kaldırma o cihazda saklanan veriyi kaldırır. iCloud eşit
 
 iPhone’da bir iş yerini silmek, konumunu DoneAt’ten kaldırır. İş Yeri Otomasyonu sayfasının en altındaki Otomasyon Verilerini Sil; kaydedilen iş yerlerini, olayları, bekleyen saatleri ve ofis dışında çalışma olarak işaretlenen günleri cihazdan kaldırır ve otomasyonu kapatır. Konum algılama seçeneğini kapatmak izlemeyi durdurur. Kabul edilen çalışma saatleri ve kaynak ayrıntıları, sen değiştirene veya silene kadar kayıtlarında kalır. Uygulamayı kaldırmak, cihazda saklanan her şeyi siler.
 
-DoneAt, Apple Sağlık’tan okunan uykuyu saklamaz; bu yüzden DoneAt’te silinecek uyku verisi yoktur. Mesai bitişi ruh hâllerinin hepsini Ben › Çıkış kartı bölümünden silebilirsin. DoneAt’in Apple Sağlık’a yazdığı ruh hâlleri Sağlık uygulamasında kalır; onları orada yönetirsin.
+DoneAt, Apple Sağlık’tan okunan uykuyu saklamaz; bu yüzden DoneAt’te silinecek uyku verisi yoktur. Mesai bitişi ruh hâllerinin hepsini Ben › Çıkış kartı bölümünden silebilirsin. Eşitleme açıksa iCloud’dan ve diğer cihazlarından da silinir. DoneAt’in Apple Sağlık’a yazdığı ruh hâlleri Sağlık uygulamasında kalır; onları orada yönetirsin.
 
 DoneAt Apple Hesabına erişemez ve özel iCloud verisini senin adına silemez. DoneAt yerel verine bir sunucudan erişemez veya silemez.
 

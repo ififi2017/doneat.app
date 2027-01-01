@@ -1,6 +1,6 @@
 ---
 title: "Chính sách quyền riêng tư — DoneAt"
-description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng bộ iCloud riêng tùy chọn trên iPhone và iPad, và xử lý phân tích cùng dịch vụ bên thứ ba thế nào. Từ phiên bản 4.0, ứng dụng giữ vị trí của Tự động hóa nơi làm việc trên iPhone và đọc giấc ngủ từ Apple Sức khỏe."
+description: "DoneAt lưu dữ liệu trên máy theo mặc định, có đồng bộ iCloud riêng tùy chọn trên iPhone và iPad (gồm cả tâm trạng bạn chọn trong DoneAt), và xử lý phân tích cùng dịch vụ bên thứ ba thế nào. Từ phiên bản 4.0, ứng dụng giữ vị trí của Tự động hóa nơi làm việc trên iPhone và đọc giấc ngủ từ Apple Sức khỏe."
 heading: "Chính sách quyền riêng tư"
 intro: "Trang này giải thích DoneAt lưu và xử lý thông tin thế nào: trang chính thức, bộ đếm web, và ứng dụng trên iPhone, iPad, Android, Mac và Windows."
 updatedLabel: "Cập nhật lần cuối"
@@ -11,7 +11,7 @@ updated: "31 tháng 12 năm 2026"
 
 Thông tin bạn nhập được lưu trên máy theo mặc định: trong bộ nhớ cục bộ của trình duyệt với bộ đếm web, và trong dữ liệu ứng dụng trên iPhone, iPad, Android, Mac và Windows. DoneAt không có tài khoản sản phẩm và không gửi thông tin này tới máy chủ DoneAt.
 
-Trên iPhone và iPad, bạn có thể chọn bật đồng bộ iCloud. Khi bật, lịch làm, bản ghi, lương, hồ sơ cuộc đời, dữ liệu Tập trung và mọi cài đặt của bạn, gồm cả lời nhắc, Hoạt động trực tiếp, thẻ tan ca và cài đặt tự động hóa, được lưu trong cơ sở dữ liệu iCloud riêng thuộc Tài khoản Apple của bạn. Chỉ luôn ở lại trên từng thiết bị: nơi làm việc (tên, tọa độ và phạm vi), tâm trạng lúc tan ca, trạng thái kết nối Apple Sức khỏe, quyền hệ thống và bảo vệ sinh trắc học. Android, bộ đếm web, Mac và Windows không tham gia đồng bộ iCloud này.
+Trên iPhone và iPad, bạn có thể chọn bật đồng bộ iCloud. Khi bật, lịch làm, bản ghi, lương, hồ sơ cuộc đời, dữ liệu Tập trung, tâm trạng lúc tan ca bạn chọn trong DoneAt và mọi cài đặt của bạn, gồm cả lời nhắc, Hoạt động trực tiếp, thẻ tan ca và cài đặt tự động hóa, được lưu trong cơ sở dữ liệu iCloud riêng thuộc Tài khoản Apple của bạn. Chỉ luôn ở lại trên từng thiết bị: nơi làm việc (tên, tọa độ và phạm vi), giấc ngủ và tâm trạng đọc từ Apple Sức khỏe, trạng thái kết nối Apple Sức khỏe, quyền hệ thống và bảo vệ sinh trắc học. Android, bộ đếm web, Mac và Windows không tham gia đồng bộ iCloud này.
 
 Bộ đếm ngược, tiến độ và ước tính thu nhập được tính trên thiết bị của bạn từ thông tin này.
 
@@ -24,7 +24,7 @@ Thường gồm:
 - Tùy chọn thông báo và nhắc
 - Ngôn ngữ và giao diện
 - Tự động hóa nơi làm việc (iPhone, từ phiên bản 4.0, tùy chọn): nơi làm việc đã lưu, sự kiện đến và rời, cùng chi tiết nguồn của giờ làm bạn đã chấp nhận — xem bên dưới
-- Tâm trạng lúc tan ca (iPhone và iPad, từ phiên bản 4.1, tùy chọn): biểu tượng cảm xúc bạn chạm khi tan làm, lưu trên thiết bị — xem bên dưới
+- Tâm trạng lúc tan ca (iPhone và iPad, từ phiên bản 4.1, tùy chọn): biểu tượng cảm xúc bạn chạm khi tan làm, lưu trên thiết bị và đồng bộ sang các thiết bị khác của bạn khi bật đồng bộ iCloud — xem bên dưới
 - Apple Sức khỏe (iPhone và iPad, tùy chọn): giấc ngủ được đọc để hiện trong ứng dụng (từ phiên bản 4.0); tâm trạng liên quan đến công việc chỉ được ghi và đọc nếu bạn kết nối (từ phiên bản 4.1) — xem bên dưới
 
 ## Đồng bộ iCloud tùy chọn
@@ -49,7 +49,7 @@ Các tác vụ Phím tắt cho việc đến và rời nơi làm việc không d
 
 ## Tâm trạng lúc tan ca
 
-Từ phiên bản 4.1, khi tan làm bạn có thể chạm một biểu tượng cảm xúc để ghi lại ngày hôm đó thế nào. Tâm trạng của bạn chỉ được lưu trên thiết bị đó: không đồng bộ qua iCloud và không có trong bản xuất sao lưu. Bạn có thể xóa tất cả bất cứ lúc nào trong Tôi › Thẻ tan ca.
+Từ phiên bản 4.1, khi tan làm bạn có thể chạm một biểu tượng cảm xúc để ghi lại ngày hôm đó thế nào. Tâm trạng của bạn được lưu trên thiết bị này. Khi bật đồng bộ iCloud, tâm trạng bạn chọn trong DoneAt cũng đồng bộ sang các thiết bị khác của bạn; tâm trạng đọc lại từ Apple Sức khỏe không được tải lên. Tâm trạng không có trong bản xuất sao lưu. Bạn có thể xóa tất cả bất cứ lúc nào trong Tôi › Thẻ tan ca; khi đang bật đồng bộ, dữ liệu trên iCloud và các thiết bị khác cũng được xóa theo.
 
 Nếu bạn kết nối Apple Sức khỏe trên thẻ tan ca đầu tiên, tâm trạng mỗi ngày cũng được lưu vào Apple Sức khỏe — xem mục tiếp theo.
 
@@ -70,7 +70,7 @@ Bạn có thể kết nối giấc ngủ trong Hồ sơ cuộc đời › Ngủ 
 
 - DoneAt chỉ xin quyền truy cập dữ liệu tâm trạng nếu bạn chọn Kết nối trên thẻ tan ca đầu tiên. Khi đó, DoneAt xin quyền cả đọc lẫn ghi dữ liệu này.
 - Sau khi kết nối, mỗi ngày DoneAt ghi một tâm trạng liên quan đến công việc vào Apple Sức khỏe, và chỉ đọc lại các mục liên quan đến công việc để hiện trong ứng dụng.
-- Nếu không kết nối, tâm trạng của bạn chỉ ở trên thiết bị, trong DoneAt.
+- Nếu không kết nối, tâm trạng của bạn chỉ ở trong DoneAt (gồm cả các thiết bị khác của bạn khi bật đồng bộ iCloud) và không được ghi vào Apple Sức khỏe.
 
 ### Cho cả hai
 
@@ -191,7 +191,7 @@ Trên iPhone và iPad, gỡ cài đặt sẽ bỏ dữ liệu lưu trên thiết
 
 Trên iPhone, xóa một nơi làm việc sẽ bỏ vị trí của nó khỏi DoneAt. Xóa dữ liệu tự động hóa, ở cuối trang Tự động hóa nơi làm việc, sẽ xóa nơi làm việc đã lưu, sự kiện, giờ đang chờ và những ngày đánh dấu là làm việc ngoài văn phòng khỏi thiết bị, và tắt tự động hóa. Tắt Phát hiện vị trí sẽ dừng việc theo dõi. Giờ làm đã chấp nhận và chi tiết nguồn của chúng vẫn ở trong bản ghi của bạn cho đến khi bạn đổi hoặc xóa chúng. Gỡ cài đặt sẽ xóa mọi thứ lưu trên thiết bị.
 
-DoneAt không giữ giấc ngủ đọc từ Apple Sức khỏe, nên trong DoneAt không có dữ liệu giấc ngủ nào để xóa. Bạn có thể xóa tất cả tâm trạng lúc tan ca trong Tôi › Thẻ tan ca. Tâm trạng DoneAt đã ghi vào Apple Sức khỏe vẫn ở trong ứng dụng Sức khỏe, nơi bạn tự quản lý.
+DoneAt không giữ giấc ngủ đọc từ Apple Sức khỏe, nên trong DoneAt không có dữ liệu giấc ngủ nào để xóa. Bạn có thể xóa tất cả tâm trạng lúc tan ca trong Tôi › Thẻ tan ca. Khi đang bật đồng bộ, dữ liệu trên iCloud và các thiết bị khác cũng được xóa theo. Tâm trạng DoneAt đã ghi vào Apple Sức khỏe vẫn ở trong ứng dụng Sức khỏe, nơi bạn tự quản lý.
 
 DoneAt không truy cập được Tài khoản Apple của bạn hoặc xóa dữ liệu iCloud riêng thay bạn. DoneAt cũng không truy cập hoặc xóa dữ liệu trên máy của bạn từ một máy chủ.
 
