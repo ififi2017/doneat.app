@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy — DoneAt"
-description: "How DoneAt stores data locally by default, offers optional private iCloud sync on iPhone and iPad, keeps Workplace Automation locations on the iPhone, reads sleep from Apple Health, and handles analytics and third-party services."
+description: "How DoneAt stores data locally by default, offers optional private iCloud sync on iPhone and iPad (including moods you pick in DoneAt), keeps Workplace Automation locations on the iPhone, reads sleep from Apple Health, and handles analytics and third-party services."
 heading: "Privacy Policy"
 intro: "This page explains how DoneAt stores and processes information: the official site, the web timer, and the apps on iPhone, iPad, Android, Mac and Windows."
 updatedLabel: "Last updated"
@@ -11,7 +11,7 @@ updated: "31 December 2026"
 
 Your schedules, salary, records, Focus data and preferences are stored locally by default: in the browser’s local storage on the web timer, and in the application’s data on iPhone, iPad, Android, Mac and Windows. DoneAt does not provide product accounts or send this work information to DoneAt servers. Separate purchase verification and optional review authentication are described below.
 
-On iPhone and iPad, you can choose to turn on iCloud sync. It stores your schedules, records, salary, life profile, Focus data and all your settings, including reminders, Live Activities, the clock-off card and automation settings, in your private iCloud database under your Apple Account. A few things always stay on each device: workplaces (their names, coordinates and ranges), your end-of-day moods, whether Apple Health is connected, system permissions and biometric protection. Android, the web timer, Mac and Windows do not participate in this iCloud sync.
+On iPhone and iPad, you can choose to turn on iCloud sync. It stores your schedules, records, salary, life profile, Focus data, the end-of-day moods you pick in DoneAt and all your settings, including reminders, Live Activities, the clock-off card and automation settings, in your private iCloud database under your Apple Account. A few things always stay on each device: workplaces (their names, coordinates and ranges), sleep and moods read from Apple Health, whether Apple Health is connected, system permissions and biometric protection. Android, the web timer, Mac and Windows do not participate in this iCloud sync.
 
 The countdown, progress and earnings estimate are calculated on your device from this information.
 
@@ -24,7 +24,7 @@ This typically includes:
 - Notification and reminder preferences
 - Language and appearance
 - Workplace Automation (iPhone, from version 4.0, optional): saved workplaces, arrival and departure events, and the source details of work times you adopt — see below
-- End-of-day mood (iPhone and iPad, from version 4.1, optional): the emoji you tap when you finish work, kept on the device — see below
+- End-of-day mood (iPhone and iPad, from version 4.1, optional): the emoji you tap when you finish work, stored on the device and, when iCloud sync is on, synced to your other devices — see below
 - Apple Health (iPhone and iPad, optional): sleep is read to show it in the app (from version 4.0); work-related moods are written and read only if you connect them (from version 4.1) — see below
 
 ## Optional iCloud sync
@@ -49,7 +49,7 @@ Shortcuts actions for arriving at and leaving work don’t use DoneAt’s locati
 
 ## End-of-day mood
 
-From version 4.1, when you finish work you can tap an emoji to note how the day felt. Your moods are stored on that device only: they are not synced through iCloud and are not included in backup exports. You can clear all of them at any time under Me › Clock-off card.
+From version 4.1, when you finish work you can tap an emoji to note how the day felt. Your moods are stored on this device. When iCloud sync is on, moods you pick in DoneAt also sync to your other devices; moods read back from Apple Health are never uploaded. Moods are not included in backup exports. You can clear all of them at any time under Me › Clock-off card; when sync is on, they are also cleared from iCloud and your other devices.
 
 If you connect Apple Health on your first clock-off card, each day’s mood is also saved to Apple Health — see the next section.
 
@@ -70,7 +70,7 @@ You can connect sleep under Life profile › Sleep each night.
 
 - DoneAt asks for access to State of Mind only if you choose Connect on your first clock-off card. It then asks to both read and write State of Mind.
 - Once connected, DoneAt writes one work-related mood to Apple Health each day, and reads back only work-related entries to show them in the app.
-- If you don’t connect, your moods stay only on the device, in DoneAt.
+- If you don’t connect, your moods stay in DoneAt (including on your other devices when iCloud sync is on) and are not written to Apple Health.
 
 ### Both
 
@@ -210,7 +210,7 @@ On iPhone and iPad, uninstalling removes the data stored on that device. If you 
 
 On iPhone, deleting a workplace removes its location from DoneAt. Delete Automation Data, at the bottom of the Workplace Automation page, removes saved workplaces, events, pending times and days marked as working elsewhere from the device, and turns automation off. Turning off Location Detection stops monitoring. Adopted work times and their source details stay in your records until you change or delete them. Uninstalling removes everything stored on the device.
 
-DoneAt keeps no sleep read from Apple Health, so there is no sleep data in DoneAt to delete. You can clear all your end-of-day moods under Me › Clock-off card. Moods DoneAt has written to Apple Health stay in the Health app, where you manage them.
+DoneAt keeps no sleep read from Apple Health, so there is no sleep data in DoneAt to delete. You can clear all your end-of-day moods under Me › Clock-off card. When iCloud sync is on, this also clears them from iCloud and your other devices. Moods DoneAt has written to Apple Health stay in the Health app, where you manage them.
 
 On Android, you can remove records in Records & Data. Clearing app storage or uninstalling removes its local app data. Exported files must be deleted separately. System backup copies may remain under your device or account’s backup settings and may restore data when you reinstall or move to another device; manage those copies through the system backup provider. DoneAt cannot delete them for you. Deleting app data or uninstalling does not cancel a subscription; manage subscriptions in the store where you purchased them.
 

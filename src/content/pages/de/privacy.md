@@ -1,6 +1,6 @@
 ---
 title: "Datenschutzrichtlinie — DoneAt"
-description: "Wie DoneAt Daten standardmäßig lokal speichert, optionale private iCloud-Synchronisierung auf iPhone und iPad bietet sowie Analysen und Drittanbieterdienste handhabt. Ab Version 4.0 behält es die Orte der Arbeitsort-Automatik auf dem iPhone und liest Schlafdaten aus Apple Health."
+description: "Wie DoneAt Daten standardmäßig lokal speichert, optionale private iCloud-Synchronisierung auf iPhone und iPad (einschließlich der in DoneAt gewählten Stimmungen) bietet sowie Analysen und Drittanbieterdienste handhabt. Ab Version 4.0 behält es die Orte der Arbeitsort-Automatik auf dem iPhone und liest Schlafdaten aus Apple Health."
 heading: "Datenschutzrichtlinie"
 intro: "Diese Seite erklärt, wie DoneAt Informationen speichert und verarbeitet: die offizielle Website, den Web-Timer und die Apps auf iPhone, iPad, Android, Mac und Windows."
 updatedLabel: "Letzte Aktualisierung"
@@ -11,7 +11,7 @@ updated: "31. Dezember 2026"
 
 Eingegebene Informationen werden standardmäßig lokal gespeichert: im Local Storage des Browsers beim Web-Timer und in den App-Daten auf iPhone, iPad, Android, Mac und Windows. DoneAt bietet keine Produktkonten und sendet diese Informationen nicht an DoneAt-Server.
 
-Auf iPhone und iPad kannst du die iCloud-Synchronisierung einschalten. Dann werden deine Dienstpläne, Einträge, dein Gehalt, Lebensprofil, Fokusdaten und alle Einstellungen – auch Erinnerungen, Live-Aktivitäten, die Feierabend-Karte und die Automatik-Einstellungen – in deiner privaten iCloud-Datenbank unter deinem Apple Account gespeichert. Nur auf dem jeweiligen Gerät bleiben: Arbeitsorte (Namen, Koordinaten und Bereiche), deine Feierabend-Stimmungen, ob Apple Health verbunden ist, Systemberechtigungen und der biometrische Schutz. Android, der Web-Timer, Mac und Windows nehmen an dieser iCloud-Synchronisierung nicht teil.
+Auf iPhone und iPad kannst du die iCloud-Synchronisierung einschalten. Dann werden deine Dienstpläne, Einträge, dein Gehalt, Lebensprofil, Fokusdaten, die in DoneAt gewählten Feierabend-Stimmungen und alle Einstellungen – auch Erinnerungen, Live-Aktivitäten, die Feierabend-Karte und die Automatik-Einstellungen – in deiner privaten iCloud-Datenbank unter deinem Apple Account gespeichert. Nur auf dem jeweiligen Gerät bleiben: Arbeitsorte (Namen, Koordinaten und Bereiche), aus Apple Health gelesener Schlaf und gelesene Stimmungen, ob Apple Health verbunden ist, Systemberechtigungen und der biometrische Schutz. Android, der Web-Timer, Mac und Windows nehmen an dieser iCloud-Synchronisierung nicht teil.
 
 Countdown, Fortschritt und Verdienstschätzung werden auf deinem Gerät aus diesen Informationen berechnet.
 
@@ -24,7 +24,7 @@ Typischerweise umfasst das:
 - Benachrichtigungs- und Erinnerungseinstellungen
 - Sprache und Darstellung
 - Arbeitsort-Automatik (iPhone, ab Version 4.0, optional): gespeicherte Arbeitsorte, Ereignisse zu Ankunft und Verlassen sowie die Herkunftsdetails von Arbeitszeiten, die du übernimmst – siehe unten
-- Feierabend-Stimmung (iPhone und iPad, ab Version 4.1, optional): das Emoji, das du zum Feierabend tippst, nur auf dem Gerät gespeichert – siehe unten
+- Feierabend-Stimmung (iPhone und iPad, ab Version 4.1, optional): das Emoji, das du zum Feierabend tippst, auf dem Gerät gespeichert und bei eingeschalteter iCloud-Synchronisierung auch auf deine anderen Geräte synchronisiert – siehe unten
 - Apple Health (iPhone und iPad, optional): Ab Version 4.0 wird Schlaf gelesen, um ihn in der App anzuzeigen; ab Version 4.1 werden arbeitsbezogene Stimmungen nur dann geschrieben und gelesen, wenn du sie verbindest – siehe unten
 
 ## Optionale iCloud-Synchronisierung
@@ -49,7 +49,7 @@ Kurzbefehle-Aktionen für das Ankommen bei der Arbeit und das Verlassen der Arbe
 
 ## Feierabend-Stimmung
 
-Ab Version 4.1 kannst du zum Feierabend ein Emoji tippen und festhalten, wie der Tag war. Deine Stimmungen werden nur auf diesem Gerät gespeichert: Sie werden nicht über iCloud synchronisiert und sind nicht in Backup-Exporten enthalten. Unter „Ich › Feierabend-Karte“ kannst du jederzeit alle Stimmungen löschen.
+Ab Version 4.1 kannst du zum Feierabend ein Emoji tippen und festhalten, wie der Tag war. Deine Stimmungen werden auf diesem Gerät gespeichert. Ist die iCloud-Synchronisierung eingeschaltet, werden die in DoneAt gewählten Stimmungen auch auf deine anderen Geräte synchronisiert; aus Apple Health zurückgelesene Stimmungen werden nicht hochgeladen. Stimmungen sind nicht in Backup-Exporten enthalten. Unter „Ich › Feierabend-Karte“ kannst du jederzeit alle Stimmungen löschen; bei eingeschalteter Synchronisierung werden sie auch aus iCloud und von deinen anderen Geräten gelöscht.
 
 Wenn du auf deiner ersten Feierabend-Karte Apple Health verbindest, wird die Stimmung jedes Tages auch in Apple Health gespeichert – siehe nächster Abschnitt.
 
@@ -70,7 +70,7 @@ Du kannst Schlaf unter „Lebensprofil › Schlaf pro Nacht“ verbinden.
 
 - DoneAt fragt nur dann nach Zugriff auf den Gemütszustand, wenn du auf deiner ersten Feierabend-Karte „Verbinden“ wählst. Dann bittet es darum, den Gemütszustand zu lesen und zu schreiben.
 - Nach dem Verbinden schreibt DoneAt jeden Tag eine arbeitsbezogene Stimmung in Apple Health und liest nur arbeitsbezogene Einträge zurück, um sie in der App anzuzeigen.
-- Wenn du nicht verbindest, bleiben deine Stimmungen nur auf dem Gerät, in DoneAt.
+- Wenn du nicht verbindest, bleiben deine Stimmungen in DoneAt (bei eingeschalteter iCloud-Synchronisierung auch auf deinen anderen Geräten) und werden nicht in Apple Health geschrieben.
 
 ### Für beides
 
@@ -191,7 +191,7 @@ Auf iPhone und iPad entfernt die Deinstallation die auf diesem Gerät gespeicher
 
 Auf dem iPhone entfernt das Löschen eines Arbeitsorts dessen Standort aus DoneAt. „Automatik-Daten löschen" unten auf der Seite „Arbeitsort-Automatik" entfernt gespeicherte Arbeitsorte, Ereignisse, ausstehende Zeiten und als Arbeit außerhalb des Büros markierte Tage vom Gerät und schaltet die Automatik aus. Das Ausschalten von „Standorterkennung" beendet die Überwachung. Übernommene Arbeitszeiten und ihre Herkunftsdetails bleiben in deinen Aufzeichnungen, bis du sie änderst oder löschst. Die Deinstallation entfernt alles, was auf dem Gerät gespeichert ist.
 
-DoneAt behält keinen aus Apple Health gelesenen Schlaf, deshalb gibt es in DoneAt keine Schlafdaten zu löschen. Deine Feierabend-Stimmungen kannst du unter „Ich › Feierabend-Karte“ vollständig löschen. Stimmungen, die DoneAt in Apple Health geschrieben hat, bleiben in der Health-App, wo du sie verwaltest.
+DoneAt behält keinen aus Apple Health gelesenen Schlaf, deshalb gibt es in DoneAt keine Schlafdaten zu löschen. Deine Feierabend-Stimmungen kannst du unter „Ich › Feierabend-Karte“ vollständig löschen. Bei eingeschalteter Synchronisierung werden sie auch aus iCloud und von deinen anderen Geräten gelöscht. Stimmungen, die DoneAt in Apple Health geschrieben hat, bleiben in der Health-App, wo du sie verwaltest.
 
 DoneAt kann nicht auf deinen Apple-Account zugreifen oder dessen private iCloud-Daten in deinem Namen löschen. DoneAt kann auch deine lokalen Daten nicht von einem Server aus aufrufen oder löschen.
 

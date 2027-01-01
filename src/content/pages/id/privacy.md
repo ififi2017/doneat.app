@@ -1,6 +1,6 @@
 ---
 title: "Kebijakan privasi — DoneAt"
-description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawarkan sinkronisasi iCloud pribadi opsional di iPhone dan iPad, serta menangani analitik dan layanan pihak ketiga. Mulai versi 4.0, DoneAt menyimpan lokasi Otomatisasi Tempat Kerja di iPhone dan membaca tidur dari Apple Kesehatan."
+description: "Bagaimana DoneAt menyimpan data secara lokal secara bawaan, menawarkan sinkronisasi iCloud pribadi opsional di iPhone dan iPad (termasuk suasana hati yang kamu pilih di DoneAt), serta menangani analitik dan layanan pihak ketiga. Mulai versi 4.0, DoneAt menyimpan lokasi Otomatisasi Tempat Kerja di iPhone dan membaca tidur dari Apple Kesehatan."
 heading: "Kebijakan privasi"
 intro: "Halaman ini menjelaskan bagaimana DoneAt menyimpan dan memproses informasi: situs resmi, timer web, dan aplikasi di iPhone, iPad, Android, Mac, dan Windows."
 updatedLabel: "Terakhir diperbarui"
@@ -11,7 +11,7 @@ updated: "31 Desember 2026"
 
 Informasi yang kamu masukkan disimpan secara lokal secara bawaan: di penyimpanan lokal browser pada timer web, dan di data aplikasi di iPhone, iPad, Android, Mac, dan Windows. DoneAt tidak menyediakan akun produk dan tidak mengirim informasi ini ke server DoneAt.
 
-Di iPhone dan iPad, kamu bisa memilih menyalakan sinkronisasi iCloud. Setelah menyala, jadwal, catatan, gaji, profil hidup, data Fokus, dan semua pengaturanmu, termasuk pengingat, Live Activity, kartu selesai kerja, dan pengaturan otomatisasi, disimpan di database iCloud pribadimu di bawah Akun Apple-mu. Yang selalu tetap hanya di tiap perangkat: tempat kerja (nama, koordinat, dan jangkauan), suasana hati pulang kerja, status koneksi Apple Kesehatan, izin sistem, dan perlindungan biometrik. Android, timer web, Mac, dan Windows tidak ikut dalam sinkronisasi iCloud ini.
+Di iPhone dan iPad, kamu bisa memilih menyalakan sinkronisasi iCloud. Setelah menyala, jadwal, catatan, gaji, profil hidup, data Fokus, suasana hati pulang kerja yang kamu pilih di DoneAt, dan semua pengaturanmu, termasuk pengingat, Live Activity, kartu selesai kerja, dan pengaturan otomatisasi, disimpan di database iCloud pribadimu di bawah Akun Apple-mu. Yang selalu tetap hanya di tiap perangkat: tempat kerja (nama, koordinat, dan jangkauan), tidur dan suasana hati yang dibaca dari Apple Kesehatan, status koneksi Apple Kesehatan, izin sistem, dan perlindungan biometrik. Android, timer web, Mac, dan Windows tidak ikut dalam sinkronisasi iCloud ini.
 
 Hitung mundur, kemajuan, dan perkiraan penghasilan dihitung di perangkat kamu dari informasi ini.
 
@@ -24,7 +24,7 @@ Biasanya mencakup:
 - Preferensi notifikasi dan pengingat
 - Bahasa dan tampilan
 - Otomatisasi Tempat Kerja (iPhone, mulai versi 4.0, opsional): tempat kerja yang disimpan, peristiwa tiba dan pergi, serta detail sumber jam kerja yang kamu terapkan — lihat di bawah
-- Suasana hati pulang kerja (iPhone dan iPad, mulai versi 4.1, opsional): emoji yang kamu ketuk saat selesai kerja, disimpan di perangkat — lihat di bawah
+- Suasana hati pulang kerja (iPhone dan iPad, mulai versi 4.1, opsional): emoji yang kamu ketuk saat selesai kerja, disimpan di perangkat dan, saat sinkronisasi iCloud menyala, disinkronkan ke perangkatmu yang lain — lihat di bawah
 - Apple Kesehatan (iPhone dan iPad, opsional): tidur dibaca untuk ditampilkan di aplikasi (mulai versi 4.0); suasana hati terkait kerja hanya ditulis dan dibaca jika kamu menghubungkannya (mulai versi 4.1) — lihat di bawah
 
 ## Sinkronisasi iCloud opsional
@@ -49,7 +49,7 @@ Tindakan Pintasan untuk tiba di dan meninggalkan tempat kerja tidak memakai akse
 
 ## Suasana hati pulang kerja
 
-Mulai versi 4.1, saat selesai kerja kamu bisa mengetuk sebuah emoji untuk mencatat bagaimana harimu. Suasana hatimu hanya disimpan di perangkat itu: tidak disinkronkan lewat iCloud dan tidak masuk ekspor cadangan. Kamu bisa menghapus semuanya kapan saja di Saya › Kartu selesai kerja.
+Mulai versi 4.1, saat selesai kerja kamu bisa mengetuk sebuah emoji untuk mencatat bagaimana harimu. Suasana hatimu disimpan di perangkat ini. Saat sinkronisasi iCloud menyala, suasana hati yang kamu pilih di DoneAt juga disinkronkan ke perangkatmu yang lain; yang dibaca kembali dari Apple Kesehatan tidak diunggah. Suasana hati tidak masuk ekspor cadangan. Kamu bisa menghapus semuanya kapan saja di Saya › Kartu selesai kerja; saat sinkronisasi menyala, yang ada di iCloud dan perangkat lain juga ikut terhapus.
 
 Jika kamu menghubungkan Apple Kesehatan di kartu selesai kerja pertamamu, suasana hati setiap hari juga disimpan ke Apple Kesehatan — lihat bagian berikutnya.
 
@@ -70,7 +70,7 @@ Kamu bisa menghubungkan tidur di Profil hidup › Tidur per malam.
 
 - DoneAt hanya meminta akses ke data suasana hati jika kamu memilih Hubungkan di kartu selesai kerja pertamamu. Saat itu DoneAt meminta izin untuk membaca sekaligus menulis data tersebut.
 - Setelah terhubung, DoneAt menulis satu suasana hati terkait kerja ke Apple Kesehatan setiap hari, dan hanya membaca kembali catatan terkait kerja untuk ditampilkan di aplikasi.
-- Jika tidak dihubungkan, suasana hatimu hanya tersimpan di perangkat, di dalam DoneAt.
+- Jika tidak dihubungkan, suasana hatimu hanya ada di DoneAt (termasuk di perangkatmu yang lain saat sinkronisasi iCloud menyala) dan tidak ditulis ke Apple Kesehatan.
 
 ### Untuk keduanya
 
@@ -191,7 +191,7 @@ Di iPhone dan iPad, mencopot pemasangan menghapus data yang tersimpan di perangk
 
 Di iPhone, menghapus tempat kerja akan menghapus lokasinya dari DoneAt. Hapus Data Otomatisasi, di bagian bawah halaman Otomatisasi Tempat Kerja, menghapus tempat kerja tersimpan, peristiwa, waktu yang tertunda, dan hari yang ditandai sebagai bekerja di luar kantor dari perangkat, lalu mematikan otomatisasi. Mematikan Deteksi lokasi menghentikan pemantauan. Jam kerja yang diterapkan beserta detail sumbernya tetap ada di catatanmu sampai kamu mengubah atau menghapusnya. Mencopot pemasangan menghapus semua yang tersimpan di perangkat.
 
-DoneAt tidak menyimpan tidur yang dibaca dari Apple Kesehatan, jadi tidak ada data tidur di DoneAt yang perlu dihapus. Kamu bisa menghapus semua suasana hati pulang kerja di Saya › Kartu selesai kerja. Suasana hati yang sudah ditulis DoneAt ke Apple Kesehatan tetap ada di app Kesehatan, tempat kamu mengelolanya.
+DoneAt tidak menyimpan tidur yang dibaca dari Apple Kesehatan, jadi tidak ada data tidur di DoneAt yang perlu dihapus. Kamu bisa menghapus semua suasana hati pulang kerja di Saya › Kartu selesai kerja. Saat sinkronisasi menyala, yang ada di iCloud dan perangkat lain juga ikut terhapus. Suasana hati yang sudah ditulis DoneAt ke Apple Kesehatan tetap ada di app Kesehatan, tempat kamu mengelolanya.
 
 DoneAt tidak bisa mengakses Akun Apple-mu atau menghapus data iCloud pribadinya atas namamu. DoneAt juga tidak bisa mengakses atau menghapus data lokalmu dari sebuah server.
 

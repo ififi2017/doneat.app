@@ -1,6 +1,6 @@
 ---
 title: "Informativa sulla privacy — DoneAt"
-description: "Come DoneAt memorizza i dati localmente di default, offre sincronizzazione privata opzionale iCloud su iPhone e iPad, e gestisce analisi e servizi di terze parti. Dalla versione 4.0, conserva sull’iPhone i luoghi dell’Automazione del luogo di lavoro e legge il sonno da Apple Salute."
+description: "Come DoneAt memorizza i dati localmente di default, offre sincronizzazione privata opzionale iCloud su iPhone e iPad (compresi gli stati d’animo scelti in DoneAt), e gestisce analisi e servizi di terze parti. Dalla versione 4.0, conserva sull’iPhone i luoghi dell’Automazione del luogo di lavoro e legge il sonno da Apple Salute."
 heading: "Informativa sulla privacy"
 intro: "Questa pagina spiega come DoneAt memorizza ed elabora le informazioni: il sito ufficiale, il timer web e le app su iPhone, iPad, Android, Mac e Windows."
 updatedLabel: "Ultimo aggiornamento"
@@ -11,7 +11,7 @@ updated: "31 dicembre 2026"
 
 Le informazioni che inserisci vengono memorizzate localmente di default: nel local storage del browser sul timer web, e nei dati dell'applicazione su iPhone, iPad, Android, Mac e Windows. DoneAt non fornisce account di prodotto né invia queste informazioni ai server DoneAt.
 
-Su iPhone e iPad puoi scegliere di attivare la sincronizzazione iCloud. Una volta attiva, turni, registrazioni, stipendio, profilo di vita, dati di Concentrazione e tutte le impostazioni, compresi promemoria, Attività in tempo reale, scheda di fine lavoro e impostazioni dell’automazione, vengono salvati nel tuo database iCloud privato, collegato al tuo Account Apple. Restano sempre solo su ciascun dispositivo: i luoghi di lavoro (nomi, coordinate e raggi), i tuoi stati d’animo di fine giornata, lo stato del collegamento ad Apple Salute, i permessi di sistema e la protezione biometrica. Android, il timer web, Mac e Windows non partecipano a questa sincronizzazione iCloud.
+Su iPhone e iPad puoi scegliere di attivare la sincronizzazione iCloud. Una volta attiva, turni, registrazioni, stipendio, profilo di vita, dati di Concentrazione, gli stati d’animo di fine giornata scelti in DoneAt e tutte le impostazioni, compresi promemoria, Attività in tempo reale, scheda di fine lavoro e impostazioni dell’automazione, vengono salvati nel tuo database iCloud privato, collegato al tuo Account Apple. Restano sempre solo su ciascun dispositivo: i luoghi di lavoro (nomi, coordinate e raggi), il sonno e gli stati d’animo letti da Apple Salute, lo stato del collegamento ad Apple Salute, i permessi di sistema e la protezione biometrica. Android, il timer web, Mac e Windows non partecipano a questa sincronizzazione iCloud.
 
 Il conto alla rovescia, il progresso e la stima dei guadagni vengono calcolati sul tuo dispositivo da queste informazioni.
 
@@ -24,7 +24,7 @@ Questo tipicamente include:
 - Preferenze di notifica e promemoria
 - Lingua e aspetto
 - Automazione del luogo di lavoro (iPhone, dalla versione 4.0, facoltativa): luoghi di lavoro salvati, eventi di arrivo e uscita, e i dettagli sull’origine degli orari di lavoro che accetti — vedi sotto
-- Stato d’animo di fine giornata (iPhone e iPad, dalla versione 4.1, facoltativo): l’emoji che tocchi quando finisci di lavorare, salvata sul dispositivo; vedi sotto
+- Stato d’animo di fine giornata (iPhone e iPad, dalla versione 4.1, facoltativo): l’emoji che tocchi quando finisci di lavorare, salvata sul dispositivo e, con la sincronizzazione iCloud attiva, sincronizzata con gli altri tuoi dispositivi; vedi sotto
 - Apple Salute (iPhone e iPad, facoltativo): il sonno viene letto per mostrarlo nell’app (dalla versione 4.0); gli stati d’animo legati al lavoro vengono scritti e letti solo se li colleghi (dalla versione 4.1); vedi sotto
 
 ## Sincronizzazione opzionale iCloud
@@ -49,7 +49,7 @@ Le azioni di Comandi Rapidi per l’arrivo al lavoro e l’uscita dal lavoro non
 
 ## Stato d’animo di fine giornata
 
-Dalla versione 4.1, quando finisci di lavorare puoi toccare un’emoji per annotare com’è andata la giornata. I tuoi stati d’animo sono salvati solo su quel dispositivo: non vengono sincronizzati con iCloud e non sono inclusi nelle esportazioni di backup. Puoi cancellarli tutti in qualsiasi momento in Io › Scheda di fine lavoro.
+Dalla versione 4.1, quando finisci di lavorare puoi toccare un’emoji per annotare com’è andata la giornata. I tuoi stati d’animo sono salvati su questo dispositivo. Con la sincronizzazione iCloud attiva, quelli che scegli in DoneAt vengono sincronizzati anche con gli altri tuoi dispositivi; quelli riletti da Apple Salute non vengono caricati. Gli stati d’animo non sono inclusi nelle esportazioni di backup. Puoi cancellarli tutti in qualsiasi momento in Io › Scheda di fine lavoro; con la sincronizzazione attiva vengono cancellati anche da iCloud e dagli altri dispositivi.
 
 Se colleghi Apple Salute sulla tua prima scheda di fine lavoro, lo stato d’animo di ogni giorno viene salvato anche in Apple Salute; vedi la sezione successiva.
 
@@ -70,7 +70,7 @@ Puoi collegare il sonno in Profilo di vita › Sonno per notte.
 
 - DoneAt chiede l’accesso ai dati sullo stato d’animo solo se scegli Collega sulla tua prima scheda di fine lavoro. A quel punto chiede di poterli sia leggere sia scrivere.
 - Dopo il collegamento, DoneAt scrive ogni giorno in Apple Salute uno stato d’animo legato al lavoro e rilegge solo le voci legate al lavoro, per mostrarle nell’app.
-- Se non colleghi, i tuoi stati d’animo restano solo sul dispositivo, in DoneAt.
+- Se non colleghi, i tuoi stati d’animo restano in DoneAt (anche sugli altri tuoi dispositivi, con la sincronizzazione iCloud attiva) e non vengono scritti in Apple Salute.
 
 ### Per entrambi
 
@@ -191,7 +191,7 @@ Su iPhone e iPad, la disinstallazione rimuove i dati memorizzati su quel disposi
 
 Su iPhone, eliminare un luogo di lavoro rimuove la sua posizione da DoneAt. Elimina i dati di automazione, in fondo alla pagina Automazione del luogo di lavoro, rimuove dal dispositivo i luoghi di lavoro salvati, gli eventi, gli orari in sospeso e i giorni segnati come lavorati fuori dall’ufficio, e disattiva l’automazione. Disattivare Rilevamento posizione interrompe il monitoraggio. Gli orari di lavoro accettati e i relativi dettagli sull’origine restano nei tuoi record finché non li modifichi o li elimini. La disinstallazione rimuove tutto ciò che è memorizzato sul dispositivo.
 
-DoneAt non conserva il sonno letto da Apple Salute, quindi in DoneAt non ci sono dati sul sonno da eliminare. Puoi cancellare tutti i tuoi stati d’animo di fine giornata in Io › Scheda di fine lavoro. Gli stati d’animo che DoneAt ha scritto in Apple Salute restano nell’app Salute, dove li gestisci tu.
+DoneAt non conserva il sonno letto da Apple Salute, quindi in DoneAt non ci sono dati sul sonno da eliminare. Puoi cancellare tutti i tuoi stati d’animo di fine giornata in Io › Scheda di fine lavoro. Con la sincronizzazione attiva vengono cancellati anche da iCloud e dagli altri dispositivi. Gli stati d’animo che DoneAt ha scritto in Apple Salute restano nell’app Salute, dove li gestisci tu.
 
 DoneAt non può accedere al tuo Account Apple né eliminare i suoi dati privati iCloud per tuo conto. DoneAt non può nemmeno accedere o eliminare i tuoi dati locali da un server.
 

@@ -1,6 +1,6 @@
 ---
 title: "Politique de confidentialité — DoneAt"
-description: "Comment DoneAt stocke les données localement par défaut, propose une synchronisation iCloud privée optionnelle sur iPhone et iPad, et gère les analyses et services tiers. À partir de la version 4.0, il conserve sur l’iPhone les lieux de l’Automatisation du lieu de travail et lit le sommeil depuis Apple Santé."
+description: "Comment DoneAt stocke les données localement par défaut, propose une synchronisation iCloud privée optionnelle sur iPhone et iPad (y compris les humeurs choisies dans DoneAt), et gère les analyses et services tiers. À partir de la version 4.0, il conserve sur l’iPhone les lieux de l’Automatisation du lieu de travail et lit le sommeil depuis Apple Santé."
 heading: "Politique de confidentialité"
 intro: "Cette page explique comment DoneAt stocke et traite les informations : le site officiel, le minuteur web, et les apps sur iPhone, iPad, Android, Mac et Windows."
 updatedLabel: "Dernière mise à jour"
@@ -11,7 +11,7 @@ updated: "31 décembre 2026"
 
 Les informations que vous entrez sont stockées localement par défaut : dans le stockage local du navigateur pour le minuteur web, et dans le dossier de données de l'application sur iPhone, iPad, Android, Mac et Windows. DoneAt ne fournit pas de comptes produit et n'envoie pas ces informations aux serveurs DoneAt.
 
-Sur iPhone et iPad, vous pouvez choisir d’activer la synchronisation iCloud. Vos horaires, relevés, salaire, profil de vie, données de concentration et tous vos réglages, y compris les rappels, les Activités en direct, la carte de fin de journée et les réglages d’automatisation, sont alors stockés dans votre base de données iCloud privée, liée à votre compte Apple. Restent toujours sur chaque appareil : les lieux de travail (noms, coordonnées et rayons), vos humeurs de fin de journée, l’état de la connexion à Apple Santé, les autorisations système et la protection biométrique. Android, le minuteur web, Mac et Windows ne participent pas à cette synchronisation iCloud.
+Sur iPhone et iPad, vous pouvez choisir d’activer la synchronisation iCloud. Vos horaires, relevés, salaire, profil de vie, données de concentration, les humeurs de fin de journée choisies dans DoneAt et tous vos réglages, y compris les rappels, les Activités en direct, la carte de fin de journée et les réglages d’automatisation, sont alors stockés dans votre base de données iCloud privée, liée à votre compte Apple. Restent toujours sur chaque appareil : les lieux de travail (noms, coordonnées et rayons), le sommeil et les humeurs lus dans Apple Santé, l’état de la connexion à Apple Santé, les autorisations système et la protection biométrique. Android, le minuteur web, Mac et Windows ne participent pas à cette synchronisation iCloud.
 
 Le compte à rebours, la progression et l'estimation des gains sont calculés sur votre appareil à partir de ces informations.
 
@@ -24,7 +24,7 @@ Cela inclut généralement :
 - Préférences de notifications et de rappels
 - Langue et apparence
 - Automatisation du lieu de travail (iPhone, à partir de la version 4.0, facultatif) : lieux de travail enregistrés, événements d’arrivée et de départ, et détails de provenance des horaires de travail que vous adoptez — voir ci-dessous
-- Humeur de fin de journée (iPhone et iPad, à partir de la version 4.1, facultatif) : l’emoji que vous touchez à la fin de votre journée, conservé sur l’appareil — voir ci-dessous
+- Humeur de fin de journée (iPhone et iPad, à partir de la version 4.1, facultatif) : l’emoji que vous touchez à la fin de votre journée, conservé sur l’appareil et, si la synchronisation iCloud est activée, synchronisé avec vos autres appareils — voir ci-dessous
 - Apple Santé (iPhone et iPad, facultatif) : le sommeil est lu pour l’afficher dans l’app (à partir de la version 4.0) ; les humeurs liées au travail ne sont écrites et lues que si vous les connectez (à partir de la version 4.1) — voir ci-dessous
 
 ## Synchronisation iCloud optionnelle
@@ -49,7 +49,7 @@ Les actions Raccourcis pour l’arrivée au travail et le départ du travail n�
 
 ## Humeur de fin de journée
 
-À partir de la version 4.1, à la fin de votre journée, vous pouvez toucher un emoji pour noter comment elle s’est passée. Vos humeurs sont stockées uniquement sur cet appareil : elles ne sont pas synchronisées via iCloud et ne figurent pas dans les exportations de sauvegarde. Vous pouvez toutes les effacer à tout moment dans Moi › Carte de fin de journée.
+À partir de la version 4.1, à la fin de votre journée, vous pouvez toucher un emoji pour noter comment elle s’est passée. Vos humeurs sont stockées sur cet appareil. Lorsque la synchronisation iCloud est activée, les humeurs choisies dans DoneAt sont aussi synchronisées avec vos autres appareils ; celles relues depuis Apple Santé ne sont jamais envoyées. Les humeurs ne figurent pas dans les exportations de sauvegarde. Vous pouvez toutes les effacer à tout moment dans Moi › Carte de fin de journée ; si la synchronisation est activée, elles sont aussi effacées d’iCloud et de vos autres appareils.
 
 Si vous connectez Apple Santé sur votre première carte de fin de journée, l’humeur de chaque jour est aussi enregistrée dans Apple Santé — voir la section suivante.
 
@@ -70,7 +70,7 @@ Vous pouvez connecter le sommeil dans Profil de vie › Sommeil par nuit.
 
 - DoneAt ne demande l’accès à l’État d’esprit que si vous choisissez Connecter sur votre première carte de fin de journée. Il demande alors à la fois la lecture et l’écriture de l’État d’esprit.
 - Une fois connecté, DoneAt écrit chaque jour une humeur liée au travail dans Apple Santé et ne relit que les entrées liées au travail, pour les afficher dans l’app.
-- Si vous ne connectez pas, vos humeurs restent uniquement sur l’appareil, dans DoneAt.
+- Si vous ne connectez pas, vos humeurs restent dans DoneAt (y compris sur vos autres appareils lorsque la synchronisation iCloud est activée) et ne sont pas écrites dans Apple Santé.
 
 ### Pour les deux
 
@@ -185,7 +185,7 @@ Sur iPhone et iPad, la désinstallation supprime les données stockées sur cet 
 
 Sur iPhone, supprimer un lieu de travail retire sa position de DoneAt. « Supprimer les données d’automatisation », en bas de la page « Automatisation du lieu de travail », supprime de l’appareil les lieux de travail enregistrés, les événements, les horaires en attente et les jours marqués comme travaillés hors du bureau, et désactive l’automatisation. Désactiver « Détection du lieu » arrête la surveillance. Les horaires de travail adoptés et leurs détails de provenance restent dans vos relevés jusqu’à ce que vous les modifiiez ou les supprimiez. La désinstallation supprime tout ce qui est stocké sur l’appareil.
 
-DoneAt ne conserve aucune donnée de sommeil lue dans Apple Santé : il n’y a donc pas de sommeil à supprimer dans DoneAt. Vous pouvez effacer toutes vos humeurs de fin de journée dans Moi › Carte de fin de journée. Les humeurs que DoneAt a écrites dans Apple Santé restent dans l’app Santé, où vous les gérez.
+DoneAt ne conserve aucune donnée de sommeil lue dans Apple Santé : il n’y a donc pas de sommeil à supprimer dans DoneAt. Vous pouvez effacer toutes vos humeurs de fin de journée dans Moi › Carte de fin de journée. Si la synchronisation est activée, elles sont aussi effacées d’iCloud et de vos autres appareils. Les humeurs que DoneAt a écrites dans Apple Santé restent dans l’app Santé, où vous les gérez.
 
 DoneAt ne peut pas accéder à votre compte Apple ni supprimer ses données iCloud privées en votre nom. DoneAt ne peut pas non plus accéder à vos données locales ou les supprimer depuis un serveur.
 
