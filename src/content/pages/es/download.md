@@ -12,7 +12,7 @@ nativePerks:
     body: En un ordenador, el tiempo restante puede estar en la barra de menús o en la bandeja del sistema, y en un teléfono puede estar entre tus otras apps y widgets. No tienes que buscar una pestaña del navegador.
   - title: Sigue contando
     body: Cierra la página, bloquea el teléfono u oculta la ventana. La cuenta regresiva en el dispositivo donde lo instalaste continúa desde donde la dejaste.
-nativeNote: Los datos en Mac y Windows quedan en ese ordenador. En iPhone y iPad, los datos son locales por defecto, con sincronización opcional a través de tu base de datos privada de iCloud. En Android, los datos se quedan en el teléfono y tus ajustes de copia de seguridad del sistema deciden si se copian. No hay cuenta de DoneAt que crear.
+nativeNote: Los datos en Windows quedan en ese ordenador. En iPhone, iPad y Mac (desde la versión 4.1), los datos son locales por defecto, con sincronización opcional a través de tu base de datos privada de iCloud. En Android, los datos se quedan en el teléfono y tus ajustes de copia de seguridad del sistema deciden si se copian. No hay cuenta de DoneAt que crear.
 requirementsHeading: Requisitos del sistema
 requirements:
   - "Windows: Windows 10 20H2 o posterior (se requiere WebView2)"

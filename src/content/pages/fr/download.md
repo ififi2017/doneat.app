@@ -12,7 +12,7 @@ nativePerks:
     body: Sur ordinateur, le temps restant peut rester dans la barre de menus ou la zone de notification. Sur téléphone, il peut côtoyer vos autres apps et widgets. Plus besoin de chercher un onglet.
   - title: Le compte continue
     body: Fermez la page, verrouillez le téléphone ou cachez la fenêtre. Le compte à rebours sur l'appareil installé continue là où vous l'avez laissé.
-nativeNote: Les données sur Mac et Windows restent sur cet ordinateur. Sur iPhone et iPad, les données sont locales par défaut, avec synchronisation optionnelle via votre base de données iCloud privée. Sur Android, les données restent sur le téléphone, et vos réglages de sauvegarde système décident si elles sont sauvegardées. Pas de compte DoneAt à créer.
+nativeNote: Les données sur Windows restent sur cet ordinateur. Sur iPhone, iPad et Mac (à partir de la version 4.1), les données sont locales par défaut, avec synchronisation optionnelle via votre base de données iCloud privée. Sur Android, les données restent sur le téléphone, et vos réglages de sauvegarde système décident si elles sont sauvegardées. Pas de compte DoneAt à créer.
 requirementsHeading: Configuration requise
 requirements:
   - "Windows : Windows 10 20H2 ou ultérieur (WebView2 requis)"

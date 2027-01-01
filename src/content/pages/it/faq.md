@@ -11,7 +11,7 @@ DoneAt è un conto alla rovescia per la fine del lavoro. Inserisci l'orario di i
 
 ## Come lo configuro?
 
-Scegli l'orario di inizio e di fine, poi avvia il conto alla rovescia. Questi orari vengono salvati sul dispositivo che stai usando, così la prossima volta sono già lì. Su iPhone e iPad puoi anche sincronizzarli tramite il tuo database privato iCloud. Puoi cambiarli quando vuoi.
+Scegli l'orario di inizio e di fine, poi avvia il conto alla rovescia. Questi orari vengono salvati sul dispositivo che stai usando, così la prossima volta sono già lì. Su iPhone, iPad e Mac (dalla versione 4.1) puoi anche sincronizzarli tramite il tuo database privato iCloud. Puoi cambiarli quando vuoi.
 
 ## Funziona per i turni notturni che passano la mezzanotte?
 
@@ -31,7 +31,7 @@ Il conto alla rovescia viene calcolato sul dispositivo e non richiede rete. Dopo
 
 ## Le mie informazioni sullo stipendio sono private?
 
-Orari e stipendio restano sul dispositivo di default. Su iPhone e iPad puoi sincronizzarli tra dispositivi. La sincronizzazione opzionale con iCloud usa il tuo iCloud privato. DoneAt non può leggerlo. Mac, Windows e il timer web restano locali. DoneAt non invia questi dati ai propri server né mostra lo stipendio in widget, notifiche, Attività in tempo reale, link condivisi o analitiche. Accanto alla cifra dei guadagni c'è un controllo per nascondere l'importo. Dettagli, incluso come eliminare i dati sincronizzati, nella pagina [privacy](/it/privacy).
+Orari e stipendio restano sul dispositivo di default. Su iPhone, iPad e Mac (dalla versione 4.1) puoi sincronizzarli tra dispositivi. La sincronizzazione opzionale con iCloud usa il tuo iCloud privato. DoneAt non può leggerlo. Windows e il timer web restano locali. DoneAt non invia questi dati ai propri server né mostra lo stipendio in widget, notifiche, Attività in tempo reale, link condivisi o analitiche. Accanto alla cifra dei guadagni c'è un controllo per nascondere l'importo. Dettagli, incluso come eliminare i dati sincronizzati, nella pagina [privacy](/it/privacy).
 
 ## C'è un'app per telefono o computer?
 

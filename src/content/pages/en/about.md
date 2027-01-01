@@ -2,7 +2,7 @@
 title: "About — DoneAt"
 description: "About DoneAt, a local-first work-shift countdown for the browser, iPhone, iPad, Android, Mac and Windows."
 heading: "About DoneAt"
-intro: "A local-first shift timer you can leave open. No DoneAt account, no ads in the apps, and optional private iCloud sync on iPhone and iPad."
+intro: "A local-first shift timer you can leave open. No DoneAt account, no ads in the apps, and optional private iCloud sync on iPhone, iPad and Mac."
 ---
 
 ## Why this project exists
@@ -43,7 +43,7 @@ Android keeps your data on the phone. iCloud sync is not part of the Android app
 
 ## Where your data goes
 
-Working hours, workdays, salary and preferences stay on the device you are using by default. The countdown and earnings estimate are computed there. On iPhone and iPad, you can choose to sync schedules, records, salary and settings across your devices. Optional iCloud sync uses your private iCloud. DoneAt cannot read it. Mac, Windows and the web timer remain local. These work settings are not sent to DoneAt servers.
+Working hours, workdays, salary and preferences stay on the device you are using by default. The countdown and earnings estimate are computed there. On iPhone, iPad and Mac (from version 4.1), you can choose to sync schedules, records, salary and settings across your devices. Optional iCloud sync uses your private iCloud. DoneAt cannot read it. Windows and the web timer remain local. These work settings are not sent to DoneAt servers.
 
 The Android app is available on [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat), which handles its Plus purchases. In builds with server verification enabled, DoneAt’s purchase-verification service on Cloudflare checks purchase status and exact expiry with Google. It processes purchase tokens and stores their hashes with entitlement state. Salary and work records stay outside this service. See the [privacy policy](/en/privacy) for purchase verification, system backups and deletion.
 

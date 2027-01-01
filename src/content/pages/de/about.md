@@ -2,7 +2,7 @@
 title: "Über — DoneAt"
 description: "Über DoneAt, einen lokalen Schicht-Countdown für Browser, iPhone, iPad, Android, Mac und Windows."
 heading: "Über DoneAt"
-intro: "Ein lokaler Schicht-Timer, den du offen lassen kannst. Kein DoneAt-Konto und optional private iCloud-Synchronisierung auf iPhone und iPad."
+intro: "Ein lokaler Schicht-Timer, den du offen lassen kannst. Kein DoneAt-Konto und optional private iCloud-Synchronisierung auf iPhone, iPad und Mac."
 ---
 
 ## Warum es dieses Projekt gibt
@@ -32,7 +32,7 @@ Diese Funktionen gehören zur nativen iPhone- und iPad-App. Die [Download-Seite]
 
 ## Wo deine Daten liegen
 
-Arbeitszeiten, Arbeitstage, Gehalt und Einstellungen bleiben standardmäßig auf dem verwendeten Gerät. Der Countdown und der geschätzte Verdienst werden dort berechnet. Auf iPhone und iPad kannst du Zeitpläne, Aufzeichnungen, Gehalt und Einstellungen geräteübergreifend synchronisieren. Die optionale iCloud-Synchronisierung nutzt deine private iCloud – DoneAt kann sie nicht lesen. Mac, Windows und der Web-Timer bleiben lokal. Diese Arbeitseinstellungen werden nicht an DoneAt-Server gesendet.
+Arbeitszeiten, Arbeitstage, Gehalt und Einstellungen bleiben standardmäßig auf dem verwendeten Gerät. Der Countdown und der geschätzte Verdienst werden dort berechnet. Auf iPhone, iPad und Mac (ab Version 4.1) kannst du Zeitpläne, Aufzeichnungen, Gehalt und Einstellungen geräteübergreifend synchronisieren. Die optionale iCloud-Synchronisierung nutzt deine private iCloud – DoneAt kann sie nicht lesen. Windows und der Web-Timer bleiben lokal. Diese Arbeitseinstellungen werden nicht an DoneAt-Server gesendet.
 
 Die offizielle Website und der Web-Timer zeichnen Seitenaufrufe, Ladezeiten und wenige aggregierte Ereignisse auf. Ein Ereignis trägt nur einen Namen, niemals Zeitplan, Gehalt, Konto oder Werbe-ID. Hosting- und Analyseanbieter können dennoch Verbindungsmetadaten wie IP-Adresse und User-Agent erhalten, wie bei jeder Website. Details stehen auf der [Datenschutz](/de/privacy)-Seite.
 

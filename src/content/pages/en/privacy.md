@@ -24,7 +24,7 @@ This typically includes:
 - Notification and reminder preferences
 - Language and appearance
 - Workplace Automation (iPhone, from version 4.0, optional): saved workplaces, arrival and departure events, and the source details of work times you adopt — see below
-- End-of-day mood (iPhone and iPad, from version 4.1, optional): the emoji you tap when you finish work, stored on the device and, when iCloud sync is on, synced to your other devices — see below
+- End-of-day mood (iPhone, iPad and Mac, from version 4.1, optional): the emoji you tap when you finish work, stored on the device and, when iCloud sync is on, synced to your other devices — see below
 - Apple Health (iPhone and iPad, optional): sleep is read to show it in the app (from version 4.0); work-related moods are written and read only if you connect them (from version 4.1) — see below
 
 ## Optional iCloud sync
@@ -64,7 +64,7 @@ You can connect sleep under Life profile › Sleep each night.
 - Sleep is read only. DoneAt uses it to show how long you slept each night, to work out your waking hours, and, when you haven’t entered a bedtime, to estimate how long you have left tonight.
 - Sleep is worked out on that device while a page is showing it, and it is not saved or synced: it is not uploaded, not saved in your records, not part of iCloud sync, and does not appear in backups, exported records files, weekly or monthly reports, share images, widgets or Apple Watch.
 - Only two things sync and back up with your settings: the sleep source you chose (Apple Health or your own figure), and the hours per night you entered yourself. If you choose to use the 30-night average as your own figure, it is rounded to the half hour and becomes the figure you entered; it is then handled like any other setting and does not update on its own.
-- Each device asks for permission and reads on its own. A device that cannot read sleep from Apple Health uses the figure you entered and labels it as an estimate. On a Mac, DoneAt does not read Apple Health; it shows the hours you entered yourself, synced with your settings. Nightly sleep and the 30-night average stay on iPhone only.
+- Each device asks for permission and reads on its own. A device that cannot read sleep from Apple Health uses the figure you entered and labels it as an estimate. On a Mac, DoneAt does not read Apple Health; it shows the hours you entered yourself, synced with your settings. Nightly sleep and the 30-night average stay only on the iPhone or iPad that read them.
 
 ### Mood
 

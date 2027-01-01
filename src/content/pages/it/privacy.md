@@ -24,7 +24,7 @@ Questo tipicamente include:
 - Preferenze di notifica e promemoria
 - Lingua e aspetto
 - Automazione del luogo di lavoro (iPhone, dalla versione 4.0, facoltativa): luoghi di lavoro salvati, eventi di arrivo e uscita, e i dettagli sull’origine degli orari di lavoro che accetti — vedi sotto
-- Stato d’animo di fine giornata (iPhone e iPad, dalla versione 4.1, facoltativo): l’emoji che tocchi quando finisci di lavorare, salvata sul dispositivo e, con la sincronizzazione iCloud attiva, sincronizzata con gli altri tuoi dispositivi; vedi sotto
+- Stato d’animo di fine giornata (iPhone, iPad e Mac, dalla versione 4.1, facoltativo): l’emoji che tocchi quando finisci di lavorare, salvata sul dispositivo e, con la sincronizzazione iCloud attiva, sincronizzata con gli altri tuoi dispositivi; vedi sotto
 - Apple Salute (iPhone e iPad, facoltativo): il sonno viene letto per mostrarlo nell’app (dalla versione 4.0); gli stati d’animo legati al lavoro vengono scritti e letti solo se li colleghi (dalla versione 4.1); vedi sotto
 
 ## Sincronizzazione opzionale iCloud
@@ -64,7 +64,7 @@ Puoi collegare il sonno in Profilo di vita › Sonno per notte.
 - Il sonno viene solo letto. DoneAt lo usa per mostrare quanto hai dormito ogni notte, calcolare le tue ore da sveglio e, se non hai inserito un orario per andare a dormire, stimare quanto ti resta stasera.
 - Il sonno viene calcolato su quel dispositivo solo mentre una pagina lo mostra, e non viene salvato né sincronizzato: non viene caricato, non viene salvato nelle registrazioni, non fa parte della sincronizzazione iCloud e non compare in backup, file di registrazioni esportati, resoconti settimanali o mensili, immagini di condivisione, widget o Apple Watch.
 - Solo due elementi vengono sincronizzati e inclusi nei backup con le tue impostazioni: la fonte del sonno che hai scelto (Apple Salute o un tuo valore) e le ore per notte che hai inserito tu. Se scegli di usare la media di 30 notti come tuo valore, viene arrotondata alla mezz’ora e diventa il valore che hai inserito; da quel momento è trattata come qualsiasi altra impostazione e non si aggiorna da sola.
-- Ogni dispositivo chiede l’autorizzazione e legge per conto proprio. Un dispositivo che non può leggere il sonno da Apple Salute usa il valore che hai inserito e lo indica come stima. Su Mac, DoneAt non legge Apple Salute; mostra le ore che hai inserito tu, sincronizzate con le impostazioni. Il sonno di ogni notte e la media di 30 notti restano solo su iPhone.
+- Ogni dispositivo chiede l’autorizzazione e legge per conto proprio. Un dispositivo che non può leggere il sonno da Apple Salute usa il valore che hai inserito e lo indica come stima. Su Mac, DoneAt non legge Apple Salute; mostra le ore che hai inserito tu, sincronizzate con le impostazioni. Il sonno di ogni notte e la media di 30 notti restano solo sull’iPhone o iPad che li ha letti.
 
 ### Stato d’animo
 

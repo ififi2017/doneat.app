@@ -24,7 +24,7 @@ Bu genellikle şunları içerir:
 - Bildirim ve hatırlatıcı tercihleri
 - Dil ve görünüm
 - İş Yeri Otomasyonu (iPhone, 4.0 sürümünden itibaren, isteğe bağlı): kaydedilen iş yerleri, varış ve ayrılış olayları ve kabul ettiğin çalışma saatlerinin kaynak ayrıntıları — aşağıya bak
-- Mesai bitişi ruh hâli (iPhone ve iPad, 4.1 sürümünden itibaren, isteğe bağlı): işi bitirdiğinde dokunduğun emoji, cihazda saklanır, iCloud eşitleme açıkken diğer cihazlarınla da eşitlenir — aşağıya bak
+- Mesai bitişi ruh hâli (iPhone, iPad ve Mac, 4.1 sürümünden itibaren, isteğe bağlı): işi bitirdiğinde dokunduğun emoji, cihazda saklanır, iCloud eşitleme açıkken diğer cihazlarınla da eşitlenir — aşağıya bak
 - Apple Sağlık (iPhone ve iPad, isteğe bağlı): uyku uygulamada göstermek için okunur (4.0 sürümünden itibaren); işle ilgili ruh hâlleri yalnızca bağlarsan yazılır ve okunur (4.1 sürümünden itibaren) — aşağıya bak
 
 ## İsteğe bağlı iCloud eşitlemesi
@@ -64,7 +64,7 @@ Uykuyu Yaşam profili › Gecelik uyku bölümünden bağlayabilirsin.
 - Uyku yalnızca okunur. DoneAt bunu her gece ne kadar uyuduğunu göstermek, uyanık saatlerini hesaplamak ve yatma saati girmediysen bu gece ne kadar kaldığını tahmin etmek için kullanır.
 - Uyku o cihazda yalnızca bir sayfa onu gösterirken hesaplanır; kaydedilmez ve eşitlenmez: yüklenmez, kayıtlarına kaydedilmez, iCloud eşitlemesine dahil değildir ve yedeklerde, dışa aktarılan kayıt dosyalarında, haftalık veya aylık raporlarda, paylaşım görsellerinde, bileşenlerde ya da Apple Watch’ta görünmez.
 - Ayarlarınla birlikte yalnızca iki şey eşitlenir ve yedeklenir: seçtiğin uyku kaynağı (Apple Sağlık veya kendi değerin) ve kendin girdiğin gecelik saat. 30 gecelik ortalamayı kendi değerin olarak kullanmayı seçersen yarım saate yuvarlanır ve girdiğin değer olur; bundan sonra diğer her ayar gibi ele alınır ve kendiliğinden güncellenmez.
-- Her cihaz kendi başına izin ister ve okur. Apple Sağlık’tan uyku okuyamayan bir cihaz girdiğin değeri kullanır ve bunu tahmin olarak etiketler. Mac’te DoneAt Apple Sağlık’ı okumaz; ayarlarınla birlikte eşitlenen, kendi girdiğin süreyi gösterir. Her gecenin uykusu ve 30 gecelik ortalama yalnızca iPhone’da kalır.
+- Her cihaz kendi başına izin ister ve okur. Apple Sağlık’tan uyku okuyamayan bir cihaz girdiğin değeri kullanır ve bunu tahmin olarak etiketler. Mac’te DoneAt Apple Sağlık’ı okumaz; ayarlarınla birlikte eşitlenen, kendi girdiğin süreyi gösterir. Her gecenin uykusu ve 30 gecelik ortalama yalnızca onları okuyan iPhone veya iPad’de kalır.
 
 ### Ruh hâli
 

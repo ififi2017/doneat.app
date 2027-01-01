@@ -24,7 +24,7 @@ Biasanya mencakup:
 - Preferensi notifikasi dan pengingat
 - Bahasa dan tampilan
 - Otomatisasi Tempat Kerja (iPhone, mulai versi 4.0, opsional): tempat kerja yang disimpan, peristiwa tiba dan pergi, serta detail sumber jam kerja yang kamu terapkan — lihat di bawah
-- Suasana hati pulang kerja (iPhone dan iPad, mulai versi 4.1, opsional): emoji yang kamu ketuk saat selesai kerja, disimpan di perangkat dan, saat sinkronisasi iCloud menyala, disinkronkan ke perangkatmu yang lain — lihat di bawah
+- Suasana hati pulang kerja (iPhone, iPad, dan Mac, mulai versi 4.1, opsional): emoji yang kamu ketuk saat selesai kerja, disimpan di perangkat dan, saat sinkronisasi iCloud menyala, disinkronkan ke perangkatmu yang lain — lihat di bawah
 - Apple Kesehatan (iPhone dan iPad, opsional): tidur dibaca untuk ditampilkan di aplikasi (mulai versi 4.0); suasana hati terkait kerja hanya ditulis dan dibaca jika kamu menghubungkannya (mulai versi 4.1) — lihat di bawah
 
 ## Sinkronisasi iCloud opsional
@@ -64,7 +64,7 @@ Kamu bisa menghubungkan tidur di Profil hidup › Tidur per malam.
 - Tidur hanya dibaca. DoneAt memakainya untuk menampilkan berapa lama kamu tidur tiap malam, menghitung jam bangunmu, dan, jika kamu belum mengisi jam tidur, memperkirakan berapa lama sisa malam ini.
 - Tidur hanya dihitung di perangkat itu selama sebuah halaman menampilkannya, dan tidak disimpan maupun disinkronkan: tidak diunggah, tidak disimpan di catatanmu, tidak ikut sinkronisasi iCloud, dan tidak muncul di cadangan, file catatan yang diekspor, laporan mingguan atau bulanan, gambar bagikan, widget, maupun Apple Watch.
 - Hanya dua hal yang disinkronkan dan dicadangkan bersama pengaturanmu: sumber tidur yang kamu pilih (Apple Kesehatan atau angkamu sendiri), dan jam per malam yang kamu masukkan sendiri. Jika kamu memilih memakai rata-rata 30 malam sebagai angkamu sendiri, angka itu dibulatkan ke setengah jam dan menjadi angka yang kamu masukkan; setelah itu ia diperlakukan seperti pengaturan lain dan tidak diperbarui dengan sendirinya.
-- Setiap perangkat meminta izin dan membaca secara mandiri. Perangkat yang tidak bisa membaca tidur dari Apple Kesehatan memakai angka yang kamu masukkan dan menandainya sebagai perkiraan. Di Mac, DoneAt tidak membaca Apple Kesehatan; yang ditampilkan adalah jam tidur yang kamu isi sendiri, yang ikut tersinkron bersama pengaturanmu. Tidur tiap malam dan rata-rata 30 malam hanya ada di iPhone.
+- Setiap perangkat meminta izin dan membaca secara mandiri. Perangkat yang tidak bisa membaca tidur dari Apple Kesehatan memakai angka yang kamu masukkan dan menandainya sebagai perkiraan. Di Mac, DoneAt tidak membaca Apple Kesehatan; yang ditampilkan adalah jam tidur yang kamu isi sendiri, yang ikut tersinkron bersama pengaturanmu. Tidur tiap malam dan rata-rata 30 malam hanya ada di iPhone atau iPad yang membacanya.
 
 ### Suasana hati
 

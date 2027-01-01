@@ -12,7 +12,7 @@ nativePerks:
     body: 喺電腦上，剩餘時間可以留喺選單列或系統匣；喺手機上，佢可以同其他應用程式、小工具放埋一齊。唔使再翻瀏覽器標籤。
   - title: 閂咗頁面都仲喺度行
     body: 閂咗頁面、鎖住手機或收埋視窗，裝喺呢部裝置上嘅倒數計時會接住倒數。
-nativeNote: Mac 同 Windows 資料留喺呢部電腦上。iPhone 同 iPad 預設保存喺本機，亦可以揀透過你嘅私人 iCloud 資料庫同步。Android 資料留喺手機上，會唔會納入系統備份就由你嘅系統備份設定決定。唔使註冊 DoneAt 帳號。
+nativeNote: Windows 資料留喺呢部電腦上。iPhone、iPad 同 Mac（4.1 版起）預設保存喺本機，亦可以揀透過你嘅私人 iCloud 資料庫同步。Android 資料留喺手機上，會唔會納入系統備份就由你嘅系統備份設定決定。唔使註冊 DoneAt 帳號。
 requirementsHeading: 系統要求
 requirements:
   - Windows：Windows 10 20H2 及以上版本（需有 WebView2 組件）

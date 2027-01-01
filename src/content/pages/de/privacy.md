@@ -24,7 +24,7 @@ Typischerweise umfasst das:
 - Benachrichtigungs- und Erinnerungseinstellungen
 - Sprache und Darstellung
 - Arbeitsort-Automatik (iPhone, ab Version 4.0, optional): gespeicherte Arbeitsorte, Ereignisse zu Ankunft und Verlassen sowie die Herkunftsdetails von Arbeitszeiten, die du übernimmst – siehe unten
-- Feierabend-Stimmung (iPhone und iPad, ab Version 4.1, optional): das Emoji, das du zum Feierabend tippst, auf dem Gerät gespeichert und bei eingeschalteter iCloud-Synchronisierung auch auf deine anderen Geräte synchronisiert – siehe unten
+- Feierabend-Stimmung (iPhone, iPad und Mac, ab Version 4.1, optional): das Emoji, das du zum Feierabend tippst, auf dem Gerät gespeichert und bei eingeschalteter iCloud-Synchronisierung auch auf deine anderen Geräte synchronisiert – siehe unten
 - Apple Health (iPhone und iPad, optional): Ab Version 4.0 wird Schlaf gelesen, um ihn in der App anzuzeigen; ab Version 4.1 werden arbeitsbezogene Stimmungen nur dann geschrieben und gelesen, wenn du sie verbindest – siehe unten
 
 ## Optionale iCloud-Synchronisierung
@@ -64,7 +64,7 @@ Du kannst Schlaf unter „Lebensprofil › Schlaf pro Nacht“ verbinden.
 - Schlaf wird nur gelesen. DoneAt zeigt damit, wie lange du jede Nacht geschlafen hast, berechnet deine wachen Stunden und schätzt, wenn du keine Schlafenszeit eingetragen hast, wie viel vom heutigen Abend noch bleibt.
 - Der Schlaf wird auf diesem Gerät nur berechnet, während eine Seite ihn anzeigt, und weder gespeichert noch synchronisiert: Er wird nicht hochgeladen, nicht in deinen Einträgen gespeichert, ist nicht Teil der iCloud-Synchronisierung und erscheint nicht in Backups, exportierten Eintragsdateien, Wochen- oder Monatsberichten, Teilen-Bildern, Widgets oder auf der Apple Watch.
 - Nur zwei Dinge werden mit deinen Einstellungen synchronisiert und gesichert: die gewählte Schlafquelle (Apple Health oder dein eigener Wert) und die Stunden pro Nacht, die du selbst eingegeben hast. Wenn du den 30-Nächte-Durchschnitt als eigenen Wert verwendest, wird er auf die halbe Stunde gerundet und wird zu deinem eingegebenen Wert; er wird dann wie jede andere Einstellung behandelt und aktualisiert sich nicht von selbst.
-- Jedes Gerät fragt eigenständig nach der Berechtigung und liest eigenständig. Ein Gerät, das keinen Schlaf aus Apple Health lesen kann, verwendet deinen eingegebenen Wert und kennzeichnet ihn als Schätzung. Auf dem Mac liest DoneAt nicht aus Apple Health; angezeigt werden die von dir eingegebenen Stunden, die mit deinen Einstellungen synchronisiert werden. Der Schlaf pro Nacht und der 30-Nächte-Durchschnitt bleiben nur auf dem iPhone.
+- Jedes Gerät fragt eigenständig nach der Berechtigung und liest eigenständig. Ein Gerät, das keinen Schlaf aus Apple Health lesen kann, verwendet deinen eingegebenen Wert und kennzeichnet ihn als Schätzung. Auf dem Mac liest DoneAt nicht aus Apple Health; angezeigt werden die von dir eingegebenen Stunden, die mit deinen Einstellungen synchronisiert werden. Der Schlaf pro Nacht und der 30-Nächte-Durchschnitt bleiben nur auf dem iPhone oder iPad, das sie gelesen hat.
 
 ### Stimmung
 

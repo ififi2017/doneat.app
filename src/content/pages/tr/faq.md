@@ -11,7 +11,7 @@ DoneAt bir iş çıkışı geri sayımıdır. İşe giriş ve iş çıkışı sa
 
 ## Nasıl kurarım?
 
-Başlangıç ve bitiş saatini seç, sonra geri sayımı başlat. Bu saatler kullandığın cihazda saklanır, bir sonraki açılışta hazırdır. iPhone ve iPad’de bunları özel iCloud veritabanın üzerinden de eşitleyebilirsin. İstediğin zaman değiştirebilirsin.
+Başlangıç ve bitiş saatini seç, sonra geri sayımı başlat. Bu saatler kullandığın cihazda saklanır, bir sonraki açılışta hazırdır. iPhone, iPad ve Mac’te (4.1 sürümünden itibaren) bunları özel iCloud veritabanın üzerinden de eşitleyebilirsin. İstediğin zaman değiştirebilirsin.
 
 ## Gece yarısını geçen gece vardiyalarında çalışır mı?
 
@@ -31,7 +31,7 @@ Geri sayım cihazında hesaplanır ve ağa ihtiyaç duymaz. Web zamanlayıcı bi
 
 ## Maaş bilgilerim gizli mi?
 
-Saatlerin ve maaşın varsayılan olarak cihazda kalır. iPhone ve iPad’de cihazlar arasında eşitlemeyi seçebilirsin. İsteğe bağlı iCloud eşitlemesi senin özel iCloud’unu kullanır. DoneAt bunu okuyamaz. Mac, Windows ve web zamanlayıcı yerel kalır. DoneAt bu veriyi kendi sunucularına göndermez; maaş bileşenlerde, bildirimlerde, Live Activities’te, paylaşım bağlantılarında veya analizde yer almaz. Kazanç tutarının yanında miktarı gizleyen bir denetim vardır. Eşitlenen verinin nasıl silineceği [gizlilik](/tr/privacy) sayfasında.
+Saatlerin ve maaşın varsayılan olarak cihazda kalır. iPhone, iPad ve Mac’te (4.1 sürümünden itibaren) cihazlar arasında eşitlemeyi seçebilirsin. İsteğe bağlı iCloud eşitlemesi senin özel iCloud’unu kullanır. DoneAt bunu okuyamaz. Windows ve web zamanlayıcı yerel kalır. DoneAt bu veriyi kendi sunucularına göndermez; maaş bileşenlerde, bildirimlerde, Live Activities’te, paylaşım bağlantılarında veya analizde yer almaz. Kazanç tutarının yanında miktarı gizleyen bir denetim vardır. Eşitlenen verinin nasıl silineceği [gizlilik](/tr/privacy) sayfasında.
 
 ## Telefonum veya bilgisayarım için uygulama var mı?
 

@@ -33,6 +33,6 @@ Bu düz bir tahmindir. Fazla mesai çarpanlarını, ücretsiz molaları, primler
 
 ## Verilerin nerede durur
 
-Saatlerin, maaşın ve tercihlerin varsayılan olarak kullandığın cihazda saklanır. iPhone ve iPad’de bunları özel iCloud veritabanın üzerinden eşitlemeyi seçebilirsin. Mac, Windows ve web zamanlayıcı yerel kalır ve bu eşitlemeye katılmaz. DoneAt bu veriyi kendi sunucularına göndermez.
+Saatlerin, maaşın ve tercihlerin varsayılan olarak kullandığın cihazda saklanır. iPhone, iPad ve Mac’te (4.1 sürümünden itibaren) bunları özel iCloud veritabanın üzerinden eşitlemeyi seçebilirsin. Windows ve web zamanlayıcı yerel kalır ve bu eşitlemeye katılmaz. DoneAt bu veriyi kendi sunucularına göndermez.
 
 Geri sayım ve kazanç tahmini yerelde hesaplandığı için DoneAt, yüklendikten veya kurulduktan sonra bağlantı olmadan da çalışır. Yerel veriyi temizlemek o cihazdaki kopyayı kaldırır; iCloud eşitlemesi açıksa eşitlenen kopyayı ayrı silmek için Kayıtlar ve Veri ayarlarını kullan.

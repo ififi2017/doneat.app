@@ -24,7 +24,7 @@ Thường gồm:
 - Tùy chọn thông báo và nhắc
 - Ngôn ngữ và giao diện
 - Tự động hóa nơi làm việc (iPhone, từ phiên bản 4.0, tùy chọn): nơi làm việc đã lưu, sự kiện đến và rời, cùng chi tiết nguồn của giờ làm bạn đã chấp nhận — xem bên dưới
-- Tâm trạng lúc tan ca (iPhone và iPad, từ phiên bản 4.1, tùy chọn): biểu tượng cảm xúc bạn chạm khi tan làm, lưu trên thiết bị và đồng bộ sang các thiết bị khác của bạn khi bật đồng bộ iCloud — xem bên dưới
+- Tâm trạng lúc tan ca (iPhone, iPad và Mac, từ phiên bản 4.1, tùy chọn): biểu tượng cảm xúc bạn chạm khi tan làm, lưu trên thiết bị và đồng bộ sang các thiết bị khác của bạn khi bật đồng bộ iCloud — xem bên dưới
 - Apple Sức khỏe (iPhone và iPad, tùy chọn): giấc ngủ được đọc để hiện trong ứng dụng (từ phiên bản 4.0); tâm trạng liên quan đến công việc chỉ được ghi và đọc nếu bạn kết nối (từ phiên bản 4.1) — xem bên dưới
 
 ## Đồng bộ iCloud tùy chọn
@@ -64,7 +64,7 @@ Bạn có thể kết nối giấc ngủ trong Hồ sơ cuộc đời › Ngủ 
 - Giấc ngủ chỉ được đọc. DoneAt dùng nó để hiện mỗi đêm bạn ngủ bao lâu, tính số giờ thức, và khi bạn chưa nhập giờ đi ngủ thì ước tính tối nay còn bao lâu.
 - Giấc ngủ chỉ được tính trên thiết bị đó trong lúc một trang đang hiện nó, và không được lưu hay đồng bộ: không tải lên, không lưu vào bản ghi, không thuộc đồng bộ iCloud, và không xuất hiện trong bản sao lưu, tệp bản ghi đã xuất, báo cáo tuần hoặc tháng, ảnh chia sẻ, tiện ích hay Apple Watch.
 - Chỉ hai thứ được đồng bộ và sao lưu cùng cài đặt của bạn: nguồn giấc ngủ bạn chọn (Apple Sức khỏe hoặc số liệu của riêng bạn), và số giờ mỗi đêm bạn tự nhập. Nếu bạn chọn dùng trung bình 30 đêm làm số liệu của riêng mình, nó được làm tròn đến nửa giờ và trở thành số liệu bạn đã nhập; sau đó nó được xử lý như mọi cài đặt khác và không tự cập nhật.
-- Mỗi thiết bị tự xin quyền và tự đọc. Thiết bị không đọc được giấc ngủ từ Apple Sức khỏe sẽ dùng số liệu bạn đã nhập và ghi rõ đó là ước tính. Trên Mac, DoneAt không đọc Apple Sức khỏe; ứng dụng hiển thị số giờ bạn tự nhập, được đồng bộ cùng cài đặt. Giấc ngủ từng đêm và mức trung bình 30 đêm chỉ ở trên iPhone.
+- Mỗi thiết bị tự xin quyền và tự đọc. Thiết bị không đọc được giấc ngủ từ Apple Sức khỏe sẽ dùng số liệu bạn đã nhập và ghi rõ đó là ước tính. Trên Mac, DoneAt không đọc Apple Sức khỏe; ứng dụng hiển thị số giờ bạn tự nhập, được đồng bộ cùng cài đặt. Giấc ngủ từng đêm và mức trung bình 30 đêm chỉ ở trên iPhone hoặc iPad đã đọc chúng.
 
 ### Tâm trạng
 

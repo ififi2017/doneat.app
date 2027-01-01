@@ -24,7 +24,7 @@ Cela inclut généralement :
 - Préférences de notifications et de rappels
 - Langue et apparence
 - Automatisation du lieu de travail (iPhone, à partir de la version 4.0, facultatif) : lieux de travail enregistrés, événements d’arrivée et de départ, et détails de provenance des horaires de travail que vous adoptez — voir ci-dessous
-- Humeur de fin de journée (iPhone et iPad, à partir de la version 4.1, facultatif) : l’emoji que vous touchez à la fin de votre journée, conservé sur l’appareil et, si la synchronisation iCloud est activée, synchronisé avec vos autres appareils — voir ci-dessous
+- Humeur de fin de journée (iPhone, iPad et Mac, à partir de la version 4.1, facultatif) : l’emoji que vous touchez à la fin de votre journée, conservé sur l’appareil et, si la synchronisation iCloud est activée, synchronisé avec vos autres appareils — voir ci-dessous
 - Apple Santé (iPhone et iPad, facultatif) : le sommeil est lu pour l’afficher dans l’app (à partir de la version 4.0) ; les humeurs liées au travail ne sont écrites et lues que si vous les connectez (à partir de la version 4.1) — voir ci-dessous
 
 ## Synchronisation iCloud optionnelle
@@ -64,7 +64,7 @@ Vous pouvez connecter le sommeil dans Profil de vie › Sommeil par nuit.
 - Le sommeil est uniquement lu. DoneAt s’en sert pour afficher combien de temps vous avez dormi chaque nuit, calculer vos heures d’éveil et, si vous n’avez pas indiqué d’heure de coucher, estimer le temps qu’il vous reste ce soir.
 - Le sommeil est calculé sur cet appareil uniquement pendant qu’une page l’affiche, et il n’est ni enregistré ni synchronisé : il n’est pas envoyé, pas enregistré dans vos relevés, ne fait pas partie de la synchronisation iCloud et n’apparaît pas dans les sauvegardes, les fichiers de relevés exportés, les rapports hebdomadaires ou mensuels, les images de partage, les widgets ou l’Apple Watch.
 - Seuls deux éléments sont synchronisés et sauvegardés avec vos paramètres : la source de sommeil que vous avez choisie (Apple Santé ou votre propre valeur) et le nombre d’heures par nuit que vous avez saisi vous-même. Si vous choisissez d’utiliser la moyenne sur 30 nuits comme votre propre valeur, elle est arrondie à la demi-heure et devient la valeur que vous avez saisie ; elle est alors traitée comme tout autre paramètre et ne se met pas à jour d’elle-même.
-- Chaque appareil demande l’autorisation et lit les données de son côté. Un appareil qui ne peut pas lire le sommeil depuis Apple Santé utilise la valeur que vous avez saisie et l’indique comme une estimation. Sur Mac, DoneAt ne lit pas Apple Santé ; il affiche la durée que vous avez saisie vous-même, synchronisée avec vos réglages. Le sommeil de chaque nuit et la moyenne sur 30 nuits restent uniquement sur l’iPhone.
+- Chaque appareil demande l’autorisation et lit les données de son côté. Un appareil qui ne peut pas lire le sommeil depuis Apple Santé utilise la valeur que vous avez saisie et l’indique comme une estimation. Sur Mac, DoneAt ne lit pas Apple Santé ; il affiche la durée que vous avez saisie vous-même, synchronisée avec vos réglages. Le sommeil de chaque nuit et la moyenne sur 30 nuits restent uniquement sur l’iPhone ou l’iPad qui les a lus.
 
 ### Humeur
 

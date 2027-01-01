@@ -33,6 +33,6 @@ Questa è una stima lineare. Non modella moltiplicatori per straordinari, pause 
 
 ## Dove risiedono i tuoi dati
 
-I tuoi orari, stipendio e preferenze sono memorizzati sul dispositivo che stai usando di default. Su iPhone e iPad puoi sincronizzarli tramite il tuo database privato iCloud. Mac, Windows e il timer web restano locali e non si uniscono a quella sincronizzazione. DoneAt non invia questi dati ai propri server.
+I tuoi orari, stipendio e preferenze sono memorizzati sul dispositivo che stai usando di default. Su iPhone, iPad e Mac (dalla versione 4.1) puoi sincronizzarli tramite il tuo database privato iCloud. Windows e il timer web restano locali e non si uniscono a quella sincronizzazione. DoneAt non invia questi dati ai propri server.
 
 Poiché il conto alla rovescia e la stima dei guadagni sono calcolati localmente, DoneAt funziona anche senza connessione una volta caricato o installato. Cancellare i dati locali rimuove la copia di quel dispositivo; se la sincronizzazione iCloud è attiva, usa le impostazioni Record e dati per rimuovere la copia sincronizzata separatamente.

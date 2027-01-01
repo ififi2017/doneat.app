@@ -11,7 +11,7 @@ DoneAt is a work-shift countdown. You set the time you start and the time you fi
 
 ## How do I set it up?
 
-Pick your start and end time, then start the countdown. Those times are saved on the device you are using, so the next time you open DoneAt they are already there. On iPhone and iPad, you can also choose to sync them through your private iCloud database. You can change them whenever you like.
+Pick your start and end time, then start the countdown. Those times are saved on the device you are using, so the next time you open DoneAt they are already there. On iPhone, iPad and Mac (from version 4.1), you can also choose to sync them through your private iCloud database. You can change them whenever you like.
 
 ## Does it work for night shifts that run past midnight?
 
@@ -31,7 +31,7 @@ The countdown is calculated on your device and does not need the network. After 
 
 ## Is my salary information private?
 
-Your hours and salary stay on the device by default. On iPhone and iPad, you can choose to sync them across your devices. Optional iCloud sync uses your private iCloud. DoneAt cannot read it. Mac, Windows and the web timer remain local. DoneAt does not send this data to its own servers or place salary in widgets, notifications, Live Activities, share links or analytics. Next to the earnings figure there is a control that hides the amount when someone is looking over your shoulder. Details, including how to delete synced data, are on the [privacy](/en/privacy) page.
+Your hours and salary stay on the device by default. On iPhone, iPad and Mac (from version 4.1), you can choose to sync them across your devices. Optional iCloud sync uses your private iCloud. DoneAt cannot read it. Windows and the web timer remain local. DoneAt does not send this data to its own servers or place salary in widgets, notifications, Live Activities, share links or analytics. Next to the earnings figure there is a control that hides the amount when someone is looking over your shoulder. Details, including how to delete synced data, are on the [privacy](/en/privacy) page.
 
 ## Does DoneAt read my health data?
 

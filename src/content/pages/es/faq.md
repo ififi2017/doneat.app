@@ -11,7 +11,7 @@ DoneAt es una cuenta regresiva para el fin de la jornada. Introduces la hora de 
 
 ## ¿Cómo lo configuro?
 
-Elige la hora de inicio y de fin, y empieza la cuenta regresiva. Esos horarios se guardan en el dispositivo que estés usando, así que la próxima vez ya estarán ahí. En iPhone y iPad también puedes sincronizarlos a través de tu base de datos privada de iCloud. Puedes cambiarlos cuando quieras.
+Elige la hora de inicio y de fin, y empieza la cuenta regresiva. Esos horarios se guardan en el dispositivo que estés usando, así que la próxima vez ya estarán ahí. En iPhone, iPad y Mac (desde la versión 4.1) también puedes sincronizarlos a través de tu base de datos privada de iCloud. Puedes cambiarlos cuando quieras.
 
 ## ¿Funciona en turnos nocturnos que cruzan la medianoche?
 
@@ -31,7 +31,7 @@ La cuenta regresiva se calcula en tu dispositivo y no necesita red. Después de 
 
 ## ¿Mi información salarial es privada?
 
-Tus horarios y salario quedan en el dispositivo por defecto. En iPhone y iPad puedes sincronizarlos entre dispositivos. La sincronización opcional con iCloud usa tu iCloud privado. DoneAt no puede leerlo. Mac, Windows y el temporizador web siguen siendo locales. DoneAt no envía estos datos a sus propios servidores ni muestra el salario en widgets, notificaciones, Actividades en vivo, enlaces compartidos o analíticas. Junto a la cifra de ganancias hay un control para ocultar el importe. Más detalles, incluido cómo borrar datos sincronizados, en la página de [privacidad](/es/privacy).
+Tus horarios y salario quedan en el dispositivo por defecto. En iPhone, iPad y Mac (desde la versión 4.1) puedes sincronizarlos entre dispositivos. La sincronización opcional con iCloud usa tu iCloud privado. DoneAt no puede leerlo. Windows y el temporizador web siguen siendo locales. DoneAt no envía estos datos a sus propios servidores ni muestra el salario en widgets, notificaciones, Actividades en vivo, enlaces compartidos o analíticas. Junto a la cifra de ganancias hay un control para ocultar el importe. Más detalles, incluido cómo borrar datos sincronizados, en la página de [privacidad](/es/privacy).
 
 ## ¿Hay una app para mi teléfono u ordenador?
 

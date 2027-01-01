@@ -2,7 +2,7 @@
 title: "Giới thiệu — DoneAt"
 description: "Giới thiệu DoneAt, bộ đếm ngược ca làm ưu tiên dữ liệu trên máy, cho trình duyệt, iPhone, iPad, Android, Mac và Windows."
 heading: "Giới thiệu DoneAt"
-intro: "Bộ đếm ca ưu tiên dữ liệu trên máy, để mở cũng được. Không tài khoản DoneAt, và có đồng bộ iCloud riêng tùy chọn trên iPhone và iPad."
+intro: "Bộ đếm ca ưu tiên dữ liệu trên máy, để mở cũng được. Không tài khoản DoneAt, và có đồng bộ iCloud riêng tùy chọn trên iPhone, iPad và Mac."
 ---
 
 ## Vì sao có dự án này
@@ -32,7 +32,7 @@ Những tính năng này thuộc ứng dụng gốc trên iPhone và iPad. [Tran
 
 ## Dữ liệu của bạn đi đâu
 
-Giờ làm, ngày làm, lương và tùy chọn ở trên thiết bị bạn đang dùng theo mặc định. Bộ đếm và ước tính thu nhập được tính ở đó. Trên iPhone và iPad, bạn có thể chọn đồng bộ lịch, bản ghi, lương và cài đặt giữa các thiết bị. Đồng bộ iCloud tùy chọn dùng iCloud riêng của bạn. DoneAt không đọc được. Mac, Windows và bộ đếm web vẫn ở máy. Những cài đặt công việc này không được gửi tới máy chủ DoneAt.
+Giờ làm, ngày làm, lương và tùy chọn ở trên thiết bị bạn đang dùng theo mặc định. Bộ đếm và ước tính thu nhập được tính ở đó. Trên iPhone, iPad và Mac (từ phiên bản 4.1), bạn có thể chọn đồng bộ lịch, bản ghi, lương và cài đặt giữa các thiết bị. Đồng bộ iCloud tùy chọn dùng iCloud riêng của bạn. DoneAt không đọc được. Windows và bộ đếm web vẫn ở máy. Những cài đặt công việc này không được gửi tới máy chủ DoneAt.
 
 Trang chính thức và bộ đếm web ghi lượt xem trang, hiệu năng tải, và một tập nhỏ sự kiện tổng hợp. Một sự kiện chỉ mang một tên, không bao giờ mang lịch, lương, tài khoản hoặc mã định danh quảng cáo. Nhà cung cấp lưu trữ và phân tích vẫn có thể nhận siêu dữ liệu kết nối thông thường như địa chỉ IP và user agent, như mọi trang web. Trang [quyền riêng tư](/vi/privacy) có chi tiết.
 

@@ -2,7 +2,7 @@
 title: "关于 — DoneAt"
 description: "关于 DoneAt：一个面向浏览器、iPhone、iPad、Android、Mac 和 Windows 的本地优先下班倒计时。"
 heading: "关于 DoneAt"
-intro: "一个可以一直开着的本地优先下班倒计时。不用注册 DoneAt 账号，App 内没有广告；iPhone 和 iPad 可选用私人 iCloud 同步。"
+intro: "一个可以一直开着的本地优先下班倒计时。不用注册 DoneAt 账号，App 内没有广告；iPhone、iPad 和 Mac 可选用私人 iCloud 同步。"
 ---
 
 ## 为什么做这个项目
@@ -43,7 +43,7 @@ Android 的数据保存在手机上。Android 应用不含 iCloud 同步；如�
 
 ## 你的数据会去哪里
 
-上下班时间、工作日、薪资和偏好默认留在你正在用的这台设备上，倒计时和收入估算也在本地算完。在 iPhone 和 iPad 上，你可以选择在多台设备间同步排班、记录、薪资和设置。可选 iCloud 同步进你自己的私人 iCloud，DoneAt 读不到。Mac、Windows 和网页计时仍只保存在本地。这些工作设置不会发送到 DoneAt 的服务器。
+上下班时间、工作日、薪资和偏好默认留在你正在用的这台设备上，倒计时和收入估算也在本地算完。在 iPhone、iPad 和 Mac（4.1 版起）上，你可以选择在多台设备间同步排班、记录、薪资和设置。可选 iCloud 同步进你自己的私人 iCloud，DoneAt 读不到。Windows 和网页计时仍只保存在本地。这些工作设置不会发送到 DoneAt 的服务器。
 
 Android 版已在 [Google Play](https://play.google.com/store/apps/details?id=com.rainif.doneat) 上架，Plus 购买由 Google Play 处理。在启用服务端验证的版本中，DoneAt 在 Cloudflare 上的购买验证服务会向 Google 核对购买状态与精确到期时刻，处理购买令牌并保存其哈希和权益状态，不接收薪资或工作记录。购买验证、系统备份和删除方式见[隐私政策](/zh-CN/privacy)。
 

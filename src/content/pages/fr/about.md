@@ -2,7 +2,7 @@
 title: "À propos — DoneAt"
 description: "À propos de DoneAt, un compte à rebours de fin de journée local-first pour le navigateur, iPhone, iPad, Android, Mac et Windows."
 heading: "À propos de DoneAt"
-intro: "Un minuteur de quart local-first que vous pouvez laisser ouvert. Pas de compte DoneAt, et synchronisation iCloud privée optionnelle sur iPhone et iPad."
+intro: "Un minuteur de quart local-first que vous pouvez laisser ouvert. Pas de compte DoneAt, et synchronisation iCloud privée optionnelle sur iPhone, iPad et Mac."
 ---
 
 ## Pourquoi ce projet existe
@@ -32,7 +32,7 @@ Ces fonctionnalités font partie de l'app native iPhone et iPad. La page [télé
 
 ## Où vont vos données
 
-Les horaires, jours ouvrés, salaire et préférences restent sur l'appareil que vous utilisez par défaut. Le compte à rebours et l'estimation des gains sont calculés localement. Sur iPhone et iPad, vous pouvez synchroniser plannings, relevés, salaire et paramètres entre vos appareils. La synchronisation iCloud optionnelle utilise votre iCloud privé, que DoneAt ne peut pas lire. Mac, Windows et le minuteur web restent locaux. Ces paramètres de travail ne sont pas envoyés aux serveurs DoneAt.
+Les horaires, jours ouvrés, salaire et préférences restent sur l'appareil que vous utilisez par défaut. Le compte à rebours et l'estimation des gains sont calculés localement. Sur iPhone, iPad et Mac (à partir de la version 4.1), vous pouvez synchroniser plannings, relevés, salaire et paramètres entre vos appareils. La synchronisation iCloud optionnelle utilise votre iCloud privé, que DoneAt ne peut pas lire. Windows et le minuteur web restent locaux. Ces paramètres de travail ne sont pas envoyés aux serveurs DoneAt.
 
 Le site officiel et le minuteur web enregistrent les vues de pages, les performances de chargement et quelques événements agrégés. Un événement ne contient qu'un nom, jamais vos horaires, salaire, compte ou identifiant publicitaire. Les fournisseurs d'hébergement et d'analyse peuvent recevoir des informations de connexion standard comme l'adresse IP. Les détails sont sur la page [Confidentialité](/fr/privacy).
 
